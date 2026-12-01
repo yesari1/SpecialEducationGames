@@ -2700,6 +2700,90 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'A new version is available. You can update through the App Store.'**
   String get familyANewVersionIsAvailableYouApple;
+
+  /// 2.0.61 Premium offer / trial reminder.
+  ///
+  /// In en, this message translates to:
+  /// **'Then {price}/year'**
+  String paywallPlayTrialNote(String price);
+
+  /// 2.0.61 Premium offer / trial reminder.
+  ///
+  /// In en, this message translates to:
+  /// **'Free for the first 7 days. Cancel before the trial ends and you won\'t be charged.'**
+  String get paywallPlayTrialFootnote;
+
+  /// 2.0.61 Premium offer / trial reminder.
+  ///
+  /// In en, this message translates to:
+  /// **'{games} games in {themes} themes'**
+  String paywallCatalog(int games, int themes);
+
+  /// 2.0.61 Premium offer / trial reminder.
+  ///
+  /// In en, this message translates to:
+  /// **'Just for you: {percent}% off your first year'**
+  String paywallDiscountHeadline(int percent);
+
+  /// 2.0.61 Premium offer / trial reminder.
+  ///
+  /// In en, this message translates to:
+  /// **'{percent}% off'**
+  String paywallDiscountBadge(int percent);
+
+  /// 2.0.61 Premium offer / trial reminder.
+  ///
+  /// In en, this message translates to:
+  /// **'Offer ends in {hours} hours'**
+  String paywallDiscountEnds(int hours);
+
+  /// 2.0.61 Premium offer / trial reminder.
+  ///
+  /// In en, this message translates to:
+  /// **'Trial reminders'**
+  String get trialReminderChannel;
+
+  /// 2.0.61 Premium offer / trial reminder.
+  ///
+  /// In en, this message translates to:
+  /// **'Your child'**
+  String get trialReminderNoName;
+
+  /// 2.0.61 Premium offer / trial reminder.
+  ///
+  /// In en, this message translates to:
+  /// **'2 days left in your free trial'**
+  String get trialReminder2DaysTitle;
+
+  /// 2.0.61 Premium offer / trial reminder.
+  ///
+  /// In en, this message translates to:
+  /// **'{name} played {minutes} minutes this week. Upgrade to Premium to keep every game open.'**
+  String trialReminder2DaysBody(String name, int minutes);
+
+  /// 2.0.61 Premium offer / trial reminder.
+  ///
+  /// In en, this message translates to:
+  /// **'{name} played {minutes} minutes this week. Premium continues on the yearly plan when the trial ends.'**
+  String trialReminder2DaysBodyPlay(String name, int minutes);
+
+  /// 2.0.61 Premium offer / trial reminder.
+  ///
+  /// In en, this message translates to:
+  /// **'Your free trial ends today'**
+  String get trialReminderLastTitle;
+
+  /// 2.0.61 Premium offer / trial reminder.
+  ///
+  /// In en, this message translates to:
+  /// **'{name} played {minutes} minutes this week. Upgrade to Premium so they can pick up where they left off.'**
+  String trialReminderLastBody(String name, int minutes);
+
+  /// 2.0.61 Premium offer / trial reminder.
+  ///
+  /// In en, this message translates to:
+  /// **'{name} played {minutes} minutes this week. Premium continues on the yearly plan from tomorrow.'**
+  String trialReminderLastBodyPlay(String name, int minutes);
 }
 
 class _AppLocalizationsDelegate

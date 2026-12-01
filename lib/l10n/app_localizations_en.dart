@@ -1524,4 +1524,65 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get familyANewVersionIsAvailableYouApple =>
       'A new version is available. You can update through the App Store.';
+
+  @override
+  String paywallPlayTrialNote(String price) {
+    return 'Then $price/year';
+  }
+
+  @override
+  String get paywallPlayTrialFootnote =>
+      'Free for the first 7 days. Cancel before the trial ends and you won\'t be charged.';
+
+  @override
+  String paywallCatalog(int games, int themes) {
+    return '$games games in $themes themes';
+  }
+
+  @override
+  String paywallDiscountHeadline(int percent) {
+    return 'Just for you: $percent% off your first year';
+  }
+
+  @override
+  String paywallDiscountBadge(int percent) {
+    return '$percent% off';
+  }
+
+  @override
+  String paywallDiscountEnds(int hours) {
+    return 'Offer ends in $hours hours';
+  }
+
+  @override
+  String get trialReminderChannel => 'Trial reminders';
+
+  @override
+  String get trialReminderNoName => 'Your child';
+
+  @override
+  String get trialReminder2DaysTitle => '2 days left in your free trial';
+
+  @override
+  String trialReminder2DaysBody(String name, int minutes) {
+    return '$name played $minutes minutes this week. Upgrade to Premium to keep every game open.';
+  }
+
+  @override
+  String trialReminder2DaysBodyPlay(String name, int minutes) {
+    return '$name played $minutes minutes this week. Premium continues on the yearly plan when the trial ends.';
+  }
+
+  @override
+  String get trialReminderLastTitle => 'Your free trial ends today';
+
+  @override
+  String trialReminderLastBody(String name, int minutes) {
+    return '$name played $minutes minutes this week. Upgrade to Premium so they can pick up where they left off.';
+  }
+
+  @override
+  String trialReminderLastBodyPlay(String name, int minutes) {
+    return '$name played $minutes minutes this week. Premium continues on the yearly plan from tomorrow.';
+  }
 }

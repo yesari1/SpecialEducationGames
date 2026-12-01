@@ -234,6 +234,17 @@ class _EducationAppState extends State<EducationApp>
           return path == '/gate' ? null : '/gate';
         }
         if (path == '/gate') return '/';
+        // Android: the full-screen offer at an app open, before the child
+        // plays (never mid-game): once after a trial ended unpaid (the
+        // first-year discount), and on every second open without Premium.
+        if (path == '/offer') return null;
+        if (gate &&
+            path == '/' &&
+            state.offerStartWindow &&
+            !inExternalFlow &&
+            (state.discountDue || state.reopenDue)) {
+          return '/offer';
+        }
         if (path.startsWith('/family') && !state.familyUnlocked) return '/';
         return null;
       },
@@ -321,6 +332,12 @@ class _EducationAppState extends State<EducationApp>
           builder: (_, _) => const AccountLoadingScreen(),
         ),
         GoRoute(
+          path: '/offer',
+          builder: (_, _) => reactive(
+            () => DiscountOfferScreen(state: state, auth: familyAuth),
+          ),
+        ),
+        GoRoute(
           path: '/gate',
           builder: (_, _) =>
               reactive(() => AccountGateScreen(state: state, auth: familyAuth)),
@@ -388,13 +405,25 @@ class _EducationAppState extends State<EducationApp>
     );
   }
 
+  /// When the app went to the background (cleared on return).
+  DateTime? _awaySince;
+
   @override
   void didChangeAppLifecycleState(AppLifecycleState lifecycle) {
     if (lifecycle == AppLifecycleState.resumed) {
       state.autoSync.request();
       state.billing.appResumed();
       unawaited(state.reportOpenDay());
+      // Back after 30+ minutes away counts as a new app open.
+      final away = _awaySince;
+      _awaySince = null;
+      if (away != null) {
+        unawaited(
+          state.noteAppOpen(cold: false, away: DateTime.now().difference(away)),
+        );
+      }
     }
+    if (lifecycle == AppLifecycleState.paused) _awaySince ??= DateTime.now();
     if (lifecycle != AppLifecycleState.resumed) state.audio.stop();
     // Only leaving the app locks the parent area. `inactive` alone is a
     // screenshot, the notification shade or a system dialog over the app.

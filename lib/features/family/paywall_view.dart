@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:intl/intl.dart';
@@ -30,12 +31,17 @@ class PaywallView extends StatefulWidget {
   /// First run and the start page: a "Continue with the free version"
   /// button under the trial button (no account needed).
   final VoidCallback? onContinueFree;
+
+  /// End of onboarding: "Continue with the free version" is a small, quiet
+  /// text link under the one big button.
+  final bool quietFreeLink;
   const PaywallView({
     super.key,
     required this.state,
     required this.onDone,
     this.auth,
     this.onContinueFree,
+    this.quietFreeLink = false,
   });
 
   @override
@@ -53,6 +59,7 @@ class _PaywallViewState extends State<PaywallView> {
   /// Paid already when the offer opened (then it stays, with "Close").
   late bool _paidAtOpen;
   bool _closing = false;
+  bool _discountLogged = false;
 
   @override
   void initState() {
@@ -99,10 +106,31 @@ class _PaywallViewState extends State<PaywallView> {
     super.dispose();
   }
 
+  /// The no-card in-app trial (Google/Apple sign-in): not on Android any
+  /// more, where new users get Play's card-required trial instead.
   bool get _trialOffered {
     final e = s.entitlement;
-    return widget.auth != null && !e.trialUsed && !e.isPremium;
+    return !_android && widget.auth != null && !e.trialUsed && !e.isPremium;
   }
+
+  /// Android: the after-trial first-year discount is on offer.
+  bool get _discount => _android && s.discountActive;
+
+  bool get _android => defaultTargetPlatform == TargetPlatform.android;
+
+  /// Android: the yearly plan with Play's 7-day trial, when Play returned
+  /// the offer (only to users who never had the subscription).
+  BillingPlan? get _playTrialPlan {
+    if (!_android || _discount || s.entitlement.isPremium) {
+      return null;
+    }
+    return s.billing.plans
+        .where((p) => p.id == 'yearly' && p.playTrial)
+        .firstOrNull;
+  }
+
+  /// A free-trial row is the first row (and chosen at first).
+  bool get _trialRow => _trialOffered || _playTrialPlan != null;
 
   /// Monthly first, then yearly ("Best value"). While the
   /// free trial is offered it is the first row and chosen: the button
@@ -117,14 +145,14 @@ class _PaywallViewState extends State<PaywallView> {
   BillingPlan? get _plan {
     final plans = _plans;
     final chosen = plans.where((p) => p.id == _selected).firstOrNull;
-    if (chosen != null || _trialOffered) return chosen;
+    if (chosen != null || _trialRow) return chosen;
     return plans.where((p) => p.id == 'yearly').firstOrNull ??
         plans.firstOrNull;
   }
 
   /// While the trial is unused and no plan is tapped, the one button
   /// starts it.
-  bool get _startsTrial => _trialOffered && _plan == null;
+  bool get _startsTrial => _trialRow && _plan == null;
 
   /// Purchases need a parent. If the parent area locked meanwhile (time
   /// out), ask again instead of greying the buttons out.
@@ -145,6 +173,14 @@ class _PaywallViewState extends State<PaywallView> {
 
   Future<void> _continue() async {
     if (!await _parentReady() || !mounted) return;
+    final playTrial = _playTrialPlan;
+    if (_startsTrial && playTrial != null) {
+      // Play's own sheet with the 7-day trial; no Google sign-in here.
+      s.funnelStep('paywallTrialTap');
+      s.reportPaywallPlan(playTrial.id);
+      await s.billing.buy(playTrial, offer: BillingOffer.trial);
+      return;
+    }
     if (_startsTrial) {
       s.funnelStep('paywallTrialTap');
       final auth = widget.auth!;
@@ -186,7 +222,12 @@ class _PaywallViewState extends State<PaywallView> {
         !await _lifetimeWhileSubscribed()) {
       return;
     }
-    await s.billing.buy(plan);
+    await s.billing.buy(
+      plan,
+      offer: _discount && plan.id == 'yearly' && plan.hasDiscount
+          ? BillingOffer.discount
+          : BillingOffer.base,
+    );
   }
 
   Future<bool> _lifetimeWhileSubscribed() async {
@@ -246,11 +287,34 @@ class _PaywallViewState extends State<PaywallView> {
         animate: !reduced,
       ),
     );
-    final headline = Text(
-      s.configuration.paywallText[s.locale] ?? l10n.paywallHeadline,
-      key: const ValueKey('paywall-headline'),
-      style: SegText.display.copyWith(fontSize: 30, color: SegColors.ink),
-      textAlign: TextAlign.center,
+    final discountPlan = _discount ? s.discountPlan : null;
+    if (discountPlan != null && !_discountLogged) {
+      // Discount mode on screen (full-screen or family area), for the funnel.
+      _discountLogged = true;
+      s.funnelStep('discountShown');
+    }
+    final discountPercent = discountPlan?.discountPercent;
+    final (themeCount, gameCount) = s.catalogCounts;
+    final headline = Column(
+      mainAxisSize: MainAxisSize.min,
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        Text(
+          discountPercent != null
+              ? l10n.paywallDiscountHeadline(discountPercent)
+              : s.configuration.paywallText[s.locale] ?? l10n.paywallHeadline,
+          key: const ValueKey('paywall-headline'),
+          style: SegText.display.copyWith(fontSize: 30, color: SegColors.ink),
+          textAlign: TextAlign.center,
+        ),
+        // What Premium opens, counted from the app's own catalog.
+        Text(
+          l10n.paywallCatalog(gameCount, themeCount),
+          key: const ValueKey('paywall-catalog'),
+          style: SegText.label.copyWith(color: SegColors.inkSoft),
+          textAlign: TextAlign.center,
+        ),
+      ],
     );
     Widget benefit(String text) => Padding(
       padding: const EdgeInsets.symmetric(vertical: 4),
@@ -311,7 +375,19 @@ class _PaywallViewState extends State<PaywallView> {
       offer = Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          if (_trialOffered) ...[
+          if (_playTrialPlan case final yearly?) ...[
+            _PlanRow(
+              key: const ValueKey('paywall-option-trial'),
+              title: l10n.paywallTrialOption(EntitlementService.playTrialDays),
+              subtitle: l10n.paywallPlayTrialNote(yearly.recurringPrice),
+              highlightSubtitle: true,
+              price: '${yearly.product.currencySymbol}0',
+              fitSubtitle: true,
+              selected: _selected == null,
+              onTap: () => setState(() => _selected = null),
+            ),
+            const SizedBox(height: SegSpace.s2),
+          ] else if (_trialOffered) ...[
             _PlanRow(
               key: const ValueKey('paywall-option-trial'),
               title: l10n.paywallTrialOption(e.trialDays),
@@ -340,32 +416,51 @@ class _PaywallViewState extends State<PaywallView> {
           for (final plan in _plans) ...[
             // Room for the badge on the yearly row's top border.
             if (plan.id == 'yearly') const SizedBox(height: SegSpace.s2),
-            _PlanRow(
-              key: ValueKey('paywall-option-${plan.id}'),
-              title: switch (plan.id) {
-                'monthly' => l10n.subscriptionMonthly,
-                'yearly' => l10n.subscriptionYearly,
-                _ => l10n.paywallLifetime,
-              },
-              subtitle: switch (plan.id) {
-                'monthly' => l10n.paywallCancelShort,
-                'yearly' => saving == null ? null : l10n.paywallSave(saving),
-                _ => l10n.paywallNoSubscription,
-              },
-              highlightSubtitle: plan.id == 'yearly',
-              price: plan.recurringPrice,
-              priceNote: switch (plan.id) {
-                'monthly' => l10n.paywallEveryMonth,
-                'yearly' when plan.priceMicros > 0 => l10n.paywallPerMonth(
-                  _perMonth(plan),
-                ),
-                'yearly' => null,
-                _ => l10n.paywallOnePayment,
-              },
-              badge: plan.id == 'yearly' ? l10n.paywallBestValue : null,
-              selected: chosen?.id == plan.id,
-              onTap: () => setState(() => _selected = plan.id),
-            ),
+            if (plan.id == 'yearly' &&
+                discountPlan != null &&
+                discountPercent != null)
+              // The first-year discount: its price, the normal price struck
+              // through, and how long the offer lasts.
+              _PlanRow(
+                key: const ValueKey('paywall-option-yearly'),
+                title: l10n.subscriptionYearly,
+                subtitle: l10n.paywallDiscountEnds(s.discountHoursLeft),
+                highlightSubtitle: true,
+                fitSubtitle: true,
+                price: discountPlan.discountPrice!,
+                priceNote: plan.recurringPrice,
+                strikePriceNote: true,
+                badge: l10n.paywallDiscountBadge(discountPercent),
+                selected: chosen?.id == plan.id,
+                onTap: () => setState(() => _selected = plan.id),
+              )
+            else
+              _PlanRow(
+                key: ValueKey('paywall-option-${plan.id}'),
+                title: switch (plan.id) {
+                  'monthly' => l10n.subscriptionMonthly,
+                  'yearly' => l10n.subscriptionYearly,
+                  _ => l10n.paywallLifetime,
+                },
+                subtitle: switch (plan.id) {
+                  'monthly' => l10n.paywallCancelShort,
+                  'yearly' => saving == null ? null : l10n.paywallSave(saving),
+                  _ => l10n.paywallNoSubscription,
+                },
+                highlightSubtitle: plan.id == 'yearly',
+                price: plan.recurringPrice,
+                priceNote: switch (plan.id) {
+                  'monthly' => l10n.paywallEveryMonth,
+                  'yearly' when plan.priceMicros > 0 => l10n.paywallPerMonth(
+                    _perMonth(plan),
+                  ),
+                  'yearly' => null,
+                  _ => l10n.paywallOnePayment,
+                },
+                badge: plan.id == 'yearly' ? l10n.paywallBestValue : null,
+                selected: chosen?.id == plan.id,
+                onTap: () => setState(() => _selected = plan.id),
+              ),
             const SizedBox(height: SegSpace.s2),
           ],
           if (s.billing.plans.isEmpty) ...[
@@ -421,12 +516,19 @@ class _PaywallViewState extends State<PaywallView> {
     if (busy) {
       buttonLabel = l10n.subscriptionWaiting;
       footnote = null;
+    } else if (_startsTrial && _playTrialPlan != null) {
+      buttonLabel = l10n.paywallStartTrial(EntitlementService.playTrialDays);
+      footnote = l10n.paywallPlayTrialFootnote;
     } else if (_startsTrial) {
       buttonLabel = l10n.paywallStartFreeTrial;
       // The trial row already says it all: no note under the button.
       footnote = null;
     } else if (plan != null) {
-      buttonLabel = l10n.paywallContinuePrice(plan.recurringPrice);
+      buttonLabel = l10n.paywallContinuePrice(
+        _discount && plan.id == 'yearly' && plan.hasDiscount
+            ? plan.discountPrice!
+            : plan.recurringPrice,
+      );
       footnote = plan.lifetime
           ? l10n.paywallLifetimeNote
           : BillingProducts.appleStore
@@ -458,22 +560,26 @@ class _PaywallViewState extends State<PaywallView> {
                 : _continue,
           ),
           if (widget.onContinueFree != null) ...[
-            const SizedBox(height: SegSpace.s3),
+            SizedBox(height: widget.quietFreeLink ? SegSpace.s1 : SegSpace.s3),
             Center(
               child: TextButton(
                 key: const ValueKey('paywall-continue-free'),
                 onPressed: busy ? null : widget.onContinueFree,
-                // A large tap area around the short text.
+                // A large tap area around the short text (at least 48 px).
                 style: TextButton.styleFrom(
-                  minimumSize: const Size(240, 52),
+                  minimumSize: widget.quietFreeLink
+                      ? const Size(200, 48)
+                      : const Size(240, 52),
                   padding: const EdgeInsets.symmetric(horizontal: SegSpace.s5),
                 ),
                 child: Text(
                   l10n.paywallContinueFree,
-                  style: SegText.body.copyWith(
-                    color: SegColors.primaryDeep,
-                    fontWeight: FontWeight.w800,
-                  ),
+                  style: widget.quietFreeLink
+                      ? SegText.caption.copyWith(color: SegColors.inkSoft)
+                      : SegText.body.copyWith(
+                          color: SegColors.primaryDeep,
+                          fontWeight: FontWeight.w800,
+                        ),
                 ),
               ),
             ),
@@ -498,6 +604,7 @@ class _PaywallViewState extends State<PaywallView> {
                   BillingProducts.appleStore
                       ? l10n.paywallCancelAnytimeApple
                       : l10n.paywallCancelAnytime,
+                  if (_playTrialPlan != null) l10n.paywallPlayTrialFootnote,
                 ])
                   Visibility(
                     visible: false,
@@ -670,6 +777,9 @@ class _PlanRow extends StatelessWidget {
   final String title, price;
   final String? subtitle, priceNote, badge;
   final bool selected, highlightSubtitle, fitSubtitle;
+
+  /// The note under the price is the old price, struck through.
+  final bool strikePriceNote;
   final VoidCallback onTap;
   const _PlanRow({
     super.key,
@@ -682,6 +792,7 @@ class _PlanRow extends StatelessWidget {
     this.badge,
     this.highlightSubtitle = false,
     this.fitSubtitle = false,
+    this.strikePriceNote = false,
   });
 
   Widget _subtitleText() => Text(
@@ -772,8 +883,14 @@ class _PlanRow extends StatelessWidget {
                     if (priceNote != null)
                       Text(
                         priceNote!,
+                        key: strikePriceNote
+                            ? const ValueKey('paywall-old-price')
+                            : null,
                         style: SegText.caption.copyWith(
                           color: SegColors.inkSoft,
+                          decoration: strikePriceNote
+                              ? TextDecoration.lineThrough
+                              : null,
                         ),
                       ),
                   ],

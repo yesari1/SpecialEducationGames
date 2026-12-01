@@ -1394,5 +1394,121 @@
   "paywallLifetimeSubscribedBodyApple": "After the one-time purchase your subscription does not stop by itself. To stop its payments, cancel it in Settings → your name → Subscriptions.",
   "paywallCancelAnytimeApple": "Cancel anytime in your App Store settings.",
   "familyPaymentAppStore": "App Store",
-  "familyANewVersionIsAvailableYouApple": "A new version is available. You can update through the App Store."
+  "familyANewVersionIsAvailableYouApple": "A new version is available. You can update through the App Store.",
+  "paywallPlayTrialNote": "Then {price}/year",
+  "@paywallPlayTrialNote": {
+    "description": "2.0.61 Premium offer / trial reminder.",
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "paywallPlayTrialFootnote": "Free for the first 7 days. Cancel before the trial ends and you won't be charged.",
+  "@paywallPlayTrialFootnote": {
+    "description": "2.0.61 Premium offer / trial reminder."
+  },
+  "paywallCatalog": "{games} games in {themes} themes",
+  "@paywallCatalog": {
+    "description": "2.0.61 Premium offer / trial reminder.",
+    "placeholders": {
+      "games": {
+        "type": "int"
+      },
+      "themes": {
+        "type": "int"
+      }
+    }
+  },
+  "paywallDiscountHeadline": "Just for you: {percent}% off your first year",
+  "@paywallDiscountHeadline": {
+    "description": "2.0.61 Premium offer / trial reminder.",
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "paywallDiscountBadge": "{percent}% off",
+  "@paywallDiscountBadge": {
+    "description": "2.0.61 Premium offer / trial reminder.",
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "paywallDiscountEnds": "Offer ends in {hours} hours",
+  "@paywallDiscountEnds": {
+    "description": "2.0.61 Premium offer / trial reminder.",
+    "placeholders": {
+      "hours": {
+        "type": "int"
+      }
+    }
+  },
+  "trialReminderChannel": "Trial reminders",
+  "@trialReminderChannel": {
+    "description": "2.0.61 Premium offer / trial reminder."
+  },
+  "trialReminderNoName": "Your child",
+  "@trialReminderNoName": {
+    "description": "2.0.61 Premium offer / trial reminder."
+  },
+  "trialReminder2DaysTitle": "2 days left in your free trial",
+  "@trialReminder2DaysTitle": {
+    "description": "2.0.61 Premium offer / trial reminder."
+  },
+  "trialReminder2DaysBody": "{name} played {minutes} minutes this week. Upgrade to Premium to keep every game open.",
+  "@trialReminder2DaysBody": {
+    "description": "2.0.61 Premium offer / trial reminder.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "trialReminder2DaysBodyPlay": "{name} played {minutes} minutes this week. Premium continues on the yearly plan when the trial ends.",
+  "@trialReminder2DaysBodyPlay": {
+    "description": "2.0.61 Premium offer / trial reminder.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "trialReminderLastTitle": "Your free trial ends today",
+  "@trialReminderLastTitle": {
+    "description": "2.0.61 Premium offer / trial reminder."
+  },
+  "trialReminderLastBody": "{name} played {minutes} minutes this week. Upgrade to Premium so they can pick up where they left off.",
+  "@trialReminderLastBody": {
+    "description": "2.0.61 Premium offer / trial reminder.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "trialReminderLastBodyPlay": "{name} played {minutes} minutes this week. Premium continues on the yearly plan from tomorrow.",
+  "@trialReminderLastBodyPlay": {
+    "description": "2.0.61 Premium offer / trial reminder.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "minutes": {
+        "type": "int"
+      }
+    }
+  }
 }

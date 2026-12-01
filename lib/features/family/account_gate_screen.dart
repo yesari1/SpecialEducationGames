@@ -61,6 +61,72 @@ class AccountLoadingOverlay extends StatelessWidget {
   );
 }
 
+/// Android, full screen like the start offer, with "Continue with the free
+/// version": once on the first open after a free trial ended without a
+/// purchase (the first-year discount; its 48 hours start here), and on
+/// every second app open for users without Premium (in discount mode while
+/// the 48 hours last).
+class DiscountOfferScreen extends StatefulWidget {
+  final AppState state;
+  final FamilyAuth auth;
+  const DiscountOfferScreen({
+    super.key,
+    required this.state,
+    required this.auth,
+  });
+
+  @override
+  State<DiscountOfferScreen> createState() => _DiscountOfferScreenState();
+}
+
+class _DiscountOfferScreenState extends State<DiscountOfferScreen> {
+  @override
+  void initState() {
+    super.initState();
+    final s = widget.state;
+    final discount = s.discountDue;
+    s.offerShown(reopen: !discount && s.reopenDue);
+    if (discount) s.markDiscountShown();
+  }
+
+  void _leave() {
+    widget.state.lockFamily();
+    if (mounted) context.go('/');
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    // Plans came in after the page opened: the discount starts now.
+    if (widget.state.discountDue) {
+      WidgetsBinding.instance.addPostFrameCallback(
+        (_) => widget.state.markDiscountShown(),
+      );
+    }
+    return _page();
+  }
+
+  Widget _page() => Scaffold(
+    key: const ValueKey('discount-offer'),
+    backgroundColor: SegColors.familyCanvas,
+    body: SafeArea(
+      child: Padding(
+        padding: const EdgeInsets.fromLTRB(
+          SegSpace.s5,
+          SegSpace.s4,
+          SegSpace.s5,
+          SegSpace.s3,
+        ),
+        child: PaywallView(
+          state: widget.state,
+          auth: widget.auth,
+          onDone: _leave,
+          onContinueFree: _leave,
+        ),
+      ),
+    ),
+  );
+}
+
 /// Sign-in and trial page (no close button): the free trial with Google,
 /// Premium, or "Continue with the free version". Shown at every start until
 /// one is chosen, and after signing out.

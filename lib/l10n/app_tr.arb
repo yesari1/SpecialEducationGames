@@ -1008,5 +1008,19 @@
   "paywallLifetimeSubscribedBodyApple": "Ömür boyu satın aldıktan sonra aboneliğiniz kendiliğinden durmaz. Ödemenin devam etmemesi için Ayarlar → adınız → Abonelikler bölümünden aboneliği iptal edin.",
   "paywallCancelAnytimeApple": "App Store ayarlarından istediğiniz zaman iptal edebilirsiniz.",
   "familyPaymentAppStore": "App Store",
-  "familyANewVersionIsAvailableYouApple": "Uygulamanın yeni sürümü var. App Store üzerinden güncelleyebilirsiniz."
+  "familyANewVersionIsAvailableYouApple": "Uygulamanın yeni sürümü var. App Store üzerinden güncelleyebilirsiniz.",
+  "paywallPlayTrialNote": "Sonra yılda {price}",
+  "paywallPlayTrialFootnote": "İlk 7 gün ücretsiz. Deneme bitmeden iptal ederseniz ücret alınmaz.",
+  "paywallCatalog": "{themes} temada {games} oyun",
+  "paywallDiscountHeadline": "Size özel: ilk yıl %{percent} indirim",
+  "paywallDiscountBadge": "%{percent} indirim",
+  "paywallDiscountEnds": "Teklif {hours} saat sonra bitiyor",
+  "trialReminderChannel": "Deneme hatırlatması",
+  "trialReminderNoName": "Çocuğunuz",
+  "trialReminder2DaysTitle": "Denemenin bitmesine 2 gün kaldı",
+  "trialReminder2DaysBody": "{name} bu hafta {minutes} dakika oynadı. Tüm oyunlar açık kalsın isterseniz Premium'a geçebilirsiniz.",
+  "trialReminder2DaysBodyPlay": "{name} bu hafta {minutes} dakika oynadı. Deneme bitince Premium yıllık planla devam eder.",
+  "trialReminderLastTitle": "Bugün ücretsiz denemenin son günü",
+  "trialReminderLastBody": "{name} bu hafta {minutes} dakika oynadı. Kaldığı yerden devam etmesi için Premium'a geçebilirsiniz.",
+  "trialReminderLastBodyPlay": "{name} bu hafta {minutes} dakika oynadı. Yarından itibaren Premium yıllık planla devam eder."
 }

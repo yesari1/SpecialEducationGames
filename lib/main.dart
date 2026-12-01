@@ -23,6 +23,8 @@ Future<void> main() async {
     AudioService(),
   );
   await state.load();
+  // Every second app open shows the Premium offer again (Android, no Premium).
+  await state.noteAppOpen(cold: true);
   UiSound.service = state.audio;
   // Turned before the first frame is drawn, not during it.
   await AppOrientation.apply(state.active == null ? '/welcome' : '/');

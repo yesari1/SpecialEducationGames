@@ -30,6 +30,8 @@ import '../core/config/app_configuration.dart';
 import '../core/config/config_repository.dart';
 import '../core/sync/summary_snapshot_cache.dart';
 import '../core/reminder/play_reminder.dart';
+import '../core/reminder/trial_reminder.dart';
+import '../core/entitlement/premium_offers.dart';
 import '../l10n/app_localizations.dart';
 
 /// The three sections of the child's home.
@@ -88,7 +90,6 @@ class AppState extends ChangeNotifier {
     final uid = accountUid;
     if (uid == null) return false;
     return e.grantActive ||
-        e.grantActive ||
         e.source == PremiumSource.qa ||
         (e.trialUid == uid && e.trialUsed);
   }
@@ -481,6 +482,8 @@ class AppState extends ChangeNotifier {
     'paywallTrialTap',
     'paywallPlanTap',
     'paywallBack',
+    'paywallReopen',
+    'discountShown',
   ];
 
   /// Stamps `<step>At` once ([_funnelSteps]); the rules reject a second
@@ -628,7 +631,11 @@ class AppState extends ChangeNotifier {
   int _activeGames = 0;
   bool _disposed = false;
   int _refreshGeneration = 0;
-  void enterGame() => _activeGames++;
+  void enterGame() {
+    _activeGames++;
+    // Once the child plays, the after-trial discount waits for the next start.
+    offerStartWindow = false;
+  }
 
   /// True while a game screen is open (another one may have opened before
   /// the previous one is disposed).
@@ -967,7 +974,19 @@ class AppState extends ChangeNotifier {
       signedInUid: signedInUid,
     );
     billing.addListener(notifyListeners);
+    // A purchase (or its end) changes the trial reminders.
+    billing.addListener(() {
+      final paid = entitlement.isPaid;
+      final trial = entitlement.playTrialStartedAt;
+      if (paid == _reminderPaid && trial == _reminderTrial) return;
+      _reminderPaid = paid;
+      _reminderTrial = trial;
+      if (!_disposed) unawaited(refreshTrialReminder());
+    });
   }
+
+  bool? _reminderPaid;
+  DateTime? _reminderTrial;
   String tr(String turkish, String english) =>
       locale == 'tr' ? turkish : english;
   Set<String> _themeStickers = {};
@@ -1052,6 +1071,9 @@ class AppState extends ChangeNotifier {
     if (_activeGames == 0) configuration = await configs.load();
     if (_activeGames == 0) await _closeLeftoverSessions();
     await entitlement.load();
+    discountShownAt = DateTime.tryParse(
+      await db.preference('discount.shownAt') ?? '',
+    );
     freeChosen = await db.preference('account.freeChosen') == 'true';
     surveyDone = await db.preference('ask.surveyDone') == 'true';
     ratingDone = await db.preference('ask.ratingDone') == 'true';
@@ -1156,6 +1178,7 @@ class AppState extends ChangeNotifier {
     _setPlayTime(nextTime);
     notifyListeners();
     unawaited(refreshReminder());
+    unawaited(refreshTrialReminder());
   }
 
   /// Daily play reminder (local notifications only).
@@ -1284,6 +1307,230 @@ class AppState extends ChangeNotifier {
     final granted = await reminder.requestPermission();
     unawaited(reportNotifPermission(granted));
     await refreshReminder();
+  }
+
+  /// "Your trial is ending" notifications (day 5 and 6, 18:30).
+  final TrialReminder trialReminder = TrialReminder();
+
+  /// Start of the free trial running now (the in-app trial or Play's free
+  /// week), or null.
+  DateTime? get runningTrialStart {
+    final e = entitlement;
+    final playRunning =
+        e.playTrialRunningAt(DateTime.now()) &&
+        e.source == PremiumSource.subscription;
+    return PremiumOffers.runningTrialStart(
+      now: DateTime.now(),
+      inAppStart: e.source == PremiumSource.trial ? e.trialStartedAt : null,
+      inAppEnd: e.source == PremiumSource.trial ? e.trialEndsAt : null,
+      playStart: playRunning ? e.playTrialStartedAt : null,
+      playDays: EntitlementService.playTrialDays,
+    );
+  }
+
+  /// Re-plans the trial-ending notifications with the minutes played so far;
+  /// none once Premium is paid or no trial runs.
+  Future<void> refreshTrialReminder() async {
+    if (!PlayReminder.supported) return;
+    final start = runningTrialStart;
+    final playTrial = start != null && start == entitlement.playTrialStartedAt;
+    final now = DateTime.now();
+    final profile = active;
+    // Each reminder fires at most once per trial: those planned earlier
+    // whose time has come count as shown and are never planned again.
+    final key = start?.toUtc().toIso8601String() ?? '';
+    final saved = (await db.preference('trialReminder.plan') ?? '').split('|');
+    final fired = <int>{};
+    if (saved.length == 3 && saved[0] == key && key.isNotEmpty) {
+      fired.addAll(saved[2].split(',').map(int.tryParse).whereType<int>());
+      fired.addAll(
+        PremiumOffers.firedFrom({
+          for (final part in saved[1].split(','))
+            if (part.split('=') case [
+              final i,
+              final at,
+            ] when int.tryParse(i) != null && DateTime.tryParse(at) != null)
+              int.parse(i): DateTime.parse(at),
+        }, now),
+      );
+    }
+    var minutes = 0;
+    if (profile != null && start != null) {
+      final played =
+          await (db.select(db.gameSessions)..where(
+                (t) =>
+                    t.profileId.equals(profile.id) &
+                    t.startedAt.isBiggerOrEqualValue(start),
+              ))
+              .get();
+      minutes = (played.fold<int>(0, (sum, x) => sum + x.activeMs) / 60000)
+          .round();
+    }
+    var times = start == null
+        ? const <(int, DateTime)>[]
+        : PremiumOffers.reminderPlan(
+            start: start,
+            now: now,
+            minutesPlayed: minutes,
+            fired: fired,
+          );
+    // Debug/profile QA: both texts once per install, 10 and 20 s after the
+    // first planning; later refreshes keep exactly those two times.
+    if (qaTrialNotify && profile != null) {
+      var qaAt = DateTime.tryParse(
+        await db.preference('qa.trialNotifyAt') ?? '',
+      );
+      if (qaAt == null) {
+        qaAt = now;
+        await db.setPreference('qa.trialNotifyAt', now.toIso8601String());
+      }
+      times = [
+        (0, qaAt.add(const Duration(seconds: 10))),
+        (1, qaAt.add(const Duration(seconds: 20))),
+      ].where((x) => x.$2.isAfter(now)).toList();
+    }
+    await db.setPreference(
+      'trialReminder.plan',
+      key.isEmpty
+          ? ''
+          : '$key|${times.map((x) => '${x.$1}=${x.$2.toUtc().toIso8601String()}').join(',')}'
+                '|${fired.join(',')}',
+    );
+    final l10n = lookupAppLocalizations(Locale(locale));
+    // No name typed in setup: the profile keeps the default ("Minik kaşif").
+    final nickname = profile?.nickname.trim() ?? '';
+    final unnamed =
+        nickname.isEmpty ||
+        const ['tr', 'en'].any(
+          (code) =>
+              nickname ==
+              lookupAppLocalizations(Locale(code)).obDefaultNickname,
+        );
+    final name = unnamed ? l10n.trialReminderNoName : nickname;
+    await trialReminder.schedule(
+      [
+        for (final (index, at) in times)
+          (
+            index,
+            at,
+            index == 0
+                ? l10n.trialReminder2DaysTitle
+                : l10n.trialReminderLastTitle,
+            switch ((index, playTrial)) {
+              (0, false) => l10n.trialReminder2DaysBody(name, minutes),
+              (0, true) => l10n.trialReminder2DaysBodyPlay(name, minutes),
+              (_, false) => l10n.trialReminderLastBody(name, minutes),
+              (_, true) => l10n.trialReminderLastBodyPlay(name, minutes),
+            },
+          ),
+      ],
+      channel: l10n.trialReminderChannel,
+      // A reminder already shown stays in the shade while the trial runs.
+      keep: start == null ? const {} : fired,
+    );
+  }
+
+  /// Debug/profile QA only: `--dart-define=QA_TRIAL_ENDED=true` acts as if a
+  /// trial had just ended unpaid (to see the discount page). Never release.
+  static const _qaTrialEnded =
+      !kReleaseMode && bool.fromEnvironment('QA_TRIAL_ENDED');
+
+  /// When the one-time first-year discount was first shown (Android).
+  DateTime? discountShownAt;
+
+  /// True from an app open until the first game or until an offer was
+  /// shown: the full-screen offer (after-trial discount, every second open)
+  /// may open only then, never in the middle of play.
+  bool offerStartWindow = true;
+
+  /// App opens so far (a cold start, or back after 30+ minutes away).
+  int appOpens = 0;
+
+  /// Counts one app open; [cold]: the app process just started.
+  Future<void> noteAppOpen({required bool cold, Duration? away}) async {
+    if (!PremiumOffers.countsAsOpen(cold: cold, away: away)) return;
+    appOpens = (int.tryParse(await db.preference('app.opens') ?? '') ?? 0) + 1;
+    await db.setPreference('app.opens', '$appOpens');
+    if (!cold && !inGame) offerStartWindow = true;
+    if (!_disposed) notifyListeners();
+  }
+
+  /// Android: the Premium offer opens again on every second app open for
+  /// users without Premium (not in a trial, not paid or granted).
+  bool get reopenDue =>
+      _discountPlatform &&
+      offerStartWindow &&
+      PremiumOffers.reopenDue(opens: appOpens, premium: entitlement.isPremium);
+
+  /// The full-screen offer opened: no second one in this open.
+  void offerShown({required bool reopen}) {
+    offerStartWindow = false;
+    if (reopen) unawaited(reportPaywallReopen());
+  }
+
+  /// The every-second-open showing, for the admin Journey
+  /// (`paywallReopenAt`, the first time; needs the 2.0.61 firestore.rules).
+  Future<void> reportPaywallReopen() => funnelStep('paywallReopen');
+
+  bool get _discountPlatform =>
+      !kIsWeb &&
+      defaultTargetPlatform == TargetPlatform.android &&
+      !BillingProducts.appleStore;
+
+  /// Yearly plan with Play's discount offer, if the store returned it.
+  BillingPlan? get discountPlan =>
+      billing.plans.where((p) => p.id == 'yearly' && p.hasDiscount).firstOrNull;
+
+  /// The trial ended without a purchase, the discount was never shown and
+  /// Play returned it: the full-screen discount page opens once.
+  bool get discountDue {
+    if (!_discountPlatform || discountShownAt != null) return false;
+    if (discountPlan == null) return false;
+    final e = entitlement;
+    if (_qaTrialEnded && !e.isPremium) return true;
+    return PremiumOffers.trialEndedUnpaid(
+      now: DateTime.now(),
+      premium: e.isPremium,
+      inAppEnd: e.trialEndsAt,
+      inAppEndedEarly: e.trialEnded && e.trialUsed,
+      playStart: e.playTrialStartedAt,
+      playDays: EntitlementService.playTrialDays,
+    );
+  }
+
+  /// Within 48 hours of the first showing, the paywall offers the discount.
+  bool get discountActive =>
+      _discountPlatform &&
+      !entitlement.isPaid &&
+      discountPlan != null &&
+      PremiumOffers.discountOpen(discountShownAt, DateTime.now());
+
+  /// Hours left of the discount (for "Offer ends in N hours").
+  int get discountHoursLeft => discountShownAt == null
+      ? 0
+      : PremiumOffers.hoursLeft(discountShownAt!, DateTime.now());
+
+  Future<void> markDiscountShown() async {
+    if (discountShownAt != null) return;
+    discountShownAt = DateTime.now();
+    await db.setPreference(
+      'discount.shownAt',
+      discountShownAt!.toUtc().toIso8601String(),
+    );
+    if (!_disposed) notifyListeners();
+  }
+
+  /// Real numbers for the offer: themes with games and their game cards.
+  (int themes, int games) get catalogCounts {
+    var themes = 0, games = 0;
+    for (final t in content.themes) {
+      if (configuration.hiddenThemes.contains(t.id)) continue;
+      final count = allGamesForTheme(t.id).length;
+      if (count == 0) continue;
+      themes++;
+      games += count;
+    }
+    return (themes, games);
   }
 
   Future<void> refreshTrials() async {
@@ -1719,6 +1966,7 @@ class AppState extends ChangeNotifier {
     unawaited(reportPlayTime());
     // The Sunday summary counts this game too.
     unawaited(refreshReminder());
+    unawaited(refreshTrialReminder());
     if (completed) {
       unawaited(funnelStep('firstRound'));
       final s = await (db.select(

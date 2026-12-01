@@ -42,6 +42,23 @@ class EntitlementService {
   /// When Google Play says the owned product was bought (this device).
   DateTime? purchasedAt;
 
+  /// When the yearly subscription was bought with Play's 7-day free trial
+  /// (`trial-7d`) on this device.
+  DateTime? playTrialStartedAt;
+  static const playTrialDays = 7;
+
+  /// Play's free week is still running (counted from the purchase).
+  bool playTrialRunningAt(DateTime at) {
+    final start = playTrialStartedAt;
+    return start != null &&
+        at.isBefore(start.add(const Duration(days: playTrialDays)));
+  }
+
+  Future<void> setPlayTrialStarted(DateTime at) async {
+    playTrialStartedAt = at;
+    await db.setPreference('playTrial.startedAt', at.toUtc().toIso8601String());
+  }
+
   bool get grantActive {
     final until = grantUntil, checked = grantCheckedAt;
     final at = now();
@@ -140,12 +157,17 @@ class EntitlementService {
     purchasedAt = DateTime.tryParse(
       await db.preference('premium.purchasedAt') ?? '',
     );
+    playTrialStartedAt = DateTime.tryParse(
+      await db.preference('playTrial.startedAt') ?? '',
+    );
   }
 
   /// Plan name for the admin list: free | trial | monthly | yearly |
   /// lifetime | granted.
   String get planName => switch (source) {
     PremiumSource.lifetime => 'lifetime',
+    // In Play's free week the subscription is still a trial.
+    PremiumSource.subscription when playTrialRunningAt(now()) => 'trial',
     PremiumSource.subscription =>
       subscriptionPlan == 'yearly' ? 'yearly' : 'monthly',
     PremiumSource.granted => 'granted',

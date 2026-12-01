@@ -1,5 +1,6 @@
 import 'dart:async';
 import 'package:flutter/foundation.dart';
+import 'package:intl/intl.dart';
 import 'package:in_app_purchase/in_app_purchase.dart';
 import 'package:in_app_purchase_android/billing_client_wrappers.dart'
     show ReplacementMode;
@@ -61,6 +62,14 @@ abstract final class BillingProducts {
   };
 }
 
+/// Which Play offer of a plan a purchase uses (Android).
+enum BillingOffer { base, trial, discount }
+
+/// Debug/profile QA only: `--dart-define=QA_PLAY_OFFERS=true` shows the
+/// 7-day Play trial and the yearly discount as if Play had returned them
+/// (with made-up plans when the store has none). Release builds ignore it.
+const qaPlayOffers = !kReleaseMode && bool.fromEnvironment('QA_PLAY_OFFERS');
+
 class BillingPlan {
   final ProductDetails product;
   final String id, recurringPrice, period;
@@ -69,7 +78,28 @@ class BillingPlan {
 
   /// Price in micros of the store currency (for the yearly saving badge).
   final int priceMicros;
+
+  /// Yearly only: Play's 7-day free trial offer (`trial-7d`); Play returns
+  /// it only to a user who never had this subscription.
+  final String? trialOfferToken;
+
+  /// Yearly only: the first-year discount offer (`yearly-indirim`), with
+  /// its first-year price text and micros.
+  final String? discountOfferToken;
+  final String? discountPrice;
+  final int discountPriceMicros;
   bool get lifetime => id == 'lifetime';
+  bool get playTrial => trialOfferToken != null;
+  bool get hasDiscount => discountOfferToken != null && discountPrice != null;
+
+  /// Whole-percent discount of the first year (e.g. 40).
+  int? get discountPercent {
+    if (!hasDiscount || priceMicros <= 0 || discountPriceMicros <= 0) {
+      return null;
+    }
+    return ((1 - discountPriceMicros / priceMicros) * 100).round();
+  }
+
   const BillingPlan(
     this.product,
     this.id,
@@ -78,7 +108,37 @@ class BillingPlan {
     this.offerToken,
     this.sevenDayTrial, {
     this.priceMicros = 0,
+    this.trialOfferToken,
+    this.discountOfferToken,
+    this.discountPrice,
+    this.discountPriceMicros = 0,
   });
+
+  BillingPlan withOffers({
+    String? trialOfferToken,
+    String? discountOfferToken,
+    String? discountPrice,
+    int? discountPriceMicros,
+  }) => BillingPlan(
+    product,
+    id,
+    recurringPrice,
+    period,
+    offerToken,
+    sevenDayTrial,
+    priceMicros: priceMicros,
+    trialOfferToken: trialOfferToken ?? this.trialOfferToken,
+    discountOfferToken: discountOfferToken ?? this.discountOfferToken,
+    discountPrice: discountPrice ?? this.discountPrice,
+    discountPriceMicros: discountPriceMicros ?? this.discountPriceMicros,
+  );
+
+  /// The token a purchase of [offer] sends to Play.
+  String? tokenFor(BillingOffer offer) => switch (offer) {
+    BillingOffer.base => offerToken,
+    BillingOffer.trial => trialOfferToken,
+    BillingOffer.discount => discountOfferToken,
+  };
 
   /// Whole-percent saving of a yearly price over twelve monthly payments.
   static int? yearlySaving(List<BillingPlan> plans) {
@@ -108,6 +168,17 @@ class BillingRepository extends ChangeNotifier {
   /// Back in the app after the purchase sheet: if Play has sent nothing
   /// within a few seconds, the sheet was closed, so the buttons come back.
   void appResumed() {
+    // Android: a purchase whose acknowledgement failed (offline) is refunded
+    // by Play after 3 days; asking Play again acknowledges it. At most every
+    // 6 hours, and never while a purchase sheet is open.
+    final last = _lastRestore;
+    if (_android &&
+        available &&
+        (!pending || _storeReportedPending) &&
+        (last == null ||
+            DateTime.now().difference(last) > const Duration(hours: 6))) {
+      unawaited(restore());
+    }
     if (!pending || _storeReportedPending) return;
     _settle?.cancel();
     _settle = Timer(const Duration(seconds: 4), () {
@@ -147,7 +218,10 @@ class BillingRepository extends ChangeNotifier {
         return;
       }
       available = await store.isAvailable();
-      if (!available) return;
+      if (!available) {
+        if (qaPlayOffers && _android) plans = qaOfferPlans(plans);
+        return;
+      }
       _subscription ??= store.purchaseStream.listen(
         _purchases,
         onError: (_) {
@@ -160,10 +234,16 @@ class BillingRepository extends ChangeNotifier {
         _apple ? BillingProducts.apple : BillingProducts.all,
       );
       if (response.error != null) {
-        error = 'store_error';
+        if (qaPlayOffers && _android) {
+          plans = qaOfferPlans(plans);
+        } else {
+          error = 'store_error';
+        }
         return;
       }
       plans = [];
+      String? trialToken, discountToken, discountPrice;
+      int? discountMicros;
       if (_apple) {
         for (final product in response.productDetails) {
           final id = BillingProducts.applePlan(product.id);
@@ -213,31 +293,49 @@ class BillingRepository extends ChangeNotifier {
             offer.pricingPhases.isEmpty) {
           continue;
         }
+        final first = offer.pricingPhases.first;
+        if (offer.offerId != null) {
+          // Only the two yearly offers; any other offer id is ignored.
+          if (offer.basePlanId != 'yearly') continue;
+          if (offer.offerId == 'trial-7d' &&
+              first.priceAmountMicros == 0 &&
+              first.billingPeriod == 'P7D') {
+            trialToken = offer.offerIdToken;
+          } else if (offer.offerId == 'yearly-indirim' &&
+              offer.pricingPhases.length > 1 &&
+              first.priceAmountMicros > 0 &&
+              first.billingPeriod == 'P1Y') {
+            discountToken = offer.offerIdToken;
+            discountPrice = first.formattedPrice;
+            discountMicros = first.priceAmountMicros;
+          }
+          continue;
+        }
         final recurring = offer.pricingPhases.last;
-        final trial =
-            offer.offerId == 'trial-7d' &&
-            offer.pricingPhases.first.priceAmountMicros == 0 &&
-            offer.pricingPhases.first.billingPeriod == 'P7D';
-        if (offer.offerId != null && !trial) continue;
         final plan = BillingPlan(
           product,
           offer.basePlanId,
           recurring.formattedPrice,
           recurring.billingPeriod,
           offer.offerIdToken,
-          trial,
+          false,
           priceMicros: recurring.priceAmountMicros,
         );
-        final existing = plans.indexWhere((p) => p.id == plan.id);
-        if (existing < 0) {
-          plans.add(plan);
-        } else if (plan.sevenDayTrial) {
-          plans[existing] = plan;
-        }
+        if (!plans.any((p) => p.id == plan.id)) plans.add(plan);
+      }
+      final yearly = plans.indexWhere((p) => p.id == 'yearly');
+      if (yearly >= 0) {
+        plans[yearly] = plans[yearly].withOffers(
+          trialOfferToken: trialToken,
+          discountOfferToken: discountToken,
+          discountPrice: discountPrice,
+          discountPriceMicros: discountMicros,
+        );
       }
       // Monthly, yearly, then the one-time purchase.
       const order = ['monthly', 'yearly', 'lifetime'];
       plans.sort((a, b) => order.indexOf(a.id).compareTo(order.indexOf(b.id)));
+      if (qaPlayOffers && _android) plans = qaOfferPlans(plans);
       await restore();
     } catch (_) {
       error = 'store_error';
@@ -245,6 +343,61 @@ class BillingRepository extends ChangeNotifier {
       loading = false;
       notifyListeners();
     }
+  }
+
+  /// QA_PLAY_OFFERS: the yearly plan gets a made-up trial and discount offer
+  /// (on Play's real prices when they came in, else 59,99 / 499,99 TL).
+  static List<BillingPlan> qaOfferPlans(List<BillingPlan> plans) {
+    final product = ProductDetails(
+      id: BillingProducts.subscription,
+      title: 'Premium',
+      description: 'Premium',
+      price: '₺499,99',
+      rawPrice: 499.99,
+      currencyCode: 'TRY',
+      currencySymbol: '₺',
+    );
+    final list = plans.where((p) => !p.lifetime).isNotEmpty
+        ? [...plans]
+        : [
+            BillingPlan(
+              product,
+              'monthly',
+              '₺59,99',
+              'P1M',
+              null,
+              false,
+              priceMicros: 59990000,
+            ),
+            BillingPlan(
+              product,
+              'yearly',
+              '₺499,99',
+              'P1Y',
+              null,
+              false,
+              priceMicros: 499990000,
+            ),
+          ];
+    final i = list.indexWhere((p) => p.id == 'yearly');
+    if (i < 0) return list;
+    final y = list[i];
+    final micros = (y.priceMicros * 0.6 / 10000).round() * 10000;
+    list[i] = y.withOffers(
+      trialOfferToken: y.trialOfferToken ?? 'qa-trial',
+      discountOfferToken: y.discountOfferToken ?? 'qa-discount',
+      discountPrice:
+          y.discountPrice ??
+          NumberFormat.currency(
+            locale: 'tr',
+            symbol: '₺',
+            decimalDigits: 2,
+          ).format(micros / 1000000),
+      discountPriceMicros: y.discountOfferToken != null
+          ? y.discountPriceMicros
+          : micros,
+    );
+    return list;
   }
 
   bool get _android =>
@@ -291,8 +444,11 @@ class BillingRepository extends ChangeNotifier {
     notifyListeners();
   }
 
+  DateTime? _lastRestore;
+
   Future<void> restore() async {
     if (!available) return;
+    _lastRestore = DateTime.now();
     if (_apple) {
       try {
         await _restoreApple();
@@ -319,6 +475,17 @@ class BillingRepository extends ChangeNotifier {
                     p.status == PurchaseStatus.restored),
           )
           .toList();
+      // A slow payment Play reported as pending that is no longer pending
+      // (declined or expired): the buttons come back instead of "waiting".
+      if (_storeReportedPending &&
+          !result.pastPurchases.any(
+            (p) =>
+                BillingProducts.all.contains(p.productID) &&
+                p.status == PurchaseStatus.pending,
+          )) {
+        _storeReportedPending = false;
+        pending = false;
+      }
       await entitlement.confirmStoreState(
         current.any((p) => p.productID == BillingProducts.subscription),
         lifetime: current.any((p) => p.productID == BillingProducts.lifetime),
@@ -344,11 +511,18 @@ class BillingRepository extends ChangeNotifier {
     }
   }
 
-  Future<void> buy(BillingPlan plan) async {
+  /// Offer of the purchase sheet that is open.
+  BillingOffer _buyingOffer = BillingOffer.base;
+
+  Future<void> buy(
+    BillingPlan plan, {
+    BillingOffer offer = BillingOffer.base,
+  }) async {
     if (!available || pending) return;
     pending = true;
     error = null;
     _buyingPlan = plan.id;
+    _buyingOffer = plan.tokenFor(offer) == null ? BillingOffer.base : offer;
     notifyListeners();
     try {
       // Monthly <-> yearly is a plan change of the same subscription: to
@@ -379,7 +553,7 @@ class BillingRepository extends ChangeNotifier {
       final launched = await store.buyNonConsumable(
         purchaseParam: GooglePlayPurchaseParam(
           productDetails: plan.product,
-          offerToken: plan.offerToken,
+          offerToken: plan.tokenFor(_buyingOffer),
           changeSubscriptionParam: change,
         ),
       );
@@ -416,6 +590,11 @@ class BillingRepository extends ChangeNotifier {
           if (p.productID == BillingProducts.subscription &&
               (plan == 'monthly' || plan == 'yearly')) {
             await entitlement.setSubscriptionPlan(plan!);
+            // Bought with Play's 7-day trial: the trial reminders and the
+            // admin's "trial" label count from now.
+            if (_buyingOffer == BillingOffer.trial) {
+              await entitlement.setPlayTrialStarted(entitlement.now());
+            }
           }
           onPurchased?.call();
         }

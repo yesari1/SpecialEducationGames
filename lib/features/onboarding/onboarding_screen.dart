@@ -917,6 +917,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
               state: s,
               auth: auth,
               onDone: _next,
+              quietFreeLink: true,
               onContinueFree: () async {
                 await s.chooseFree();
                 if (mounted && step == OnboardingStep.trial) _next();

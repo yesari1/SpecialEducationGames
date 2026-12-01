@@ -6,6 +6,7 @@ abstract final class AppOrientation {
   static bool isFamilyPath(String path) =>
       path == '/welcome' ||
       path == '/gate' ||
+      path == '/offer' ||
       path == '/family' ||
       path.startsWith('/family/');
 

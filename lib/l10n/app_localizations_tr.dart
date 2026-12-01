@@ -1484,4 +1484,65 @@ class AppLocalizationsTr extends AppLocalizations {
   @override
   String get familyANewVersionIsAvailableYouApple =>
       'Uygulamanın yeni sürümü var. App Store üzerinden güncelleyebilirsiniz.';
+
+  @override
+  String paywallPlayTrialNote(String price) {
+    return 'Sonra yılda $price';
+  }
+
+  @override
+  String get paywallPlayTrialFootnote =>
+      'İlk 7 gün ücretsiz. Deneme bitmeden iptal ederseniz ücret alınmaz.';
+
+  @override
+  String paywallCatalog(int games, int themes) {
+    return '$themes temada $games oyun';
+  }
+
+  @override
+  String paywallDiscountHeadline(int percent) {
+    return 'Size özel: ilk yıl %$percent indirim';
+  }
+
+  @override
+  String paywallDiscountBadge(int percent) {
+    return '%$percent indirim';
+  }
+
+  @override
+  String paywallDiscountEnds(int hours) {
+    return 'Teklif $hours saat sonra bitiyor';
+  }
+
+  @override
+  String get trialReminderChannel => 'Deneme hatırlatması';
+
+  @override
+  String get trialReminderNoName => 'Çocuğunuz';
+
+  @override
+  String get trialReminder2DaysTitle => 'Denemenin bitmesine 2 gün kaldı';
+
+  @override
+  String trialReminder2DaysBody(String name, int minutes) {
+    return '$name bu hafta $minutes dakika oynadı. Tüm oyunlar açık kalsın isterseniz Premium\'a geçebilirsiniz.';
+  }
+
+  @override
+  String trialReminder2DaysBodyPlay(String name, int minutes) {
+    return '$name bu hafta $minutes dakika oynadı. Deneme bitince Premium yıllık planla devam eder.';
+  }
+
+  @override
+  String get trialReminderLastTitle => 'Bugün ücretsiz denemenin son günü';
+
+  @override
+  String trialReminderLastBody(String name, int minutes) {
+    return '$name bu hafta $minutes dakika oynadı. Kaldığı yerden devam etmesi için Premium\'a geçebilirsiniz.';
+  }
+
+  @override
+  String trialReminderLastBodyPlay(String name, int minutes) {
+    return '$name bu hafta $minutes dakika oynadı. Yarından itibaren Premium yıllık planla devam eder.';
+  }
 }
