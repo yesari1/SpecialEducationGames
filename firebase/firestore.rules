@@ -135,6 +135,20 @@ service cloud.firestore {
       allow create: if safeId(installId) && installId.size() >= 16 && funnelDoc();
       allow update: if funnelDoc();
       allow delete: if admin();
+      // Journey (admin page map): batches of screen and tap events of this
+      // install, create-only. Each event is a small map of fixed ids
+      // (t = phone time, k = 's' | 'a', id, optional short v and nav).
+      match /journey/{batchId} {
+        allow read, delete: if admin();
+        allow create: if safeId(installId) && installId.size() >= 16
+          && exists(/databases/$(database)/documents/funnel/$(installId))
+          && request.resource.data.keys().hasOnly(['events', 'appVersion', 'sentAt'])
+          && request.resource.data.keys().hasAll(['events', 'sentAt'])
+          && request.resource.data.sentAt == request.time
+          && request.resource.data.events is list
+          && request.resource.data.events.size() >= 1 && request.resource.data.events.size() <= 100
+          && (!('appVersion' in request.resource.data) || (request.resource.data.appVersion is string && request.resource.data.appVersion.size() <= 32));
+      }
     }
     // Feedback a parent sends from the app settings. Create-only from the
     // app (signed in or not; an account field must match the sender); only
@@ -191,7 +205,10 @@ service cloud.firestore {
       allow read, delete: if ownerOrAdmin(uid);
       allow create, update: if canWriteFamily(uid)
         && request.resource.data.keys().hasAll(['createdAt', 'locale', 'updatedAt'])
-        && request.resource.data.keys().hasOnly(['createdAt', 'locale', 'updatedAt', 'email', 'plan', 'lastSeenAt', 'appVersion', 'fcmToken', 'uninstalledAt', 'deviceModel'])
+        && request.resource.data.keys().hasOnly(['createdAt', 'locale', 'updatedAt', 'email', 'plan', 'lastSeenAt', 'appVersion', 'fcmToken', 'uninstalledAt', 'deviceModel', 'installIds'])
+        // The installs of this account (their steps from before the sign-in).
+        && (!('installIds' in request.resource.data) || (request.resource.data.installIds is list && request.resource.data.installIds.size() <= 20
+          && request.resource.data.installIds.join(',').matches('^[A-Za-z0-9-]{16,128}(,[A-Za-z0-9-]{16,128})*$')))
         && (!('fcmToken' in request.resource.data) || (request.resource.data.fcmToken is string && request.resource.data.fcmToken.size() > 0 && request.resource.data.fcmToken.size() <= 512))
         && (!('deviceModel' in request.resource.data) || (request.resource.data.deviceModel is string && request.resource.data.deviceModel.size() > 0 && request.resource.data.deviceModel.size() <= 64))
         // `uninstalledAt` is set only by the seg-notify worker; clients keep it as it is.
