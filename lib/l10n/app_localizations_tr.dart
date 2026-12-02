@@ -1545,4 +1545,24 @@ class AppLocalizationsTr extends AppLocalizations {
   String trialReminderLastBodyPlay(String name, int minutes) {
     return '$name bu hafta $minutes dakika oynadı. Yarından itibaren Premium yıllık planla devam eder.';
   }
+
+  @override
+  String get paywallStepToday => 'Bugün: Tüm oyunlar açılır';
+
+  @override
+  String get paywallStepRemind => '5. gün: Size hatırlatırız';
+
+  @override
+  String get paywallStepCharged =>
+      '7. gün: Ücretlendirilir, dilediğiniz an iptal edebilirsiniz';
+
+  @override
+  String get paywallStepTrialEnds => '7. gün: Deneme biter, ücret alınmaz';
+
+  @override
+  String get paywallCompareFree => 'Ücretsiz: Her temada 3 oyun';
+
+  @override
+  String get paywallComparePremium =>
+      'Premium: Tüm oyunlar + 5 çocuk profili + ilerleme raporları';
 }

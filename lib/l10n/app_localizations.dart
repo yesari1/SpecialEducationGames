@@ -2784,6 +2784,42 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'{name} played {minutes} minutes this week. Premium continues on the yearly plan from tomorrow.'**
   String trialReminderLastBodyPlay(String name, int minutes);
+
+  /// 2.0.61 paywall: trial timeline / free vs Premium.
+  ///
+  /// In en, this message translates to:
+  /// **'Today: Every game unlocks'**
+  String get paywallStepToday;
+
+  /// 2.0.61 paywall: trial timeline / free vs Premium.
+  ///
+  /// In en, this message translates to:
+  /// **'Day 5: We remind you'**
+  String get paywallStepRemind;
+
+  /// 2.0.61 paywall: trial timeline / free vs Premium.
+  ///
+  /// In en, this message translates to:
+  /// **'Day 7: You\'re charged, cancel anytime'**
+  String get paywallStepCharged;
+
+  /// 2.0.61 paywall: trial timeline / free vs Premium.
+  ///
+  /// In en, this message translates to:
+  /// **'Day 7: The trial ends, no charge'**
+  String get paywallStepTrialEnds;
+
+  /// 2.0.61 paywall: trial timeline / free vs Premium.
+  ///
+  /// In en, this message translates to:
+  /// **'Free: 3 games per theme'**
+  String get paywallCompareFree;
+
+  /// 2.0.61 paywall: trial timeline / free vs Premium.
+  ///
+  /// In en, this message translates to:
+  /// **'Premium: Every game + 5 child profiles + progress reports'**
+  String get paywallComparePremium;
 }
 
 class _AppLocalizationsDelegate

@@ -290,6 +290,9 @@ test('funnel: anonymous install doc, each step stamped once, admin-only listing'
   // 2.0.61: the offer again on app open and the discount shown are allowed fields.
   await assertSucceeds(setDoc(doc(anon,`funnel/${id}`),{paywallReopenAt:serverTimestamp(),discountShownAt:serverTimestamp()},{merge:true}));
   await assertFails(setDoc(doc(anon,`funnel/${id}`),{paywallReopens:1},{merge:true}));
+  // 2.0.61: plan chosen, store sheet, first payment / paid trial start, end and first renewal.
+  await assertSucceeds(setDoc(doc(anon,`funnel/${id}`),{planSelectedAt:serverTimestamp(),purchaseSheetOpenedAt:serverTimestamp(),firstPaymentAt:serverTimestamp(),trialPaidStartAt:serverTimestamp(),subscriptionEndedAt:serverTimestamp(),firstRenewalAt:serverTimestamp()},{merge:true}));
+  await assertFails(setDoc(doc(anon,`funnel/${id}`),{secondRenewalAt:serverTimestamp()},{merge:true}));
   await assertFails(getDocs(collection(anon,'campaigns')));
   await assertFails(setDoc(doc(db('alice'),'campaigns/c1'),{title:'x'}));
   await assertSucceeds(setDoc(doc(db('admin'),'campaigns/c1'),{title:'x'}));

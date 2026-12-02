@@ -1022,5 +1022,11 @@
   "trialReminder2DaysBodyPlay": "{name} bu hafta {minutes} dakika oynadı. Deneme bitince Premium yıllık planla devam eder.",
   "trialReminderLastTitle": "Bugün ücretsiz denemenin son günü",
   "trialReminderLastBody": "{name} bu hafta {minutes} dakika oynadı. Kaldığı yerden devam etmesi için Premium'a geçebilirsiniz.",
-  "trialReminderLastBodyPlay": "{name} bu hafta {minutes} dakika oynadı. Yarından itibaren Premium yıllık planla devam eder."
+  "trialReminderLastBodyPlay": "{name} bu hafta {minutes} dakika oynadı. Yarından itibaren Premium yıllık planla devam eder.",
+  "paywallStepToday": "Bugün: Tüm oyunlar açılır",
+  "paywallStepRemind": "5. gün: Size hatırlatırız",
+  "paywallStepCharged": "7. gün: Ücretlendirilir, dilediğiniz an iptal edebilirsiniz",
+  "paywallStepTrialEnds": "7. gün: Deneme biter, ücret alınmaz",
+  "paywallCompareFree": "Ücretsiz: Her temada 3 oyun",
+  "paywallComparePremium": "Premium: Tüm oyunlar + 5 çocuk profili + ilerleme raporları"
 }

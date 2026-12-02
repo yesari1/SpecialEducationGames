@@ -1510,5 +1510,29 @@
         "type": "int"
       }
     }
+  },
+  "paywallStepToday": "Today: Every game unlocks",
+  "@paywallStepToday": {
+    "description": "2.0.61 paywall: trial timeline / free vs Premium."
+  },
+  "paywallStepRemind": "Day 5: We remind you",
+  "@paywallStepRemind": {
+    "description": "2.0.61 paywall: trial timeline / free vs Premium."
+  },
+  "paywallStepCharged": "Day 7: You're charged, cancel anytime",
+  "@paywallStepCharged": {
+    "description": "2.0.61 paywall: trial timeline / free vs Premium."
+  },
+  "paywallStepTrialEnds": "Day 7: The trial ends, no charge",
+  "@paywallStepTrialEnds": {
+    "description": "2.0.61 paywall: trial timeline / free vs Premium."
+  },
+  "paywallCompareFree": "Free: 3 games per theme",
+  "@paywallCompareFree": {
+    "description": "2.0.61 paywall: trial timeline / free vs Premium."
+  },
+  "paywallComparePremium": "Premium: Every game + 5 child profiles + progress reports",
+  "@paywallComparePremium": {
+    "description": "2.0.61 paywall: trial timeline / free vs Premium."
   }
 }

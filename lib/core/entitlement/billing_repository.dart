@@ -192,7 +192,15 @@ class BillingRepository extends ChangeNotifier {
   String? error;
 
   /// A new purchase went through (not a restore); for the install funnel.
-  final void Function()? onPurchased;
+  /// [playTrial]: bought with Play's 7-day trial offer.
+  final void Function(bool playTrial)? onPurchased;
+
+  /// The store's purchase sheet opened (for the install funnel).
+  final void Function()? onSheetOpened;
+
+  /// A subscription this device had is no longer reported by the store
+  /// (cancelled and run out, refunded or expired); for the install funnel.
+  final void Function()? onSubscriptionEnded;
 
   /// Base plan of the purchase sheet that is open (monthly or yearly).
   String? _buyingPlan;
@@ -200,8 +208,13 @@ class BillingRepository extends ChangeNotifier {
   /// The active subscription purchase Play reported (for a plan change).
   GooglePlayPurchaseDetails? ownedSubscription;
 
-  BillingRepository(this.entitlement, {InAppPurchase? store, this.onPurchased})
-    : store = store ?? InAppPurchase.instance;
+  BillingRepository(
+    this.entitlement, {
+    InAppPurchase? store,
+    this.onPurchased,
+    this.onSheetOpened,
+    this.onSubscriptionEnded,
+  }) : store = store ?? InAppPurchase.instance;
 
   /// Plans were asked for at least once (the app start does that).
   bool started = false;
@@ -428,10 +441,12 @@ class BillingRepository extends ChangeNotifier {
     if (plan != null && entitlement.subscriptionPlan != plan) {
       await entitlement.setSubscriptionPlan(plan);
     }
+    final hadSubscription = entitlement.storeActive;
     await entitlement.confirmStoreState(
       plan != null,
       lifetime: current.any((p) => p.productID == BillingProducts.lifetime),
     );
+    if (hadSubscription && plan == null) onSubscriptionEnded?.call();
     final times = [
       for (final p in current)
         if (int.tryParse(p.transactionDate ?? '') case final ms?)
@@ -486,10 +501,15 @@ class BillingRepository extends ChangeNotifier {
         _storeReportedPending = false;
         pending = false;
       }
+      final hadSubscription = entitlement.storeActive;
+      final subscribed = current.any(
+        (p) => p.productID == BillingProducts.subscription,
+      );
       await entitlement.confirmStoreState(
-        current.any((p) => p.productID == BillingProducts.subscription),
+        subscribed,
         lifetime: current.any((p) => p.productID == BillingProducts.lifetime),
       );
+      if (hadSubscription && !subscribed) onSubscriptionEnded?.call();
       // Purchase time Play reports for what is owned (milliseconds).
       final times = [
         for (final p in current)
@@ -535,6 +555,7 @@ class BillingRepository extends ChangeNotifier {
           purchaseParam: PurchaseParam(productDetails: plan.product),
         );
         if (!launched) pending = false;
+        if (launched) onSheetOpened?.call();
         notifyListeners();
         return;
       }
@@ -558,6 +579,7 @@ class BillingRepository extends ChangeNotifier {
         ),
       );
       if (!launched) pending = false;
+      if (launched) onSheetOpened?.call();
     } catch (_) {
       error = 'purchase_error';
       pending = false;
@@ -587,6 +609,10 @@ class BillingRepository extends ChangeNotifier {
           p.status == PurchaseStatus.restored) {
         if (p.status == PurchaseStatus.purchased) {
           final plan = _buyingPlan;
+          final playTrial =
+              p.productID == BillingProducts.subscription &&
+              plan == 'yearly' &&
+              _buyingOffer == BillingOffer.trial;
           if (p.productID == BillingProducts.subscription &&
               (plan == 'monthly' || plan == 'yearly')) {
             await entitlement.setSubscriptionPlan(plan!);
@@ -596,7 +622,7 @@ class BillingRepository extends ChangeNotifier {
               await entitlement.setPlayTrialStarted(entitlement.now());
             }
           }
-          onPurchased?.call();
+          onPurchased?.call(playTrial);
         }
         if (_apple && p.status == PurchaseStatus.purchased) {
           // StoreKit verified this transaction: unlock at once. A restore

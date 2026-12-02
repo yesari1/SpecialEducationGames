@@ -484,6 +484,12 @@ class AppState extends ChangeNotifier {
     'paywallBack',
     'paywallReopen',
     'discountShown',
+    'planSelected',
+    'purchaseSheetOpened',
+    'firstPayment',
+    'trialPaidStart',
+    'subscriptionEnded',
+    'firstRenewal',
   ];
 
   /// Stamps `<step>At` once ([_funnelSteps]); the rules reject a second
@@ -963,7 +969,17 @@ class AppState extends ChangeNotifier {
     );
     billing = BillingRepository(
       entitlement,
-      onPurchased: () => unawaited(funnelStep('purchased')),
+      onPurchased: (playTrial) {
+        unawaited(funnelStep('purchased'));
+        // The first purchase; with Play's card trial that is the trial start.
+        unawaited(funnelStep('firstPayment'));
+        if (playTrial) unawaited(funnelStep('trialPaidStart'));
+      },
+      onSheetOpened: () => unawaited(funnelStep('purchaseSheetOpened')),
+      onSubscriptionEnded: () {
+        unawaited(funnelStep('subscriptionEnded'));
+        unawaited(db.setPreference(_subStartKey, ''));
+      },
     );
     autoSync = AutoSummarySync(
       enabled: () => cloudSync,
@@ -983,6 +999,43 @@ class AppState extends ChangeNotifier {
       _reminderTrial = trial;
       if (!_disposed) unawaited(refreshTrialReminder());
     });
+    billing.addListener(() => unawaited(_checkFirstRenewal()));
+  }
+
+  static const _subStartKey = 'funnel.subscriptionStart';
+
+  /// Best effort on the device: the subscription is still on after its
+  /// first paid period (from the earliest purchase time seen; Play's
+  /// card trial week comes first), so it renewed once (`firstRenewalAt`).
+  Future<void> _checkFirstRenewal() async {
+    try {
+      final e = entitlement;
+      final bought = e.purchasedAt;
+      if (_disposed ||
+          e.source != PremiumSource.subscription ||
+          bought == null) {
+        return;
+      }
+      if (await db.preference('funnel.sent.firstRenewal') == 'true') return;
+      var start = DateTime.tryParse(await db.preference(_subStartKey) ?? '');
+      if (start == null || bought.isBefore(start)) {
+        start = bought;
+        await db.setPreference(_subStartKey, start.toUtc().toIso8601String());
+      }
+      var paidFrom = start;
+      final trial = e.playTrialStartedAt;
+      if (trial != null && trial.difference(start).abs().inDays < 2) {
+        paidFrom = trial.add(
+          const Duration(days: EntitlementService.playTrialDays),
+        );
+      }
+      final period = e.subscriptionPlan == 'monthly'
+          ? const Duration(days: 31)
+          : const Duration(days: 366);
+      if (DateTime.now().isAfter(paidFrom.add(period))) {
+        await funnelStep('firstRenewal');
+      }
+    } catch (_) {}
   }
 
   bool? _reminderPaid;

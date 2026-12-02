@@ -1585,4 +1585,23 @@ class AppLocalizationsEn extends AppLocalizations {
   String trialReminderLastBodyPlay(String name, int minutes) {
     return '$name played $minutes minutes this week. Premium continues on the yearly plan from tomorrow.';
   }
+
+  @override
+  String get paywallStepToday => 'Today: Every game unlocks';
+
+  @override
+  String get paywallStepRemind => 'Day 5: We remind you';
+
+  @override
+  String get paywallStepCharged => 'Day 7: You\'re charged, cancel anytime';
+
+  @override
+  String get paywallStepTrialEnds => 'Day 7: The trial ends, no charge';
+
+  @override
+  String get paywallCompareFree => 'Free: 3 games per theme';
+
+  @override
+  String get paywallComparePremium =>
+      'Premium: Every game + 5 child profiles + progress reports';
 }

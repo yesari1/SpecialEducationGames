@@ -150,6 +150,12 @@ class _PaywallViewState extends State<PaywallView> {
         plans.firstOrNull;
   }
 
+  /// A plan row tapped (null: the free-trial row).
+  void _choose(String? planId) {
+    s.funnelStep('planSelected');
+    setState(() => _selected = planId);
+  }
+
   /// While the trial is unused and no plan is tapped, the one button
   /// starts it.
   bool get _startsTrial => _trialRow && _plan == null;
@@ -316,39 +322,110 @@ class _PaywallViewState extends State<PaywallView> {
         ),
       ],
     );
-    Widget benefit(String text) => Padding(
-      padding: const EdgeInsets.symmetric(vertical: 4),
+    // "Label: text" with the label in bold.
+    InlineSpan labelled(String text, TextStyle style) {
+      final i = text.indexOf(':');
+      return TextSpan(
+        style: style,
+        children: [
+          TextSpan(
+            text: i < 0 ? '' : text.substring(0, i + 1),
+            style: const TextStyle(fontWeight: FontWeight.w900),
+          ),
+          TextSpan(text: i < 0 ? text : text.substring(i + 1)),
+        ],
+      );
+    }
+
+    // Free vs Premium, in two short lines (instead of three check marks).
+    Widget compareLine(String text, IconData icon, Color color) => Padding(
+      padding: const EdgeInsets.symmetric(vertical: 2),
       child: Row(
         mainAxisSize: MainAxisSize.min,
+        crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          const Icon(
-            Icons.check_circle_rounded,
-            size: 22,
-            color: SegColors.turquoise,
-          ),
+          Icon(icon, size: 20, color: color),
           const SizedBox(width: SegSpace.s2),
           Flexible(
-            child: Text(
-              text,
-              style: SegText.body.copyWith(
-                color: SegColors.ink,
-                fontWeight: FontWeight.w700,
+            child: Text.rich(
+              labelled(
+                text,
+                SegText.label.copyWith(
+                  color: SegColors.ink,
+                  fontWeight: FontWeight.w600,
+                ),
               ),
+              maxLines: 2,
             ),
           ),
         ],
       ),
     );
     final benefits = Column(
-      key: const ValueKey('paywall-benefits'),
+      key: const ValueKey('paywall-compare'),
       crossAxisAlignment: CrossAxisAlignment.start,
       mainAxisSize: MainAxisSize.min,
       children: [
-        benefit(l10n.subscriptionAllGames),
-        benefit(l10n.subscriptionProfiles),
-        benefit(l10n.subscriptionAdFree),
+        compareLine(
+          l10n.paywallCompareFree,
+          Icons.lock_outline_rounded,
+          SegColors.inkSoft,
+        ),
+        compareLine(
+          l10n.paywallComparePremium,
+          Icons.workspace_premium_rounded,
+          SegColors.turquoise,
+        ),
       ],
     );
+
+    // What happens during the free trial (only while a trial row is on
+    // offer): Play's card trial is charged on day 7, the no-card one ends.
+    final Widget? timeline;
+    if (!e.isPaid && _trialRow) {
+      Widget step(IconData icon, String text) => Padding(
+        padding: const EdgeInsets.symmetric(vertical: 1),
+        child: Row(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            Icon(icon, size: 18, color: SegColors.turquoiseDeep),
+            const SizedBox(width: SegSpace.s2),
+            Flexible(
+              child: FittedBox(
+                fit: BoxFit.scaleDown,
+                alignment: Alignment.centerLeft,
+                child: Text.rich(
+                  labelled(
+                    text,
+                    SegText.caption.copyWith(color: SegColors.ink),
+                  ),
+                  maxLines: 1,
+                ),
+              ),
+            ),
+          ],
+        ),
+      );
+      timeline = Center(
+        child: Column(
+          key: const ValueKey('paywall-timeline'),
+          mainAxisSize: MainAxisSize.min,
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            step(Icons.lock_open_rounded, l10n.paywallStepToday),
+            step(Icons.notifications_active_rounded, l10n.paywallStepRemind),
+            _playTrialPlan != null
+                ? step(Icons.credit_card_rounded, l10n.paywallStepCharged)
+                : step(
+                    Icons.event_available_rounded,
+                    l10n.paywallStepTrialEnds,
+                  ),
+          ],
+        ),
+      );
+    } else {
+      timeline = null;
+    }
 
     final Widget offer;
     if (e.isPaid) {
@@ -384,7 +461,7 @@ class _PaywallViewState extends State<PaywallView> {
               price: '${yearly.product.currencySymbol}0',
               fitSubtitle: true,
               selected: _selected == null,
-              onTap: () => setState(() => _selected = null),
+              onTap: () => _choose(null),
             ),
             const SizedBox(height: SegSpace.s2),
           ] else if (_trialOffered) ...[
@@ -399,7 +476,7 @@ class _PaywallViewState extends State<PaywallView> {
                   : '${s.billing.plans.first.product.currencySymbol}0',
               fitSubtitle: true,
               selected: _selected == null,
-              onTap: () => setState(() => _selected = null),
+              onTap: () => _choose(null),
             ),
             const SizedBox(height: SegSpace.s2),
           ],
@@ -432,7 +509,7 @@ class _PaywallViewState extends State<PaywallView> {
                 strikePriceNote: true,
                 badge: l10n.paywallDiscountBadge(discountPercent),
                 selected: chosen?.id == plan.id,
-                onTap: () => setState(() => _selected = plan.id),
+                onTap: () => _choose(plan.id),
               )
             else
               _PlanRow(
@@ -459,7 +536,7 @@ class _PaywallViewState extends State<PaywallView> {
                 },
                 badge: plan.id == 'yearly' ? l10n.paywallBestValue : null,
                 selected: chosen?.id == plan.id,
-                onTap: () => setState(() => _selected = plan.id),
+                onTap: () => _choose(plan.id),
               ),
             const SizedBox(height: SegSpace.s2),
           ],
@@ -685,7 +762,14 @@ class _PaywallViewState extends State<PaywallView> {
                     child: Column(
                       mainAxisSize: MainAxisSize.min,
                       crossAxisAlignment: CrossAxisAlignment.stretch,
-                      children: [offer, actions],
+                      children: [
+                        offer,
+                        if (timeline != null) ...[
+                          timeline,
+                          const SizedBox(height: SegSpace.s2),
+                        ],
+                        actions,
+                      ],
                     ),
                   ),
                 ],
@@ -709,8 +793,12 @@ class _PaywallViewState extends State<PaywallView> {
                 headline,
                 const SizedBox(height: SegSpace.s3),
                 Center(child: benefits),
-                const SizedBox(height: SegSpace.s4),
+                const SizedBox(height: SegSpace.s3),
                 offer,
+                if (timeline != null) ...[
+                  timeline,
+                  const SizedBox(height: SegSpace.s1),
+                ],
                 const SizedBox(height: SegSpace.s2),
                 actions,
               ],
