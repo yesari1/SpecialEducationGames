@@ -387,20 +387,15 @@ class _PaywallViewState extends State<PaywallView> {
         padding: const EdgeInsets.symmetric(vertical: 1),
         child: Row(
           mainAxisSize: MainAxisSize.min,
+          crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             Icon(icon, size: 18, color: SegColors.turquoiseDeep),
             const SizedBox(width: SegSpace.s2),
+            // A long line wraps instead of shrinking to an unreadable size.
             Flexible(
-              child: FittedBox(
-                fit: BoxFit.scaleDown,
-                alignment: Alignment.centerLeft,
-                child: Text.rich(
-                  labelled(
-                    text,
-                    SegText.caption.copyWith(color: SegColors.ink),
-                  ),
-                  maxLines: 1,
-                ),
+              child: Text.rich(
+                labelled(text, SegText.caption.copyWith(color: SegColors.ink)),
+                maxLines: 2,
               ),
             ),
           ],
@@ -813,7 +808,8 @@ class _PaywallViewState extends State<PaywallView> {
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
               SizedBox(
-                height: heroHeight < 70 ? 70 : heroHeight,
+                // The game moments give way first (down to a thin strip).
+                height: heroHeight < 40 ? 40 : heroHeight,
                 child: GameShowcase(
                   key: const ValueKey('paywall-showcase'),
                   animate: !reduced,
