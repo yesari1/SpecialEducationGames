@@ -93,12 +93,12 @@ def provenance(iid, image, made='2026-12-04'):
                     'sha256': hashlib.sha256((ROOT / image).read_bytes()).hexdigest()}}
 
 
-def card(theme_id, slug, tier, tr, en, which_tr, which_en, tags=(), image=None, word=True):
+def card(theme_id, slug, tier, tr, en, which_tr, which_en, tags=(), image=None, word=True, en_said=None):
     """A card of a theme: its picture, name clip and "Hangisi ...?" clip."""
     iid = f'{theme_id}.{slug}'
     image = image or f'assets/images/{theme_id}/{slug}.webp'
     end_tr = '!' if word else '.'
-    name = say(f'{theme_id}/{slug}_selected', tr + end_tr, en + '.', 'word' if word else 'sentence')
+    name = say(f'{theme_id}/{slug}_selected', tr + end_tr, (en_said or en) + '.', 'word' if word else 'sentence')
     which = say(f'{theme_id}/{slug}_which', which_tr, which_en)
     return {'id': iid, 'theme': theme_id, 'tier': tier, 'chapter': 1, 'tags': list(tags),
             'name': {'tr': tr, 'en': en}, 'images': [image] if exists(image) else [],
@@ -728,8 +728,21 @@ MONEY = [
 VALUE = {'coin_1tl': 100, 'coin_50kr': 50, 'coin_25kr': 25, 'coin_10kr': 10, 'coin_5kr': 5, 'coin_1kr': 1,
          'note_5': 500, 'note_10': 1000, 'note_20': 2000, 'note_50': 5000, 'note_100': 10000, 'note_200': 20000}
 money_items = []
+# The English voice stumbles over digits before "lira" and over "kuruş":
+# it reads the words instead (the card still shows the number).
+EN_SAID = {'1': 'One', '5': 'Five', '10': 'Ten', '20': 'Twenty', '25': 'Twenty-five', '50': 'Fifty',
+           '100': 'A hundred', '200': 'Two hundred'}
+
+
+def en_words(en):
+    number, unit = en.split(' ', 1)
+    return f"{EN_SAID[number]} {'kurush' if unit == 'kuruş' else unit}"
+
+
 for slug, tag, tier, tr, en in MONEY:
-    x = card('money', slug, tier, tr, en, f'{tr} hangisi?', f'Find {en}.', tags=[tag], word=False)
+    said = en_words(en)
+    x = card('money', slug, tier, tr, en, f'{tr} hangisi?', f'Which one is {said[0].lower() + said[1:]}?',
+             tags=[tag], word=False, en_said=said)
     x['imageProvenance'] = {}
     if x['images']:
         x['imageProvenance'] = {x['images'][0]: {
@@ -791,10 +804,11 @@ for slug, tr, tr_said, en, tier in LETTERS:
     iid = f'letters.{slug}'
     audio, which = {}, {}
     if tr:
-        audio['tr'] = line('tr', f'assets/audio/tr/letters/{slug}_selected.mp3', tr_said + '!', 'word')
+        # A letter's name alone was misheard ("Be!" -> "Ve"); with "harfi" it is clear.
+        audio['tr'] = line('tr', f'assets/audio/tr/letters/{slug}_selected.mp3', f'{tr_said} harfi.')
         which['tr'] = line('tr', f'assets/audio/tr/letters/{slug}_which.mp3', f'{tr_said} harfi hangisi?')
     if en:
-        audio['en'] = line('en', f'assets/audio/en/letters/{slug}_selected.mp3', f'{en}!')
+        audio['en'] = line('en', f'assets/audio/en/letters/{slug}_selected.mp3', f'The letter {en}.')
         which['en'] = line('en', f'assets/audio/en/letters/{slug}_which.mp3', f'Which one is the letter {en}?')
     tags = [] if tr and en else ['only_tr' if tr else 'only_en']
     letter_items.append({'id': iid, 'theme': 'letters', 'tier': tier, 'chapter': 1, 'tags': tags,

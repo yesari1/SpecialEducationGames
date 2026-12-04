@@ -4076,7 +4076,7 @@
   {
     "path": "assets/audio/en/money/coin_1tl_selected.mp3",
     "lang": "en",
-    "text": "1 lira.",
+    "text": "One lira.",
     "kind": "sentence"
   },
   {
@@ -4088,7 +4088,7 @@
   {
     "path": "assets/audio/en/money/coin_1tl_which.mp3",
     "lang": "en",
-    "text": "Find 1 lira.",
+    "text": "Which one is one lira?",
     "kind": "sentence"
   },
   {
@@ -4100,7 +4100,7 @@
   {
     "path": "assets/audio/en/money/coin_50kr_selected.mp3",
     "lang": "en",
-    "text": "50 kuruş.",
+    "text": "Fifty kurush.",
     "kind": "sentence"
   },
   {
@@ -4112,7 +4112,7 @@
   {
     "path": "assets/audio/en/money/coin_50kr_which.mp3",
     "lang": "en",
-    "text": "Find 50 kuruş.",
+    "text": "Which one is fifty kurush?",
     "kind": "sentence"
   },
   {
@@ -4124,7 +4124,7 @@
   {
     "path": "assets/audio/en/money/coin_25kr_selected.mp3",
     "lang": "en",
-    "text": "25 kuruş.",
+    "text": "Twenty-five kurush.",
     "kind": "sentence"
   },
   {
@@ -4136,7 +4136,7 @@
   {
     "path": "assets/audio/en/money/coin_25kr_which.mp3",
     "lang": "en",
-    "text": "Find 25 kuruş.",
+    "text": "Which one is twenty-five kurush?",
     "kind": "sentence"
   },
   {
@@ -4148,7 +4148,7 @@
   {
     "path": "assets/audio/en/money/coin_10kr_selected.mp3",
     "lang": "en",
-    "text": "10 kuruş.",
+    "text": "Ten kurush.",
     "kind": "sentence"
   },
   {
@@ -4160,7 +4160,7 @@
   {
     "path": "assets/audio/en/money/coin_10kr_which.mp3",
     "lang": "en",
-    "text": "Find 10 kuruş.",
+    "text": "Which one is ten kurush?",
     "kind": "sentence"
   },
   {
@@ -4172,7 +4172,7 @@
   {
     "path": "assets/audio/en/money/coin_5kr_selected.mp3",
     "lang": "en",
-    "text": "5 kuruş.",
+    "text": "Five kurush.",
     "kind": "sentence"
   },
   {
@@ -4184,7 +4184,7 @@
   {
     "path": "assets/audio/en/money/coin_5kr_which.mp3",
     "lang": "en",
-    "text": "Find 5 kuruş.",
+    "text": "Which one is five kurush?",
     "kind": "sentence"
   },
   {
@@ -4196,7 +4196,7 @@
   {
     "path": "assets/audio/en/money/coin_1kr_selected.mp3",
     "lang": "en",
-    "text": "1 kuruş.",
+    "text": "One kurush.",
     "kind": "sentence"
   },
   {
@@ -4208,7 +4208,7 @@
   {
     "path": "assets/audio/en/money/coin_1kr_which.mp3",
     "lang": "en",
-    "text": "Find 1 kuruş.",
+    "text": "Which one is one kurush?",
     "kind": "sentence"
   },
   {
@@ -4220,7 +4220,7 @@
   {
     "path": "assets/audio/en/money/note_5_selected.mp3",
     "lang": "en",
-    "text": "5 lira.",
+    "text": "Five lira.",
     "kind": "sentence"
   },
   {
@@ -4232,7 +4232,7 @@
   {
     "path": "assets/audio/en/money/note_5_which.mp3",
     "lang": "en",
-    "text": "Find 5 lira.",
+    "text": "Which one is five lira?",
     "kind": "sentence"
   },
   {
@@ -4244,7 +4244,7 @@
   {
     "path": "assets/audio/en/money/note_10_selected.mp3",
     "lang": "en",
-    "text": "10 lira.",
+    "text": "Ten lira.",
     "kind": "sentence"
   },
   {
@@ -4256,7 +4256,7 @@
   {
     "path": "assets/audio/en/money/note_10_which.mp3",
     "lang": "en",
-    "text": "Find 10 lira.",
+    "text": "Which one is ten lira?",
     "kind": "sentence"
   },
   {
@@ -4268,7 +4268,7 @@
   {
     "path": "assets/audio/en/money/note_20_selected.mp3",
     "lang": "en",
-    "text": "20 lira.",
+    "text": "Twenty lira.",
     "kind": "sentence"
   },
   {
@@ -4280,7 +4280,7 @@
   {
     "path": "assets/audio/en/money/note_20_which.mp3",
     "lang": "en",
-    "text": "Find 20 lira.",
+    "text": "Which one is twenty lira?",
     "kind": "sentence"
   },
   {
@@ -4292,7 +4292,7 @@
   {
     "path": "assets/audio/en/money/note_50_selected.mp3",
     "lang": "en",
-    "text": "50 lira.",
+    "text": "Fifty lira.",
     "kind": "sentence"
   },
   {
@@ -4304,7 +4304,7 @@
   {
     "path": "assets/audio/en/money/note_50_which.mp3",
     "lang": "en",
-    "text": "Find 50 lira.",
+    "text": "Which one is fifty lira?",
     "kind": "sentence"
   },
   {
@@ -4316,7 +4316,7 @@
   {
     "path": "assets/audio/en/money/note_100_selected.mp3",
     "lang": "en",
-    "text": "100 lira.",
+    "text": "A hundred lira.",
     "kind": "sentence"
   },
   {
@@ -4328,7 +4328,7 @@
   {
     "path": "assets/audio/en/money/note_100_which.mp3",
     "lang": "en",
-    "text": "Find 100 lira.",
+    "text": "Which one is a hundred lira?",
     "kind": "sentence"
   },
   {
@@ -4340,7 +4340,7 @@
   {
     "path": "assets/audio/en/money/note_200_selected.mp3",
     "lang": "en",
-    "text": "200 lira.",
+    "text": "Two hundred lira.",
     "kind": "sentence"
   },
   {
@@ -4352,7 +4352,7 @@
   {
     "path": "assets/audio/en/money/note_200_which.mp3",
     "lang": "en",
-    "text": "Find 200 lira.",
+    "text": "Which one is two hundred lira?",
     "kind": "sentence"
   },
   {
@@ -4610,8 +4610,8 @@
   {
     "path": "assets/audio/tr/letters/a_selected.mp3",
     "lang": "tr",
-    "text": "A!",
-    "kind": "word"
+    "text": "A harfi.",
+    "kind": "sentence"
   },
   {
     "path": "assets/audio/tr/letters/a_which.mp3",
@@ -4622,7 +4622,7 @@
   {
     "path": "assets/audio/en/letters/a_selected.mp3",
     "lang": "en",
-    "text": "A!",
+    "text": "The letter A.",
     "kind": "sentence"
   },
   {
@@ -4634,8 +4634,8 @@
   {
     "path": "assets/audio/tr/letters/b_selected.mp3",
     "lang": "tr",
-    "text": "Be!",
-    "kind": "word"
+    "text": "Be harfi.",
+    "kind": "sentence"
   },
   {
     "path": "assets/audio/tr/letters/b_which.mp3",
@@ -4646,7 +4646,7 @@
   {
     "path": "assets/audio/en/letters/b_selected.mp3",
     "lang": "en",
-    "text": "B!",
+    "text": "The letter B.",
     "kind": "sentence"
   },
   {
@@ -4658,8 +4658,8 @@
   {
     "path": "assets/audio/tr/letters/c_selected.mp3",
     "lang": "tr",
-    "text": "Ce!",
-    "kind": "word"
+    "text": "Ce harfi.",
+    "kind": "sentence"
   },
   {
     "path": "assets/audio/tr/letters/c_which.mp3",
@@ -4670,7 +4670,7 @@
   {
     "path": "assets/audio/en/letters/c_selected.mp3",
     "lang": "en",
-    "text": "C!",
+    "text": "The letter C.",
     "kind": "sentence"
   },
   {
@@ -4682,8 +4682,8 @@
   {
     "path": "assets/audio/tr/letters/cc_selected.mp3",
     "lang": "tr",
-    "text": "Çe!",
-    "kind": "word"
+    "text": "Çe harfi.",
+    "kind": "sentence"
   },
   {
     "path": "assets/audio/tr/letters/cc_which.mp3",
@@ -4694,8 +4694,8 @@
   {
     "path": "assets/audio/tr/letters/d_selected.mp3",
     "lang": "tr",
-    "text": "De!",
-    "kind": "word"
+    "text": "De harfi.",
+    "kind": "sentence"
   },
   {
     "path": "assets/audio/tr/letters/d_which.mp3",
@@ -4706,7 +4706,7 @@
   {
     "path": "assets/audio/en/letters/d_selected.mp3",
     "lang": "en",
-    "text": "D!",
+    "text": "The letter D.",
     "kind": "sentence"
   },
   {
@@ -4718,8 +4718,8 @@
   {
     "path": "assets/audio/tr/letters/e_selected.mp3",
     "lang": "tr",
-    "text": "E!",
-    "kind": "word"
+    "text": "E harfi.",
+    "kind": "sentence"
   },
   {
     "path": "assets/audio/tr/letters/e_which.mp3",
@@ -4730,7 +4730,7 @@
   {
     "path": "assets/audio/en/letters/e_selected.mp3",
     "lang": "en",
-    "text": "E!",
+    "text": "The letter E.",
     "kind": "sentence"
   },
   {
@@ -4742,8 +4742,8 @@
   {
     "path": "assets/audio/tr/letters/f_selected.mp3",
     "lang": "tr",
-    "text": "Fe!",
-    "kind": "word"
+    "text": "Fe harfi.",
+    "kind": "sentence"
   },
   {
     "path": "assets/audio/tr/letters/f_which.mp3",
@@ -4754,7 +4754,7 @@
   {
     "path": "assets/audio/en/letters/f_selected.mp3",
     "lang": "en",
-    "text": "F!",
+    "text": "The letter F.",
     "kind": "sentence"
   },
   {
@@ -4766,8 +4766,8 @@
   {
     "path": "assets/audio/tr/letters/g_selected.mp3",
     "lang": "tr",
-    "text": "Ge!",
-    "kind": "word"
+    "text": "Ge harfi.",
+    "kind": "sentence"
   },
   {
     "path": "assets/audio/tr/letters/g_which.mp3",
@@ -4778,7 +4778,7 @@
   {
     "path": "assets/audio/en/letters/g_selected.mp3",
     "lang": "en",
-    "text": "G!",
+    "text": "The letter G.",
     "kind": "sentence"
   },
   {
@@ -4790,8 +4790,8 @@
   {
     "path": "assets/audio/tr/letters/gg_selected.mp3",
     "lang": "tr",
-    "text": "Yumuşak ge!",
-    "kind": "word"
+    "text": "Yumuşak ge harfi.",
+    "kind": "sentence"
   },
   {
     "path": "assets/audio/tr/letters/gg_which.mp3",
@@ -4802,8 +4802,8 @@
   {
     "path": "assets/audio/tr/letters/h_selected.mp3",
     "lang": "tr",
-    "text": "He!",
-    "kind": "word"
+    "text": "He harfi.",
+    "kind": "sentence"
   },
   {
     "path": "assets/audio/tr/letters/h_which.mp3",
@@ -4814,7 +4814,7 @@
   {
     "path": "assets/audio/en/letters/h_selected.mp3",
     "lang": "en",
-    "text": "H!",
+    "text": "The letter H.",
     "kind": "sentence"
   },
   {
@@ -4826,8 +4826,8 @@
   {
     "path": "assets/audio/tr/letters/ii_selected.mp3",
     "lang": "tr",
-    "text": "I!",
-    "kind": "word"
+    "text": "I harfi.",
+    "kind": "sentence"
   },
   {
     "path": "assets/audio/tr/letters/ii_which.mp3",
@@ -4838,8 +4838,8 @@
   {
     "path": "assets/audio/tr/letters/i_selected.mp3",
     "lang": "tr",
-    "text": "İ!",
-    "kind": "word"
+    "text": "İ harfi.",
+    "kind": "sentence"
   },
   {
     "path": "assets/audio/tr/letters/i_which.mp3",
@@ -4850,7 +4850,7 @@
   {
     "path": "assets/audio/en/letters/i_selected.mp3",
     "lang": "en",
-    "text": "I!",
+    "text": "The letter I.",
     "kind": "sentence"
   },
   {
@@ -4862,8 +4862,8 @@
   {
     "path": "assets/audio/tr/letters/j_selected.mp3",
     "lang": "tr",
-    "text": "Je!",
-    "kind": "word"
+    "text": "Je harfi.",
+    "kind": "sentence"
   },
   {
     "path": "assets/audio/tr/letters/j_which.mp3",
@@ -4874,7 +4874,7 @@
   {
     "path": "assets/audio/en/letters/j_selected.mp3",
     "lang": "en",
-    "text": "J!",
+    "text": "The letter J.",
     "kind": "sentence"
   },
   {
@@ -4886,8 +4886,8 @@
   {
     "path": "assets/audio/tr/letters/k_selected.mp3",
     "lang": "tr",
-    "text": "Ke!",
-    "kind": "word"
+    "text": "Ke harfi.",
+    "kind": "sentence"
   },
   {
     "path": "assets/audio/tr/letters/k_which.mp3",
@@ -4898,7 +4898,7 @@
   {
     "path": "assets/audio/en/letters/k_selected.mp3",
     "lang": "en",
-    "text": "K!",
+    "text": "The letter K.",
     "kind": "sentence"
   },
   {
@@ -4910,8 +4910,8 @@
   {
     "path": "assets/audio/tr/letters/l_selected.mp3",
     "lang": "tr",
-    "text": "Le!",
-    "kind": "word"
+    "text": "Le harfi.",
+    "kind": "sentence"
   },
   {
     "path": "assets/audio/tr/letters/l_which.mp3",
@@ -4922,7 +4922,7 @@
   {
     "path": "assets/audio/en/letters/l_selected.mp3",
     "lang": "en",
-    "text": "L!",
+    "text": "The letter L.",
     "kind": "sentence"
   },
   {
@@ -4934,8 +4934,8 @@
   {
     "path": "assets/audio/tr/letters/m_selected.mp3",
     "lang": "tr",
-    "text": "Me!",
-    "kind": "word"
+    "text": "Me harfi.",
+    "kind": "sentence"
   },
   {
     "path": "assets/audio/tr/letters/m_which.mp3",
@@ -4946,7 +4946,7 @@
   {
     "path": "assets/audio/en/letters/m_selected.mp3",
     "lang": "en",
-    "text": "M!",
+    "text": "The letter M.",
     "kind": "sentence"
   },
   {
@@ -4958,8 +4958,8 @@
   {
     "path": "assets/audio/tr/letters/n_selected.mp3",
     "lang": "tr",
-    "text": "Ne!",
-    "kind": "word"
+    "text": "Ne harfi.",
+    "kind": "sentence"
   },
   {
     "path": "assets/audio/tr/letters/n_which.mp3",
@@ -4970,7 +4970,7 @@
   {
     "path": "assets/audio/en/letters/n_selected.mp3",
     "lang": "en",
-    "text": "N!",
+    "text": "The letter N.",
     "kind": "sentence"
   },
   {
@@ -4982,8 +4982,8 @@
   {
     "path": "assets/audio/tr/letters/o_selected.mp3",
     "lang": "tr",
-    "text": "O!",
-    "kind": "word"
+    "text": "O harfi.",
+    "kind": "sentence"
   },
   {
     "path": "assets/audio/tr/letters/o_which.mp3",
@@ -4994,7 +4994,7 @@
   {
     "path": "assets/audio/en/letters/o_selected.mp3",
     "lang": "en",
-    "text": "O!",
+    "text": "The letter O.",
     "kind": "sentence"
   },
   {
@@ -5006,8 +5006,8 @@
   {
     "path": "assets/audio/tr/letters/oo_selected.mp3",
     "lang": "tr",
-    "text": "Ö!",
-    "kind": "word"
+    "text": "Ö harfi.",
+    "kind": "sentence"
   },
   {
     "path": "assets/audio/tr/letters/oo_which.mp3",
@@ -5018,8 +5018,8 @@
   {
     "path": "assets/audio/tr/letters/p_selected.mp3",
     "lang": "tr",
-    "text": "Pe!",
-    "kind": "word"
+    "text": "Pe harfi.",
+    "kind": "sentence"
   },
   {
     "path": "assets/audio/tr/letters/p_which.mp3",
@@ -5030,7 +5030,7 @@
   {
     "path": "assets/audio/en/letters/p_selected.mp3",
     "lang": "en",
-    "text": "P!",
+    "text": "The letter P.",
     "kind": "sentence"
   },
   {
@@ -5042,8 +5042,8 @@
   {
     "path": "assets/audio/tr/letters/r_selected.mp3",
     "lang": "tr",
-    "text": "Re!",
-    "kind": "word"
+    "text": "Re harfi.",
+    "kind": "sentence"
   },
   {
     "path": "assets/audio/tr/letters/r_which.mp3",
@@ -5054,7 +5054,7 @@
   {
     "path": "assets/audio/en/letters/r_selected.mp3",
     "lang": "en",
-    "text": "R!",
+    "text": "The letter R.",
     "kind": "sentence"
   },
   {
@@ -5066,8 +5066,8 @@
   {
     "path": "assets/audio/tr/letters/s_selected.mp3",
     "lang": "tr",
-    "text": "Se!",
-    "kind": "word"
+    "text": "Se harfi.",
+    "kind": "sentence"
   },
   {
     "path": "assets/audio/tr/letters/s_which.mp3",
@@ -5078,7 +5078,7 @@
   {
     "path": "assets/audio/en/letters/s_selected.mp3",
     "lang": "en",
-    "text": "S!",
+    "text": "The letter S.",
     "kind": "sentence"
   },
   {
@@ -5090,8 +5090,8 @@
   {
     "path": "assets/audio/tr/letters/ss_selected.mp3",
     "lang": "tr",
-    "text": "Şe!",
-    "kind": "word"
+    "text": "Şe harfi.",
+    "kind": "sentence"
   },
   {
     "path": "assets/audio/tr/letters/ss_which.mp3",
@@ -5102,8 +5102,8 @@
   {
     "path": "assets/audio/tr/letters/t_selected.mp3",
     "lang": "tr",
-    "text": "Te!",
-    "kind": "word"
+    "text": "Te harfi.",
+    "kind": "sentence"
   },
   {
     "path": "assets/audio/tr/letters/t_which.mp3",
@@ -5114,7 +5114,7 @@
   {
     "path": "assets/audio/en/letters/t_selected.mp3",
     "lang": "en",
-    "text": "T!",
+    "text": "The letter T.",
     "kind": "sentence"
   },
   {
@@ -5126,8 +5126,8 @@
   {
     "path": "assets/audio/tr/letters/u_selected.mp3",
     "lang": "tr",
-    "text": "U!",
-    "kind": "word"
+    "text": "U harfi.",
+    "kind": "sentence"
   },
   {
     "path": "assets/audio/tr/letters/u_which.mp3",
@@ -5138,7 +5138,7 @@
   {
     "path": "assets/audio/en/letters/u_selected.mp3",
     "lang": "en",
-    "text": "U!",
+    "text": "The letter U.",
     "kind": "sentence"
   },
   {
@@ -5150,8 +5150,8 @@
   {
     "path": "assets/audio/tr/letters/uu_selected.mp3",
     "lang": "tr",
-    "text": "Ü!",
-    "kind": "word"
+    "text": "Ü harfi.",
+    "kind": "sentence"
   },
   {
     "path": "assets/audio/tr/letters/uu_which.mp3",
@@ -5162,8 +5162,8 @@
   {
     "path": "assets/audio/tr/letters/v_selected.mp3",
     "lang": "tr",
-    "text": "Ve!",
-    "kind": "word"
+    "text": "Ve harfi.",
+    "kind": "sentence"
   },
   {
     "path": "assets/audio/tr/letters/v_which.mp3",
@@ -5174,7 +5174,7 @@
   {
     "path": "assets/audio/en/letters/v_selected.mp3",
     "lang": "en",
-    "text": "V!",
+    "text": "The letter V.",
     "kind": "sentence"
   },
   {
@@ -5186,8 +5186,8 @@
   {
     "path": "assets/audio/tr/letters/y_selected.mp3",
     "lang": "tr",
-    "text": "Ye!",
-    "kind": "word"
+    "text": "Ye harfi.",
+    "kind": "sentence"
   },
   {
     "path": "assets/audio/tr/letters/y_which.mp3",
@@ -5198,7 +5198,7 @@
   {
     "path": "assets/audio/en/letters/y_selected.mp3",
     "lang": "en",
-    "text": "Y!",
+    "text": "The letter Y.",
     "kind": "sentence"
   },
   {
@@ -5210,8 +5210,8 @@
   {
     "path": "assets/audio/tr/letters/z_selected.mp3",
     "lang": "tr",
-    "text": "Ze!",
-    "kind": "word"
+    "text": "Ze harfi.",
+    "kind": "sentence"
   },
   {
     "path": "assets/audio/tr/letters/z_which.mp3",
@@ -5222,7 +5222,7 @@
   {
     "path": "assets/audio/en/letters/z_selected.mp3",
     "lang": "en",
-    "text": "Z!",
+    "text": "The letter Z.",
     "kind": "sentence"
   },
   {
@@ -5234,7 +5234,7 @@
   {
     "path": "assets/audio/en/letters/q_selected.mp3",
     "lang": "en",
-    "text": "Q!",
+    "text": "The letter Q.",
     "kind": "sentence"
   },
   {
@@ -5246,7 +5246,7 @@
   {
     "path": "assets/audio/en/letters/w_selected.mp3",
     "lang": "en",
-    "text": "W!",
+    "text": "The letter W.",
     "kind": "sentence"
   },
   {
@@ -5258,7 +5258,7 @@
   {
     "path": "assets/audio/en/letters/x_selected.mp3",
     "lang": "en",
-    "text": "X!",
+    "text": "The letter X.",
     "kind": "sentence"
   },
   {
