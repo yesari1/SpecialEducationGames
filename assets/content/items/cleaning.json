@@ -29,6 +29,10 @@
         "createdOn": "2026-11-09",
         "sha256": "1fe4811d4f3065553c188f2eb7f71cd1165e44080e81973936f1e2f669369dc8"
       }
+    },
+    "whichAudio": {
+      "tr": "assets/audio/tr/cleaning/toothbrush_which.mp3",
+      "en": "assets/audio/en/cleaning/toothbrush_which.mp3"
     }
   },
   {
@@ -61,6 +65,10 @@
         "createdOn": "2026-11-09",
         "sha256": "70191e05da4728ae4f66b6e94115db0bc0139a66694f3601aac62ad7f99d850f"
       }
+    },
+    "whichAudio": {
+      "tr": "assets/audio/tr/cleaning/toothpaste_which.mp3",
+      "en": "assets/audio/en/cleaning/toothpaste_which.mp3"
     }
   },
   {
@@ -93,6 +101,10 @@
         "createdOn": "2026-11-09",
         "sha256": "dcfac63da03dde990c7c6da4745e24b16b5e36efe5e49c72eae63202202947b1"
       }
+    },
+    "whichAudio": {
+      "tr": "assets/audio/tr/cleaning/soap_which.mp3",
+      "en": "assets/audio/en/cleaning/soap_which.mp3"
     }
   },
   {
@@ -125,6 +137,10 @@
         "createdOn": "2026-11-09",
         "sha256": "ca4659d9d0bfb7e8723c458f4d69d782929c6efca9a25b0c31b5760b48d6a8b8"
       }
+    },
+    "whichAudio": {
+      "tr": "assets/audio/tr/cleaning/towel_which.mp3",
+      "en": "assets/audio/en/cleaning/towel_which.mp3"
     }
   },
   {
@@ -157,6 +173,10 @@
         "createdOn": "2026-11-15",
         "sha256": "72d6892a79228dbad42908897deb229a2c20e2863cc5171296d94a9f329b88b3"
       }
+    },
+    "whichAudio": {
+      "tr": "assets/audio/tr/cleaning/comb_which.mp3",
+      "en": "assets/audio/en/cleaning/comb_which.mp3"
     }
   },
   {
@@ -189,6 +209,10 @@
         "createdOn": "2026-11-09",
         "sha256": "de3a87babbebc4d321b9764bef35c6b4d24f79ba0c133b8c0b21e8c3064249fc"
       }
+    },
+    "whichAudio": {
+      "tr": "assets/audio/tr/cleaning/shampoo_which.mp3",
+      "en": "assets/audio/en/cleaning/shampoo_which.mp3"
     }
   },
   {
@@ -221,6 +245,10 @@
         "createdOn": "2026-11-09",
         "sha256": "7925ca07f6247d4dd9eae42486d0edb84676458a2282c7a224202be7e86545d2"
       }
+    },
+    "whichAudio": {
+      "tr": "assets/audio/tr/cleaning/tissue_which.mp3",
+      "en": "assets/audio/en/cleaning/tissue_which.mp3"
     }
   },
   {
@@ -253,6 +281,10 @@
         "createdOn": "2026-11-09",
         "sha256": "891ca67d27c041f9bcc3a5a10652a8375d43b3c6e6e815068a4aad598c434e17"
       }
+    },
+    "whichAudio": {
+      "tr": "assets/audio/tr/cleaning/trash_bin_which.mp3",
+      "en": "assets/audio/en/cleaning/trash_bin_which.mp3"
     }
   },
   {
@@ -285,6 +317,10 @@
         "createdOn": "2026-11-15",
         "sha256": "03e66f30a592bec5573311a2b141833235d1641e37808900c73d920a426a1ec7"
       }
+    },
+    "whichAudio": {
+      "tr": "assets/audio/tr/cleaning/tap_which.mp3",
+      "en": "assets/audio/en/cleaning/tap_which.mp3"
     }
   },
   {
@@ -317,6 +353,10 @@
         "createdOn": "2026-11-15",
         "sha256": "0dcd88012862aa728422753d0ac990aa91e9bbee4088f13af88458c45ee3eecc"
       }
+    },
+    "whichAudio": {
+      "tr": "assets/audio/tr/cleaning/bathtub_which.mp3",
+      "en": "assets/audio/en/cleaning/bathtub_which.mp3"
     }
   },
   {
@@ -349,6 +389,10 @@
         "createdOn": "2026-11-09",
         "sha256": "300304d4c5554b218322499aaebd7766f05955836c2201478fe2c2691f2c9d12"
       }
+    },
+    "whichAudio": {
+      "tr": "assets/audio/tr/cleaning/hairbrush_which.mp3",
+      "en": "assets/audio/en/cleaning/hairbrush_which.mp3"
     }
   },
   {
@@ -381,6 +425,10 @@
         "createdOn": "2026-11-09",
         "sha256": "47e43f061d68e29695521a41e1123372064aaca0af5ae3e3833b25104b8cd927"
       }
+    },
+    "whichAudio": {
+      "tr": "assets/audio/tr/cleaning/sponge_which.mp3",
+      "en": "assets/audio/en/cleaning/sponge_which.mp3"
     }
   },
   {
@@ -413,6 +461,10 @@
         "createdOn": "2026-11-09",
         "sha256": "fb5bf61113da613fb02247b20cb1e2a70362c6e4089e3def18212b4a201abaff"
       }
+    },
+    "whichAudio": {
+      "tr": "assets/audio/tr/cleaning/broom_which.mp3",
+      "en": "assets/audio/en/cleaning/broom_which.mp3"
     }
   },
   {
@@ -445,6 +497,10 @@
         "createdOn": "2026-11-09",
         "sha256": "8fe3a3bd642c7885d6ab270b5f02938d53b09e703d036c196ecbcc65e4737809"
       }
+    },
+    "whichAudio": {
+      "tr": "assets/audio/tr/cleaning/dustpan_which.mp3",
+      "en": "assets/audio/en/cleaning/dustpan_which.mp3"
     }
   },
   {
@@ -477,6 +533,10 @@
         "createdOn": "2026-11-09",
         "sha256": "8d8a6f1237bc5b65d06720cf9450cacaf84b1b36e51bad1e845282d902b85ff5"
       }
+    },
+    "whichAudio": {
+      "tr": "assets/audio/tr/cleaning/mop_which.mp3",
+      "en": "assets/audio/en/cleaning/mop_which.mp3"
     }
   },
   {
@@ -509,6 +569,10 @@
         "createdOn": "2026-11-09",
         "sha256": "3f833b6adc5f152930116531466e47cc605689045838f93cb37d07657d1f017e"
       }
+    },
+    "whichAudio": {
+      "tr": "assets/audio/tr/cleaning/bucket_which.mp3",
+      "en": "assets/audio/en/cleaning/bucket_which.mp3"
     }
   },
   {
@@ -541,6 +605,10 @@
         "createdOn": "2026-11-09",
         "sha256": "1cf26d46787010f74c02d0acd7f84c908e4828e8ac176e61478676ae504b8c3e"
       }
+    },
+    "whichAudio": {
+      "tr": "assets/audio/tr/cleaning/toilet_paper_which.mp3",
+      "en": "assets/audio/en/cleaning/toilet_paper_which.mp3"
     }
   },
   {
@@ -573,6 +641,10 @@
         "createdOn": "2026-11-09",
         "sha256": "46e634e6ebcbdb4014303b2e7e614a6202e2d5cdbaf65646a59fd476b66e1e59"
       }
+    },
+    "whichAudio": {
+      "tr": "assets/audio/tr/cleaning/washing_machine_which.mp3",
+      "en": "assets/audio/en/cleaning/washing_machine_which.mp3"
     }
   },
   {
@@ -605,6 +677,10 @@
         "createdOn": "2026-11-09",
         "sha256": "c4720221452d1ac21eedd1188931d746148716d94cd3cf55940014dde93a6bf3"
       }
+    },
+    "whichAudio": {
+      "tr": "assets/audio/tr/cleaning/hair_dryer_which.mp3",
+      "en": "assets/audio/en/cleaning/hair_dryer_which.mp3"
     }
   },
   {
@@ -637,6 +713,10 @@
         "createdOn": "2026-11-09",
         "sha256": "371e64833b77436ae2401782af059bb3e4dab0ff9941e48783962e8b5899b3c2"
       }
+    },
+    "whichAudio": {
+      "tr": "assets/audio/tr/cleaning/nail_clipper_which.mp3",
+      "en": "assets/audio/en/cleaning/nail_clipper_which.mp3"
     }
   },
   {
@@ -669,6 +749,10 @@
         "createdOn": "2026-11-09",
         "sha256": "48111e89c542c0aede882e79fc01110aebda6db7f8e30618a144bf5c1df8d530"
       }
+    },
+    "whichAudio": {
+      "tr": "assets/audio/tr/cleaning/vacuum_which.mp3",
+      "en": "assets/audio/en/cleaning/vacuum_which.mp3"
     }
   },
   {
@@ -701,6 +785,10 @@
         "createdOn": "2026-11-09",
         "sha256": "682a632cc3c6ae8fcbbc71be4c18ed3d164554ffe88709519b581c7a419d0668"
       }
+    },
+    "whichAudio": {
+      "tr": "assets/audio/tr/cleaning/laundry_basket_which.mp3",
+      "en": "assets/audio/en/cleaning/laundry_basket_which.mp3"
     }
   },
   {
@@ -733,6 +821,10 @@
         "createdOn": "2026-11-09",
         "sha256": "93b3490376cd722b345ba4cef6443824c1cd6834c3c25ea0bbbd700dbeee8a71"
       }
+    },
+    "whichAudio": {
+      "tr": "assets/audio/tr/cleaning/clothespin_which.mp3",
+      "en": "assets/audio/en/cleaning/clothespin_which.mp3"
     }
   },
   {
@@ -765,6 +857,10 @@
         "createdOn": "2026-11-15",
         "sha256": "aeeea6f6c78364bba570ecd780f87264cd4622c4a11d2feafb2a121ff4b09b6f"
       }
+    },
+    "whichAudio": {
+      "tr": "assets/audio/tr/cleaning/drying_rack_which.mp3",
+      "en": "assets/audio/en/cleaning/drying_rack_which.mp3"
     }
   },
   {
@@ -797,6 +893,10 @@
         "createdOn": "2026-11-09",
         "sha256": "65ea3fba39fa3891f1e399fb65152483fd39c05c3c772845a432064db5efb036"
       }
+    },
+    "whichAudio": {
+      "tr": "assets/audio/tr/cleaning/detergent_which.mp3",
+      "en": "assets/audio/en/cleaning/detergent_which.mp3"
     }
   },
   {
@@ -829,6 +929,10 @@
         "createdOn": "2026-11-09",
         "sha256": "a3b42a06ffe341b2703239a99fd96f57aed0029cda2a1c332bd05b08ea444826"
       }
+    },
+    "whichAudio": {
+      "tr": "assets/audio/tr/cleaning/rubber_gloves_which.mp3",
+      "en": "assets/audio/en/cleaning/rubber_gloves_which.mp3"
     }
   },
   {
@@ -861,6 +965,10 @@
         "createdOn": "2026-11-09",
         "sha256": "ee18e385fd4d43f381daa82700975884ff5d704920ccb0f2d428a28c2d04822a"
       }
+    },
+    "whichAudio": {
+      "tr": "assets/audio/tr/cleaning/bath_sponge_which.mp3",
+      "en": "assets/audio/en/cleaning/bath_sponge_which.mp3"
     }
   },
   {
@@ -893,6 +1001,10 @@
         "createdOn": "2026-11-15",
         "sha256": "9c56b67a4100ecd0b0cd3e1fc6e59d012f19f1cf8d41d4a3c1acee6436c1e8bf"
       }
+    },
+    "whichAudio": {
+      "tr": "assets/audio/tr/cleaning/shower_which.mp3",
+      "en": "assets/audio/en/cleaning/shower_which.mp3"
     }
   }
 ]

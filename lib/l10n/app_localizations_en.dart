@@ -1706,4 +1706,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get obAskSay => 'Says it';
+
+  @override
+  String get gameDidIt => 'Did it!';
 }

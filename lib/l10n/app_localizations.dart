@@ -3000,6 +3000,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Says it'**
   String get obAskSay;
+
+  /// Sen de Yap: the grown-up taps it when the child did the movement.
+  ///
+  /// In en, this message translates to:
+  /// **'Did it!'**
+  String get gameDidIt;
 }
 
 class _AppLocalizationsDelegate

@@ -16,7 +16,11 @@
       "tr": "assets/audio/tr/school/ball_selected.mp3",
       "en": "assets/audio/en/school/ball_selected.mp3"
     },
-    "sfx": null
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/school/ball_which.mp3",
+      "en": "assets/audio/en/school/ball_which.mp3"
+    }
   },
   {
     "id": "school.doll",
@@ -35,7 +39,11 @@
       "tr": "assets/audio/tr/school/doll_selected.mp3",
       "en": "assets/audio/en/school/doll_selected.mp3"
     },
-    "sfx": null
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/school/doll_which.mp3",
+      "en": "assets/audio/en/school/doll_which.mp3"
+    }
   },
   {
     "id": "school.teddy_bear",
@@ -54,7 +62,11 @@
       "tr": "assets/audio/tr/school/teddy_bear_selected.mp3",
       "en": "assets/audio/en/school/teddy_bear_selected.mp3"
     },
-    "sfx": null
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/school/teddy_bear_which.mp3",
+      "en": "assets/audio/en/school/teddy_bear_which.mp3"
+    }
   },
   {
     "id": "school.toy_car",
@@ -73,7 +85,11 @@
       "tr": "assets/audio/tr/school/toy_car_selected.mp3",
       "en": "assets/audio/en/school/toy_car_selected.mp3"
     },
-    "sfx": null
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/school/toy_car_which.mp3",
+      "en": "assets/audio/en/school/toy_car_which.mp3"
+    }
   },
   {
     "id": "school.blocks",
@@ -92,7 +108,11 @@
       "tr": "assets/audio/tr/school/blocks_selected.mp3",
       "en": "assets/audio/en/school/blocks_selected.mp3"
     },
-    "sfx": null
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/school/blocks_which.mp3",
+      "en": "assets/audio/en/school/blocks_which.mp3"
+    }
   },
   {
     "id": "school.balloon",
@@ -111,7 +131,11 @@
       "tr": "assets/audio/tr/school/balloon_selected.mp3",
       "en": "assets/audio/en/school/balloon_selected.mp3"
     },
-    "sfx": null
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/school/balloon_which.mp3",
+      "en": "assets/audio/en/school/balloon_which.mp3"
+    }
   },
   {
     "id": "school.pencil",
@@ -130,7 +154,11 @@
       "tr": "assets/audio/tr/school/pencil_selected.mp3",
       "en": "assets/audio/en/school/pencil_selected.mp3"
     },
-    "sfx": null
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/school/pencil_which.mp3",
+      "en": "assets/audio/en/school/pencil_which.mp3"
+    }
   },
   {
     "id": "school.crayon",
@@ -149,7 +177,11 @@
       "tr": "assets/audio/tr/school/crayon_selected.mp3",
       "en": "assets/audio/en/school/crayon_selected.mp3"
     },
-    "sfx": null
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/school/crayon_which.mp3",
+      "en": "assets/audio/en/school/crayon_which.mp3"
+    }
   },
   {
     "id": "school.book",
@@ -168,7 +200,11 @@
       "tr": "assets/audio/tr/school/book_selected.mp3",
       "en": "assets/audio/en/school/book_selected.mp3"
     },
-    "sfx": null
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/school/book_which.mp3",
+      "en": "assets/audio/en/school/book_which.mp3"
+    }
   },
   {
     "id": "school.school_bag",
@@ -187,7 +223,11 @@
       "tr": "assets/audio/tr/school/school_bag_selected.mp3",
       "en": "assets/audio/en/school/school_bag_selected.mp3"
     },
-    "sfx": null
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/school/school_bag_which.mp3",
+      "en": "assets/audio/en/school/school_bag_which.mp3"
+    }
   },
   {
     "id": "school.slide",
@@ -206,7 +246,11 @@
       "tr": "assets/audio/tr/school/slide_selected.mp3",
       "en": "assets/audio/en/school/slide_selected.mp3"
     },
-    "sfx": null
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/school/slide_which.mp3",
+      "en": "assets/audio/en/school/slide_which.mp3"
+    }
   },
   {
     "id": "school.swing",
@@ -225,7 +269,11 @@
       "tr": "assets/audio/tr/school/swing_selected.mp3",
       "en": "assets/audio/en/school/swing_selected.mp3"
     },
-    "sfx": null
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/school/swing_which.mp3",
+      "en": "assets/audio/en/school/swing_which.mp3"
+    }
   },
   {
     "id": "school.puzzle",
@@ -244,7 +292,11 @@
       "tr": "assets/audio/tr/school/puzzle_selected.mp3",
       "en": "assets/audio/en/school/puzzle_selected.mp3"
     },
-    "sfx": null
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/school/puzzle_which.mp3",
+      "en": "assets/audio/en/school/puzzle_which.mp3"
+    }
   },
   {
     "id": "school.kite",
@@ -263,7 +315,11 @@
       "tr": "assets/audio/tr/school/kite_selected.mp3",
       "en": "assets/audio/en/school/kite_selected.mp3"
     },
-    "sfx": null
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/school/kite_which.mp3",
+      "en": "assets/audio/en/school/kite_which.mp3"
+    }
   },
   {
     "id": "school.eraser",
@@ -282,7 +338,11 @@
       "tr": "assets/audio/tr/school/eraser_selected.mp3",
       "en": "assets/audio/en/school/eraser_selected.mp3"
     },
-    "sfx": null
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/school/eraser_which.mp3",
+      "en": "assets/audio/en/school/eraser_which.mp3"
+    }
   },
   {
     "id": "school.sharpener",
@@ -301,7 +361,11 @@
       "tr": "assets/audio/tr/school/sharpener_selected.mp3",
       "en": "assets/audio/en/school/sharpener_selected.mp3"
     },
-    "sfx": null
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/school/sharpener_which.mp3",
+      "en": "assets/audio/en/school/sharpener_which.mp3"
+    }
   },
   {
     "id": "school.notebook",
@@ -320,7 +384,11 @@
       "tr": "assets/audio/tr/school/notebook_selected.mp3",
       "en": "assets/audio/en/school/notebook_selected.mp3"
     },
-    "sfx": null
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/school/notebook_which.mp3",
+      "en": "assets/audio/en/school/notebook_which.mp3"
+    }
   },
   {
     "id": "school.scissors",
@@ -340,7 +408,11 @@
       "tr": "assets/audio/tr/school/scissors_selected.mp3",
       "en": "assets/audio/en/school/scissors_selected.mp3"
     },
-    "sfx": null
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/school/scissors_which.mp3",
+      "en": "assets/audio/en/school/scissors_which.mp3"
+    }
   },
   {
     "id": "school.glue",
@@ -359,7 +431,11 @@
       "tr": "assets/audio/tr/school/glue_selected.mp3",
       "en": "assets/audio/en/school/glue_selected.mp3"
     },
-    "sfx": null
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/school/glue_which.mp3",
+      "en": "assets/audio/en/school/glue_which.mp3"
+    }
   },
   {
     "id": "school.ruler",
@@ -378,7 +454,11 @@
       "tr": "assets/audio/tr/school/ruler_selected.mp3",
       "en": "assets/audio/en/school/ruler_selected.mp3"
     },
-    "sfx": null
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/school/ruler_which.mp3",
+      "en": "assets/audio/en/school/ruler_which.mp3"
+    }
   },
   {
     "id": "school.board",
@@ -397,7 +477,11 @@
       "tr": "assets/audio/tr/school/board_selected.mp3",
       "en": "assets/audio/en/school/board_selected.mp3"
     },
-    "sfx": null
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/school/board_which.mp3",
+      "en": "assets/audio/en/school/board_which.mp3"
+    }
   },
   {
     "id": "school.jump_rope",
@@ -416,7 +500,11 @@
       "tr": "assets/audio/tr/school/jump_rope_selected.mp3",
       "en": "assets/audio/en/school/jump_rope_selected.mp3"
     },
-    "sfx": null
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/school/jump_rope_which.mp3",
+      "en": "assets/audio/en/school/jump_rope_which.mp3"
+    }
   },
   {
     "id": "school.seesaw",
@@ -435,7 +523,11 @@
       "tr": "assets/audio/tr/school/seesaw_selected.mp3",
       "en": "assets/audio/en/school/seesaw_selected.mp3"
     },
-    "sfx": null
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/school/seesaw_which.mp3",
+      "en": "assets/audio/en/school/seesaw_which.mp3"
+    }
   },
   {
     "id": "school.sandbox",
@@ -454,7 +546,11 @@
       "tr": "assets/audio/tr/school/sandbox_selected.mp3",
       "en": "assets/audio/en/school/sandbox_selected.mp3"
     },
-    "sfx": null
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/school/sandbox_which.mp3",
+      "en": "assets/audio/en/school/sandbox_which.mp3"
+    }
   },
   {
     "id": "school.bucket_spade",
@@ -473,7 +569,11 @@
       "tr": "assets/audio/tr/school/bucket_spade_selected.mp3",
       "en": "assets/audio/en/school/bucket_spade_selected.mp3"
     },
-    "sfx": null
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/school/bucket_spade_which.mp3",
+      "en": "assets/audio/en/school/bucket_spade_which.mp3"
+    }
   },
   {
     "id": "school.play_dough",
@@ -492,7 +592,11 @@
       "tr": "assets/audio/tr/school/play_dough_selected.mp3",
       "en": "assets/audio/en/school/play_dough_selected.mp3"
     },
-    "sfx": null
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/school/play_dough_which.mp3",
+      "en": "assets/audio/en/school/play_dough_which.mp3"
+    }
   },
   {
     "id": "school.paintbrush",
@@ -511,7 +615,11 @@
       "tr": "assets/audio/tr/school/paintbrush_selected.mp3",
       "en": "assets/audio/en/school/paintbrush_selected.mp3"
     },
-    "sfx": null
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/school/paintbrush_which.mp3",
+      "en": "assets/audio/en/school/paintbrush_which.mp3"
+    }
   },
   {
     "id": "school.whistle",
@@ -530,7 +638,11 @@
       "tr": "assets/audio/tr/school/whistle_selected.mp3",
       "en": "assets/audio/en/school/whistle_selected.mp3"
     },
-    "sfx": null
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/school/whistle_which.mp3",
+      "en": "assets/audio/en/school/whistle_which.mp3"
+    }
   },
   {
     "id": "school.watercolor",
@@ -549,7 +661,11 @@
       "tr": "assets/audio/tr/school/watercolor_selected.mp3",
       "en": "assets/audio/en/school/watercolor_selected.mp3"
     },
-    "sfx": null
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/school/watercolor_which.mp3",
+      "en": "assets/audio/en/school/watercolor_which.mp3"
+    }
   },
   {
     "id": "school.chalk",
@@ -568,7 +684,11 @@
       "tr": "assets/audio/tr/school/chalk_selected.mp3",
       "en": "assets/audio/en/school/chalk_selected.mp3"
     },
-    "sfx": null
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/school/chalk_which.mp3",
+      "en": "assets/audio/en/school/chalk_which.mp3"
+    }
   },
   {
     "id": "school.pencil_case",
@@ -587,7 +707,11 @@
       "tr": "assets/audio/tr/school/pencil_case_selected.mp3",
       "en": "assets/audio/en/school/pencil_case_selected.mp3"
     },
-    "sfx": null
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/school/pencil_case_which.mp3",
+      "en": "assets/audio/en/school/pencil_case_which.mp3"
+    }
   },
   {
     "id": "school.globe",
@@ -606,7 +730,11 @@
       "tr": "assets/audio/tr/school/globe_selected.mp3",
       "en": "assets/audio/en/school/globe_selected.mp3"
     },
-    "sfx": null
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/school/globe_which.mp3",
+      "en": "assets/audio/en/school/globe_which.mp3"
+    }
   },
   {
     "id": "school.school_desk",
@@ -625,7 +753,11 @@
       "tr": "assets/audio/tr/school/school_desk_selected.mp3",
       "en": "assets/audio/en/school/school_desk_selected.mp3"
     },
-    "sfx": null
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/school/school_desk_which.mp3",
+      "en": "assets/audio/en/school/school_desk_which.mp3"
+    }
   },
   {
     "id": "school.school_bell",
@@ -644,7 +776,11 @@
       "tr": "assets/audio/tr/school/school_bell_selected.mp3",
       "en": "assets/audio/en/school/school_bell_selected.mp3"
     },
-    "sfx": null
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/school/school_bell_which.mp3",
+      "en": "assets/audio/en/school/school_bell_which.mp3"
+    }
   },
   {
     "id": "school.computer",
@@ -663,7 +799,11 @@
       "tr": "assets/audio/tr/school/computer_selected.mp3",
       "en": "assets/audio/en/school/computer_selected.mp3"
     },
-    "sfx": null
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/school/computer_which.mp3",
+      "en": "assets/audio/en/school/computer_which.mp3"
+    }
   },
   {
     "id": "school.climbing_frame",
@@ -682,7 +822,11 @@
       "tr": "assets/audio/tr/school/climbing_frame_selected.mp3",
       "en": "assets/audio/en/school/climbing_frame_selected.mp3"
     },
-    "sfx": null
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/school/climbing_frame_which.mp3",
+      "en": "assets/audio/en/school/climbing_frame_which.mp3"
+    }
   },
   {
     "id": "school.spinning_top",
@@ -701,7 +845,11 @@
       "tr": "assets/audio/tr/school/spinning_top_selected.mp3",
       "en": "assets/audio/en/school/spinning_top_selected.mp3"
     },
-    "sfx": null
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/school/spinning_top_which.mp3",
+      "en": "assets/audio/en/school/spinning_top_which.mp3"
+    }
   },
   {
     "id": "school.yoyo",
@@ -720,7 +868,11 @@
       "tr": "assets/audio/tr/school/yoyo_selected.mp3",
       "en": "assets/audio/en/school/yoyo_selected.mp3"
     },
-    "sfx": null
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/school/yoyo_which.mp3",
+      "en": "assets/audio/en/school/yoyo_which.mp3"
+    }
   },
   {
     "id": "school.marbles",
@@ -739,7 +891,11 @@
       "tr": "assets/audio/tr/school/marbles_selected.mp3",
       "en": "assets/audio/en/school/marbles_selected.mp3"
     },
-    "sfx": null
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/school/marbles_which.mp3",
+      "en": "assets/audio/en/school/marbles_which.mp3"
+    }
   },
   {
     "id": "school.toy_robot",
@@ -758,7 +914,11 @@
       "tr": "assets/audio/tr/school/toy_robot_selected.mp3",
       "en": "assets/audio/en/school/toy_robot_selected.mp3"
     },
-    "sfx": null
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/school/toy_robot_which.mp3",
+      "en": "assets/audio/en/school/toy_robot_which.mp3"
+    }
   },
   {
     "id": "school.dominoes",
@@ -777,7 +937,11 @@
       "tr": "assets/audio/tr/school/dominoes_selected.mp3",
       "en": "assets/audio/en/school/dominoes_selected.mp3"
     },
-    "sfx": null
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/school/dominoes_which.mp3",
+      "en": "assets/audio/en/school/dominoes_which.mp3"
+    }
   },
   {
     "id": "school.hula_hoop",
@@ -796,6 +960,10 @@
       "tr": "assets/audio/tr/school/hula_hoop_selected.mp3",
       "en": "assets/audio/en/school/hula_hoop_selected.mp3"
     },
-    "sfx": null
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/school/hula_hoop_which.mp3",
+      "en": "assets/audio/en/school/hula_hoop_which.mp3"
+    }
   }
 ]

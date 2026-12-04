@@ -3724,5 +3724,141 @@
         "sha256": "13277fabb28b6237940ba9d556d560d6da4a68d59b474166d4daea91d9067c84"
       }
     }
+  },
+  {
+    "id": "emoji.happy",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "",
+      "en": ""
+    },
+    "images": [
+      "assets/images/emoji/happy.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/emotions/happy_selected.mp3",
+      "en": "assets/audio/en/emotions/happy_selected.mp3"
+    },
+    "tags": []
+  },
+  {
+    "id": "emoji.sad",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "",
+      "en": ""
+    },
+    "images": [
+      "assets/images/emoji/sad.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/emotions/sad_selected.mp3",
+      "en": "assets/audio/en/emotions/sad_selected.mp3"
+    },
+    "tags": []
+  },
+  {
+    "id": "emoji.angry",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "",
+      "en": ""
+    },
+    "images": [
+      "assets/images/emoji/angry.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/emotions/angry_selected.mp3",
+      "en": "assets/audio/en/emotions/angry_selected.mp3"
+    },
+    "tags": []
+  },
+  {
+    "id": "emoji.scared",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "",
+      "en": ""
+    },
+    "images": [
+      "assets/images/emoji/scared.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/emotions/scared_selected.mp3",
+      "en": "assets/audio/en/emotions/scared_selected.mp3"
+    },
+    "tags": []
+  },
+  {
+    "id": "emoji.surprised",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "",
+      "en": ""
+    },
+    "images": [
+      "assets/images/emoji/surprised.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/emotions/surprised_selected.mp3",
+      "en": "assets/audio/en/emotions/surprised_selected.mp3"
+    },
+    "tags": []
+  },
+  {
+    "id": "emoji.sleepy",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "",
+      "en": ""
+    },
+    "images": [
+      "assets/images/emoji/sleepy.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/emotions/sleepy_selected.mp3",
+      "en": "assets/audio/en/emotions/sleepy_selected.mp3"
+    },
+    "tags": []
+  },
+  {
+    "id": "emoji.laughing",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "",
+      "en": ""
+    },
+    "images": [
+      "assets/images/emoji/laughing.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/emotions/laughing_selected.mp3",
+      "en": "assets/audio/en/emotions/laughing_selected.mp3"
+    },
+    "tags": []
+  },
+  {
+    "id": "emoji.calm",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "",
+      "en": ""
+    },
+    "images": [
+      "assets/images/emoji/calm.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/emotions/calm_selected.mp3",
+      "en": "assets/audio/en/emotions/calm_selected.mp3"
+    },
+    "tags": []
   }
 ]

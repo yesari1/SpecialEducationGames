@@ -11,6 +11,7 @@ import '../widgets/scene_game_view.dart';
 import '../widgets/music_views.dart';
 import '../widgets/round_choices_view.dart';
 import '../widgets/counted_objects.dart';
+import '../widgets/basamak_views.dart';
 
 part 'basamak_templates.dart';
 
@@ -56,10 +57,10 @@ class ModeContext {
   /// numbers theme keeps to the band's number range.
   List<ContentItem> pool() {
     final band = this.band;
-    final items = content.pool(
-      themeId,
-      band?.contentTier(difficulty) ?? difficulty,
-    );
+    final items = content
+        .pool(themeId, band?.contentTier(difficulty) ?? difficulty)
+        .where((x) => x.inLanguage(locale))
+        .toList();
     if (band == null || themeId != 'numbers') return items;
     final limit = band.maxNumber(difficulty);
     final inRange = items
@@ -194,6 +195,7 @@ class IdentifyTemplate extends GameTemplate {
     if (ctx.themeId != 'numbers' &&
         ctx.themeId != 'colors' &&
         ctx.themeId != 'shapes' &&
+        ctx.themeId != 'letters' &&
         ctx.gameId != 'G02' &&
         ctx.gameId != 'G55') {
       pool = pool.where((x) => x.images.isNotEmpty).toList();
@@ -870,7 +872,9 @@ class PairTemplate extends GameTemplate {
     final rounds = game.rounds
         .where(
           (r) =>
-              poolIds.contains(r.target) &&
+              (r.choices.isNotEmpty
+                  ? ctx.content.anyItem(r.target) != null
+                  : poolIds.contains(r.target)) &&
               (r.who == null || r.who == ctx.who) &&
               (r.stimulus == null || ctx.content.anyItem(r.stimulus!) != null),
         )
@@ -885,15 +889,24 @@ class PairTemplate extends GameTemplate {
     final round = options[random.nextInt(options.length)];
     _last = round.textFor('tr');
     ctx.scheduler.used.add(key(round));
-    final target = pool.firstWhere((x) => x.id == round.target);
+    // A round with cards of its own (the steps of one sequence) offers only
+    // those.
+    final cards = round.choices.isEmpty
+        ? pool
+        : [for (final id in round.choices) ?ctx.content.anyItem(id)];
+    final target = cards.firstWhere((x) => x.id == round.target);
     final right = game.rightFor(round);
     final wrong =
-        pool
+        cards
             .where((x) => !right.contains(x.id) && !round.avoid.contains(x.id))
             .toList()
           ..shuffle(random);
     final dropOn = game.look == 'basket' || game.look == 'drop';
-    final size = dropOn ? min(ctx.choiceCount, 3) : ctx.choiceCount;
+    final size = round.choices.isNotEmpty
+        ? min(max(ctx.choiceCount, 2), round.choices.length)
+        : dropOn
+        ? min(ctx.choiceCount, 3)
+        : ctx.choiceCount;
     if (wrong.length < size - 1) throw StateError('Not enough choices');
     final choices = [target, ...wrong.take(size - 1)]..shuffle(random);
     final shown = round.stimulus == null
@@ -1367,6 +1380,27 @@ abstract final class TemplateRegistry {
     'G49' ||
     'G77' => const PairTemplate(),
     'G78' => const CountAlongTemplate(),
+    'G79' => const MemoryTemplate(),
+    'G80' => const HalvesTemplate(),
+    'G84' => const GazeTemplate(),
+    'G85' => const ImitateTemplate(),
+    'G88' || 'G89' || 'G100' => const TraceTemplate(),
+    'G91' => const SizeOrderTemplate(),
+    'G95' => const MoneyFindTemplate('coin'),
+    'G96' => const MoneyFindTemplate('note'),
+    'G98' => const ClockTemplate(),
+    'G99' => const IdentifyTemplate(),
+    'G101' => const WordBuildTemplate(),
+    'G81' ||
+    'G82' ||
+    'G83' ||
+    'G86' ||
+    'G87' ||
+    'G90' ||
+    'G92' ||
+    'G93' ||
+    'G94' ||
+    'G97' => const PairTemplate(),
     'G75' => const EchoTemplate(),
     'G76' => const FreePlayTemplate(),
     'G62' ||

@@ -45,8 +45,7 @@ class BodyMapView extends StatelessWidget {
     // The spots are fractions of the whole picture; PhotoVisual draws only
     // its opaque part, so the board takes that part's shape and the spots
     // move with it.
-    final crop =
-        PhotoVisual.boundsOf(shown) ?? const Rect.fromLTWH(0, 0, 1, 1);
+    final crop = PhotoVisual.boundsOf(shown) ?? const Rect.fromLTWH(0, 0, 1, 1);
     final boardAspect = aspect * crop.width / crop.height;
     final byId = {for (final c in spec.choices) c.id: c};
     // Every place answers; a place that is not one of this round's choices

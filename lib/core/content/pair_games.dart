@@ -29,6 +29,10 @@ class PairRound {
 
   /// Cards never offered in this round, not even as wrong ones.
   final List<String> avoid;
+
+  /// The only cards of this round (a sequence's steps, one object in four
+  /// places); empty uses the game's pool.
+  final List<String> choices;
   const PairRound({
     required this.stimulus,
     required this.target,
@@ -40,6 +44,7 @@ class PairRound {
     this.resultAudio = const {},
     this.who,
     this.avoid = const [],
+    this.choices = const [],
   });
 
   factory PairRound.fromJson(Map<String, dynamic> j) => PairRound(
@@ -55,6 +60,7 @@ class PairRound {
     audio: Map<String, String>.from((j['audio'] ?? const {}) as Map),
     who: j['who'] as String?,
     avoid: List<String>.from((j['avoid'] ?? const []) as List),
+    choices: List<String>.from((j['choices'] ?? const []) as List),
   );
 
   String textFor(String locale) => text[locale] ?? text['tr'] ?? '';

@@ -3293,5 +3293,116 @@
         }
       }
     ]
+  },
+  "G77": {
+    "theme": "emotions",
+    "choicePool": [
+      "emoji.happy",
+      "emoji.sad",
+      "emoji.angry",
+      "emoji.scared",
+      "emoji.surprised",
+      "emoji.sleepy",
+      "emoji.laughing",
+      "emoji.calm"
+    ],
+    "rounds": [
+      {
+        "stimulus": "emotions.happy",
+        "target": "emoji.happy",
+        "text": {
+          "tr": "Bu yüze uyan emojiyi bul.",
+          "en": "Find the emoji that matches this face."
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G77_find.mp3",
+          "en": "assets/audio/en/pairs/G77_find.mp3"
+        }
+      },
+      {
+        "stimulus": "emotions.sad",
+        "target": "emoji.sad",
+        "text": {
+          "tr": "Bu yüze uyan emojiyi bul.",
+          "en": "Find the emoji that matches this face."
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G77_find.mp3",
+          "en": "assets/audio/en/pairs/G77_find.mp3"
+        }
+      },
+      {
+        "stimulus": "emotions.angry",
+        "target": "emoji.angry",
+        "text": {
+          "tr": "Bu yüze uyan emojiyi bul.",
+          "en": "Find the emoji that matches this face."
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G77_find.mp3",
+          "en": "assets/audio/en/pairs/G77_find.mp3"
+        }
+      },
+      {
+        "stimulus": "emotions.scared",
+        "target": "emoji.scared",
+        "text": {
+          "tr": "Bu yüze uyan emojiyi bul.",
+          "en": "Find the emoji that matches this face."
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G77_find.mp3",
+          "en": "assets/audio/en/pairs/G77_find.mp3"
+        }
+      },
+      {
+        "stimulus": "emotions.surprised",
+        "target": "emoji.surprised",
+        "text": {
+          "tr": "Bu yüze uyan emojiyi bul.",
+          "en": "Find the emoji that matches this face."
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G77_find.mp3",
+          "en": "assets/audio/en/pairs/G77_find.mp3"
+        }
+      },
+      {
+        "stimulus": "emotions.sleepy",
+        "target": "emoji.sleepy",
+        "text": {
+          "tr": "Bu yüze uyan emojiyi bul.",
+          "en": "Find the emoji that matches this face."
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G77_find.mp3",
+          "en": "assets/audio/en/pairs/G77_find.mp3"
+        }
+      },
+      {
+        "stimulus": "emotions.laughing",
+        "target": "emoji.laughing",
+        "text": {
+          "tr": "Bu yüze uyan emojiyi bul.",
+          "en": "Find the emoji that matches this face."
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G77_find.mp3",
+          "en": "assets/audio/en/pairs/G77_find.mp3"
+        }
+      },
+      {
+        "stimulus": "emotions.calm",
+        "target": "emoji.calm",
+        "text": {
+          "tr": "Bu yüze uyan emojiyi bul.",
+          "en": "Find the emoji that matches this face."
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G77_find.mp3",
+          "en": "assets/audio/en/pairs/G77_find.mp3"
+        }
+      }
+    ]
   }
 }

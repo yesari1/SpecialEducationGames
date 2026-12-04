@@ -1215,7 +1215,9 @@ class _GameScreenState extends State<GameScreen> with WidgetsBindingObserver {
     // Its place on screen is where a sorted item hops from.
     final visual = HopOriginMarker(
       child: StagedObject(
-        child: ItemVisual(spec.stimulus!, alignment: Alignment.bottomCenter),
+        child: spec.look == ChoiceLook.half
+            ? HalfVisual(spec.stimulus!, right: false)
+            : ItemVisual(spec.stimulus!, alignment: Alignment.bottomCenter),
       ),
     );
     // Once sorted, the item lives in its group (it hops in there). Its
@@ -1269,10 +1271,14 @@ class _GameScreenState extends State<GameScreen> with WidgetsBindingObserver {
         .pool(widget.themeId, effectiveDifficulty)
         .where(
           (x) =>
-              x.images.isNotEmpty ||
-              x.theme == 'colors' ||
-              x.theme == 'numbers' ||
-              x.theme == 'shapes',
+              x.inLanguage(s.locale) &&
+              (x.images.isNotEmpty ||
+                  const {
+                    'colors',
+                    'numbers',
+                    'shapes',
+                    'letters',
+                  }.contains(x.theme)),
         )
         .toList();
     if (items.isEmpty) {

@@ -1672,5 +1672,9 @@
   "obAskSay": "Says it",
   "@obAskSay": {
     "description": "Starting step (Basamak) text."
+  },
+  "gameDidIt": "Did it!",
+  "@gameDidIt": {
+    "description": "Sen de Yap: the grown-up taps it when the child did the movement."
   }
 }

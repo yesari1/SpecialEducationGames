@@ -245,6 +245,14 @@ class ItemVisual extends StatelessWidget {
     if (item.theme == 'numbers') {
       return FittedBox(alignment: alignment, child: StickerNumber(item.slug));
     }
+    // Letters are drawn like numbers, in the app's language (İ / I).
+    if (item.theme == 'letters') {
+      final code = Localizations.maybeLocaleOf(context)?.languageCode;
+      return FittedBox(
+        alignment: alignment,
+        child: StickerNumber(item.name(code == 'en' ? 'en' : 'tr')),
+      );
+    }
     final icons = {
       'car': Icons.directions_car_rounded,
       'bus': Icons.directions_bus_rounded,
@@ -284,6 +292,39 @@ class ItemVisual extends StatelessWidget {
       ),
     );
   }
+}
+
+/// One half of an object ("Diğer Yarısı Nerede?"): the left or the right
+/// half of its picture, the cut in the middle of the picture.
+class HalfVisual extends StatelessWidget {
+  final ContentItem item;
+  final bool right;
+  final Alignment alignment;
+  const HalfVisual(
+    this.item, {
+    super.key,
+    required this.right,
+    this.alignment = Alignment.bottomCenter,
+  });
+  @override
+  Widget build(BuildContext context) => LayoutBuilder(
+    builder: (context, box) => Align(
+      // The two halves meet in the middle: the left half stands at the
+      // right edge of its box, the right half at the left edge.
+      alignment: right ? Alignment.centerLeft : Alignment.centerRight,
+      child: ClipRect(
+        child: Align(
+          alignment: right ? Alignment.centerRight : Alignment.centerLeft,
+          widthFactor: .5,
+          child: SizedBox(
+            width: box.maxWidth,
+            height: box.maxHeight,
+            child: ItemVisual(item, alignment: alignment),
+          ),
+        ),
+      ),
+    ),
+  );
 }
 
 /// Palette for counting numbers: calm, distinct, never neon.

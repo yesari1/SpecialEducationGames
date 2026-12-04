@@ -1,0 +1,146 @@
+[
+  {
+    "path": "assets/audio/tr/explain/food_bread_yiyecek.mp3",
+    "lang": "tr",
+    "text": "Evet, ekmeği yeriz.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/explain/food_bread_yiyecek.mp3",
+    "lang": "en",
+    "text": "Yes, we eat bread.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/explain/food_egg_yiyecek.mp3",
+    "lang": "tr",
+    "text": "Evet, yumurtayı yeriz.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/explain/food_egg_yiyecek.mp3",
+    "lang": "en",
+    "text": "Yes, we eat eggs.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/explain/food_cheese_yiyecek.mp3",
+    "lang": "tr",
+    "text": "Evet, peyniri yeriz.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/explain/food_cheese_yiyecek.mp3",
+    "lang": "en",
+    "text": "Yes, we eat cheese.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/explain/food_cake_yiyecek.mp3",
+    "lang": "tr",
+    "text": "Evet, keki yeriz.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/explain/food_cake_yiyecek.mp3",
+    "lang": "en",
+    "text": "Yes, we eat cake.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/explain/food_ice_cream_yiyecek.mp3",
+    "lang": "tr",
+    "text": "Evet, dondurmayı yeriz.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/explain/food_ice_cream_yiyecek.mp3",
+    "lang": "en",
+    "text": "Yes, we eat ice cream.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/explain/food_pasta_yiyecek.mp3",
+    "lang": "tr",
+    "text": "Evet, makarnayı yeriz.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/explain/food_pasta_yiyecek.mp3",
+    "lang": "en",
+    "text": "Yes, we eat pasta.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/explain/food_soup_yiyecek.mp3",
+    "lang": "tr",
+    "text": "Evet, çorbayı yeriz.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/explain/food_soup_yiyecek.mp3",
+    "lang": "en",
+    "text": "Yes, we eat soup.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/explain/food_cookie_yiyecek.mp3",
+    "lang": "tr",
+    "text": "Evet, kurabiyeyi yeriz.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/explain/food_cookie_yiyecek.mp3",
+    "lang": "en",
+    "text": "Yes, we eat cookies.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/explain/food_simit_yiyecek.mp3",
+    "lang": "tr",
+    "text": "Evet, simidi yeriz.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/explain/food_simit_yiyecek.mp3",
+    "lang": "en",
+    "text": "Yes, we eat simit.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/explain/food_pizza_yiyecek.mp3",
+    "lang": "tr",
+    "text": "Evet, pizzayı yeriz.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/explain/food_pizza_yiyecek.mp3",
+    "lang": "en",
+    "text": "Yes, we eat pizza.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G77_find.mp3",
+    "lang": "tr",
+    "text": "Bu yüze uyan emojiyi bul.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G77_find.mp3",
+    "lang": "en",
+    "text": "Find the emoji that matches this face.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/prompts/count_along.mp3",
+    "lang": "tr",
+    "text": "Hadi birlikte sayalım! Her birine dokun.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/prompts/count_along.mp3",
+    "lang": "en",
+    "text": "Let's count together! Touch each one.",
+    "kind": "sentence"
+  }
+]

@@ -5,6 +5,7 @@
     "tier": "easy",
     "chapter": 1,
     "tags": [
+      "yiyecek",
       "kahvalti"
     ],
     "name": {
@@ -86,6 +87,7 @@
     "tier": "easy",
     "chapter": 1,
     "tags": [
+      "yiyecek",
       "kahvalti"
     ],
     "name": {
@@ -129,6 +131,7 @@
     "tier": "easy",
     "chapter": 1,
     "tags": [
+      "yiyecek",
       "kahvalti"
     ],
     "name": {
@@ -171,7 +174,9 @@
     "theme": "food",
     "tier": "easy",
     "chapter": 1,
-    "tags": [],
+    "tags": [
+      "yiyecek"
+    ],
     "name": {
       "tr": "Yoğurt",
       "en": "Yogurt"
@@ -208,6 +213,7 @@
     "tier": "easy",
     "chapter": 1,
     "tags": [
+      "yiyecek",
       "tatli"
     ],
     "name": {
@@ -251,6 +257,7 @@
     "tier": "easy",
     "chapter": 2,
     "tags": [
+      "yiyecek",
       "tatli",
       "soguk"
     ],
@@ -295,6 +302,7 @@
     "tier": "easy",
     "chapter": 2,
     "tags": [
+      "yiyecek",
       "ogle_aksam"
     ],
     "name": {
@@ -339,6 +347,7 @@
     "tier": "easy",
     "chapter": 2,
     "tags": [
+      "yiyecek",
       "ogle_aksam",
       "sicak"
     ],
@@ -384,6 +393,7 @@
     "tier": "easy",
     "chapter": 2,
     "tags": [
+      "yiyecek",
       "ogle_aksam"
     ],
     "name": {
@@ -403,6 +413,7 @@
     "tier": "easy",
     "chapter": 2,
     "tags": [
+      "yiyecek",
       "tatli"
     ],
     "name": {
@@ -446,6 +457,7 @@
     "tier": "easy",
     "chapter": 2,
     "tags": [
+      "yiyecek",
       "kahvalti"
     ],
     "name": {
@@ -489,6 +501,7 @@
     "tier": "medium",
     "chapter": 3,
     "tags": [
+      "yiyecek",
       "kahvalti"
     ],
     "name": {
@@ -508,6 +521,7 @@
     "tier": "medium",
     "chapter": 3,
     "tags": [
+      "yiyecek",
       "kahvalti"
     ],
     "name": {
@@ -527,6 +541,7 @@
     "tier": "medium",
     "chapter": 3,
     "tags": [
+      "yiyecek",
       "kahvalti"
     ],
     "name": {
@@ -546,6 +561,7 @@
     "tier": "medium",
     "chapter": 3,
     "tags": [
+      "yiyecek",
       "kahvalti"
     ],
     "name": {
@@ -564,7 +580,9 @@
     "theme": "food",
     "tier": "medium",
     "chapter": 3,
-    "tags": [],
+    "tags": [
+      "yiyecek"
+    ],
     "name": {
       "tr": "Sandviç",
       "en": "Sandwich"
@@ -581,7 +599,9 @@
     "theme": "food",
     "tier": "medium",
     "chapter": 3,
-    "tags": [],
+    "tags": [
+      "yiyecek"
+    ],
     "name": {
       "tr": "Pizza",
       "en": "Pizza"
@@ -623,6 +643,7 @@
     "tier": "medium",
     "chapter": 3,
     "tags": [
+      "yiyecek",
       "ogle_aksam"
     ],
     "name": {
@@ -642,6 +663,7 @@
     "tier": "medium",
     "chapter": 3,
     "tags": [
+      "yiyecek",
       "ogle_aksam"
     ],
     "name": {
@@ -660,7 +682,9 @@
     "theme": "food",
     "tier": "medium",
     "chapter": 4,
-    "tags": [],
+    "tags": [
+      "yiyecek"
+    ],
     "name": {
       "tr": "Patates kızartması",
       "en": "French fries"
@@ -678,6 +702,7 @@
     "tier": "medium",
     "chapter": 4,
     "tags": [
+      "yiyecek",
       "tatli"
     ],
     "name": {
@@ -697,6 +722,7 @@
     "tier": "medium",
     "chapter": 4,
     "tags": [
+      "yiyecek",
       "tatli"
     ],
     "name": {
@@ -735,6 +761,7 @@
     "tier": "medium",
     "chapter": 4,
     "tags": [
+      "yiyecek",
       "kahvalti"
     ],
     "name": {
@@ -754,6 +781,7 @@
     "tier": "medium",
     "chapter": 4,
     "tags": [
+      "yiyecek",
       "kahvalti"
     ],
     "name": {
@@ -772,7 +800,9 @@
     "theme": "food",
     "tier": "hard",
     "chapter": 5,
-    "tags": [],
+    "tags": [
+      "yiyecek"
+    ],
     "name": {
       "tr": "Börek",
       "en": "Borek"
@@ -789,7 +819,9 @@
     "theme": "food",
     "tier": "hard",
     "chapter": 5,
-    "tags": [],
+    "tags": [
+      "yiyecek"
+    ],
     "name": {
       "tr": "Mantı",
       "en": "Manti"
@@ -806,7 +838,9 @@
     "theme": "food",
     "tier": "hard",
     "chapter": 5,
-    "tags": [],
+    "tags": [
+      "yiyecek"
+    ],
     "name": {
       "tr": "Dolma",
       "en": "Dolma"
@@ -823,7 +857,9 @@
     "theme": "food",
     "tier": "hard",
     "chapter": 5,
-    "tags": [],
+    "tags": [
+      "yiyecek"
+    ],
     "name": {
       "tr": "Lahmacun",
       "en": "Lahmacun"
@@ -841,6 +877,7 @@
     "tier": "hard",
     "chapter": 5,
     "tags": [
+      "yiyecek",
       "kahvalti"
     ],
     "name": {
@@ -860,6 +897,7 @@
     "tier": "hard",
     "chapter": 5,
     "tags": [
+      "yiyecek",
       "atistirmalik"
     ],
     "name": {
@@ -879,6 +917,7 @@
     "tier": "hard",
     "chapter": 5,
     "tags": [
+      "yiyecek",
       "atistirmalik"
     ],
     "name": {
@@ -898,6 +937,7 @@
     "tier": "hard",
     "chapter": 5,
     "tags": [
+      "yiyecek",
       "atistirmalik"
     ],
     "name": {
@@ -917,6 +957,7 @@
     "tier": "hard",
     "chapter": 6,
     "tags": [
+      "yiyecek",
       "atistirmalik"
     ],
     "name": {
@@ -936,6 +977,7 @@
     "tier": "hard",
     "chapter": 6,
     "tags": [
+      "yiyecek",
       "atistirmalik"
     ],
     "name": {
@@ -955,6 +997,7 @@
     "tier": "hard",
     "chapter": 6,
     "tags": [
+      "yiyecek",
       "kahvalti"
     ],
     "name": {
@@ -973,7 +1016,9 @@
     "theme": "food",
     "tier": "hard",
     "chapter": 6,
-    "tags": [],
+    "tags": [
+      "yiyecek"
+    ],
     "name": {
       "tr": "Mercimek",
       "en": "Lentil"
@@ -991,6 +1036,7 @@
     "tier": "hard",
     "chapter": 6,
     "tags": [
+      "yiyecek",
       "tatli"
     ],
     "name": {

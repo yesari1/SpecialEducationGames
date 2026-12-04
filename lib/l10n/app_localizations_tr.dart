@@ -1666,4 +1666,7 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get obAskSay => 'Söyler';
+
+  @override
+  String get gameDidIt => 'Yaptı!';
 }

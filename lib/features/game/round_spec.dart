@@ -19,7 +19,9 @@ enum GamePromptKey {
 }
 
 /// How answer choices are drawn on the stage.
-enum ChoiceLook { object, silhouette, basket, sound }
+/// [half]: the choices show the right half of their object, the shown
+/// object its left half ("Diğer Yarısı Nerede?").
+enum ChoiceLook { object, silhouette, basket, sound, half }
 
 class RoundSpec {
   final ContentItem target;
@@ -90,6 +92,9 @@ class RoundSpec {
   /// which places in the tune are long notes.
   final List<int> notes;
   final Set<int> longNotes;
+
+  /// Data a template keeps for its own view (positions, guide paths...).
+  final Map<String, Object> extras;
   const RoundSpec({
     required this.target,
     required this.choices,
@@ -122,6 +127,7 @@ class RoundSpec {
     this.plainTargets = false,
     this.notes = const [],
     this.longNotes = const {},
+    this.extras = const {},
   });
   RoundSpec withChoices(
     List<ContentItem> choices, {
@@ -159,6 +165,7 @@ class RoundSpec {
     plainTargets: plainTargets,
     notes: notes,
     longNotes: longNotes,
+    extras: extras,
   );
   RoundSpec asIntroduction() => RoundSpec(
     target: target,

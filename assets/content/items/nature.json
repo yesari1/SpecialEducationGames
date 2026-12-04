@@ -29,6 +29,10 @@
         "createdOn": "2026-11-15",
         "sha256": "f5730ecbe77a0e56dab1d84f2b4316688010e6d48ef3f2fdf4ec06260b0f7582"
       }
+    },
+    "whichAudio": {
+      "tr": "assets/audio/tr/nature/sun_which.mp3",
+      "en": "assets/audio/en/nature/sun_which.mp3"
     }
   },
   {
@@ -61,6 +65,10 @@
         "createdOn": "2026-11-09",
         "sha256": "1c12bf75f397688092d874357cc8683cac22ce01b36c271bb5f83136f24fbcad"
       }
+    },
+    "whichAudio": {
+      "tr": "assets/audio/tr/nature/moon_which.mp3",
+      "en": "assets/audio/en/nature/moon_which.mp3"
     }
   },
   {
@@ -93,6 +101,10 @@
         "createdOn": "2026-11-09",
         "sha256": "428d6f8050eb43cdb1895a8cc2e5bdcb7fd73b023490a549eea63ae27e1df3ab"
       }
+    },
+    "whichAudio": {
+      "tr": "assets/audio/tr/nature/star_which.mp3",
+      "en": "assets/audio/en/nature/star_which.mp3"
     }
   },
   {
@@ -125,6 +137,10 @@
         "createdOn": "2026-11-15",
         "sha256": "f2fa06baf12d845f2d2a068016d3a9e877a7f3950b78bf2ffdfab188acabfeee"
       }
+    },
+    "whichAudio": {
+      "tr": "assets/audio/tr/nature/cloud_which.mp3",
+      "en": "assets/audio/en/nature/cloud_which.mp3"
     }
   },
   {
@@ -157,6 +173,10 @@
         "createdOn": "2026-11-09",
         "sha256": "70669fddf9ec6c77ab955e1b448c7bf680c40cca85aea9fc85023b82be0e3634"
       }
+    },
+    "whichAudio": {
+      "tr": "assets/audio/tr/nature/rain_which.mp3",
+      "en": "assets/audio/en/nature/rain_which.mp3"
     }
   },
   {
@@ -189,6 +209,10 @@
         "createdOn": "2026-11-15",
         "sha256": "2c79196f07ffd10b8041b412d89466db8be757e1ea0695f0190f28463776fc81"
       }
+    },
+    "whichAudio": {
+      "tr": "assets/audio/tr/nature/snow_which.mp3",
+      "en": "assets/audio/en/nature/snow_which.mp3"
     }
   },
   {
@@ -221,6 +245,10 @@
         "createdOn": "2026-11-09",
         "sha256": "a00d65a7325798668700d706a32a93e258f2990dd713cb22690828d1ed57088a"
       }
+    },
+    "whichAudio": {
+      "tr": "assets/audio/tr/nature/tree_which.mp3",
+      "en": "assets/audio/en/nature/tree_which.mp3"
     }
   },
   {
@@ -253,6 +281,10 @@
         "createdOn": "2026-11-09",
         "sha256": "b97d4ce8d6817e93c7253ec6d112fd59c04caec6d56b432a6bde18301f858198"
       }
+    },
+    "whichAudio": {
+      "tr": "assets/audio/tr/nature/flower_which.mp3",
+      "en": "assets/audio/en/nature/flower_which.mp3"
     }
   },
   {
@@ -285,6 +317,10 @@
         "createdOn": "2026-11-09",
         "sha256": "9d056ba9d4f17da2879cb08b1e4f8b41e724470f4cedc9698ad496303371387a"
       }
+    },
+    "whichAudio": {
+      "tr": "assets/audio/tr/nature/sea_which.mp3",
+      "en": "assets/audio/en/nature/sea_which.mp3"
     }
   },
   {
@@ -317,6 +353,10 @@
         "createdOn": "2026-11-09",
         "sha256": "bd45942bf50406319a870cbb30ba8065836f3a3edf3830993df6c3712c828279"
       }
+    },
+    "whichAudio": {
+      "tr": "assets/audio/tr/nature/mountain_which.mp3",
+      "en": "assets/audio/en/nature/mountain_which.mp3"
     }
   },
   {
@@ -349,6 +389,10 @@
         "createdOn": "2026-11-09",
         "sha256": "58029f50d7339087732d8423a8972f9af35ac274554f3578040934ba2b0cb15c"
       }
+    },
+    "whichAudio": {
+      "tr": "assets/audio/tr/nature/rainbow_which.mp3",
+      "en": "assets/audio/en/nature/rainbow_which.mp3"
     }
   },
   {
@@ -381,6 +425,10 @@
         "createdOn": "2026-11-09",
         "sha256": "106e3d3702d085ef84655a1f7ac877a0b2205c00e6bf7a879d5c26ab1cad9273"
       }
+    },
+    "whichAudio": {
+      "tr": "assets/audio/tr/nature/snowman_which.mp3",
+      "en": "assets/audio/en/nature/snowman_which.mp3"
     }
   },
   {
@@ -413,6 +461,10 @@
         "createdOn": "2026-11-15",
         "sha256": "a7b57da022ce81aedc55880aaea2b5722da2ac818dc8f37d330bbcc2c4f3ecd1"
       }
+    },
+    "whichAudio": {
+      "tr": "assets/audio/tr/nature/wind_which.mp3",
+      "en": "assets/audio/en/nature/wind_which.mp3"
     }
   },
   {
@@ -445,6 +497,10 @@
         "createdOn": "2026-11-09",
         "sha256": "67f5268ab621c7fdecbee51ba6b7491a8b727f71fb383279c9f1091c8dd398a4"
       }
+    },
+    "whichAudio": {
+      "tr": "assets/audio/tr/nature/lightning_which.mp3",
+      "en": "assets/audio/en/nature/lightning_which.mp3"
     }
   },
   {
@@ -477,6 +533,10 @@
         "createdOn": "2026-11-09",
         "sha256": "39ea39be661930a8f9384713cc201b734997fa0462dca8648f4b7de3c0a4adb6"
       }
+    },
+    "whichAudio": {
+      "tr": "assets/audio/tr/nature/leaf_which.mp3",
+      "en": "assets/audio/en/nature/leaf_which.mp3"
     }
   },
   {
@@ -509,6 +569,10 @@
         "createdOn": "2026-11-09",
         "sha256": "b421dd658f018ab46a93a01cacd32ebde0174a70cf1c341cc1ef0d0c92416ca2"
       }
+    },
+    "whichAudio": {
+      "tr": "assets/audio/tr/nature/grass_which.mp3",
+      "en": "assets/audio/en/nature/grass_which.mp3"
     }
   },
   {
@@ -541,6 +605,10 @@
         "createdOn": "2026-11-09",
         "sha256": "df0b496c627819029c56b6e8509bd4cbaac116a969a05116af47157174c4fbbb"
       }
+    },
+    "whichAudio": {
+      "tr": "assets/audio/tr/nature/river_which.mp3",
+      "en": "assets/audio/en/nature/river_which.mp3"
     }
   },
   {
@@ -573,6 +641,10 @@
         "createdOn": "2026-11-09",
         "sha256": "b0eda316eec9ed507ee3f82db63a73f45f3d7cb22c6ce5329ba7cebeff4f8224"
       }
+    },
+    "whichAudio": {
+      "tr": "assets/audio/tr/nature/lake_which.mp3",
+      "en": "assets/audio/en/nature/lake_which.mp3"
     }
   },
   {
@@ -605,6 +677,10 @@
         "createdOn": "2026-11-09",
         "sha256": "02e7e4fe6177a88ed2e340c4d5b267d40ba85ee9202df3a3750c5e9b933a019b"
       }
+    },
+    "whichAudio": {
+      "tr": "assets/audio/tr/nature/forest_which.mp3",
+      "en": "assets/audio/en/nature/forest_which.mp3"
     }
   },
   {
@@ -637,6 +713,10 @@
         "createdOn": "2026-11-09",
         "sha256": "f37b6276bd2fe3f5c62d8aade357284b9ac34879c782e1cee62f05da620cc906"
       }
+    },
+    "whichAudio": {
+      "tr": "assets/audio/tr/nature/spring_which.mp3",
+      "en": "assets/audio/en/nature/spring_which.mp3"
     }
   },
   {
@@ -669,6 +749,10 @@
         "createdOn": "2026-11-09",
         "sha256": "279aec711187852d5e48484ec16b465483a0b6ecddbd4e20b602fe9a8645661b"
       }
+    },
+    "whichAudio": {
+      "tr": "assets/audio/tr/nature/summer_which.mp3",
+      "en": "assets/audio/en/nature/summer_which.mp3"
     }
   },
   {
@@ -701,6 +785,10 @@
         "createdOn": "2026-11-09",
         "sha256": "9c6670685fbbc1bcbc0a3d84eed90ae719fb0f4f1fa9787ffebae26dc91fb577"
       }
+    },
+    "whichAudio": {
+      "tr": "assets/audio/tr/nature/autumn_which.mp3",
+      "en": "assets/audio/en/nature/autumn_which.mp3"
     }
   },
   {
@@ -733,6 +821,10 @@
         "createdOn": "2026-11-09",
         "sha256": "62042fcc3a91b0dad295adecdc5774438486985b8ec41a9d16060e10cebb326d"
       }
+    },
+    "whichAudio": {
+      "tr": "assets/audio/tr/nature/winter_which.mp3",
+      "en": "assets/audio/en/nature/winter_which.mp3"
     }
   },
   {
@@ -765,6 +857,10 @@
         "createdOn": "2026-11-09",
         "sha256": "542f47b7754962de6b2c4ee44911e703a470ef433ca6df801c2b325323bfdc49"
       }
+    },
+    "whichAudio": {
+      "tr": "assets/audio/tr/nature/night_which.mp3",
+      "en": "assets/audio/en/nature/night_which.mp3"
     }
   },
   {
@@ -797,6 +893,10 @@
         "createdOn": "2026-11-09",
         "sha256": "2025fa0449acef280b593dc1a0e6cb952f3b05191fd8e0f8e4fc59d57efc521d"
       }
+    },
+    "whichAudio": {
+      "tr": "assets/audio/tr/nature/day_which.mp3",
+      "en": "assets/audio/en/nature/day_which.mp3"
     }
   },
   {
@@ -829,6 +929,10 @@
         "createdOn": "2026-11-09",
         "sha256": "14522a74ae6beb67d00febb5481bacef4a3d8af866cc25de79826b389bdf1233"
       }
+    },
+    "whichAudio": {
+      "tr": "assets/audio/tr/nature/seed_which.mp3",
+      "en": "assets/audio/en/nature/seed_which.mp3"
     }
   },
   {
@@ -861,6 +965,10 @@
         "createdOn": "2026-11-09",
         "sha256": "8bcac726e6bdaa8c5c88d702a328dba92c71aab65949f139e276327989a71e3a"
       }
+    },
+    "whichAudio": {
+      "tr": "assets/audio/tr/nature/sprout_which.mp3",
+      "en": "assets/audio/en/nature/sprout_which.mp3"
     }
   },
   {
@@ -893,6 +1001,10 @@
         "createdOn": "2026-11-09",
         "sha256": "4e95d433c1418b89a744b8d9554421c89f95251f5113b1175e172a43dd95f3d4"
       }
+    },
+    "whichAudio": {
+      "tr": "assets/audio/tr/nature/sand_which.mp3",
+      "en": "assets/audio/en/nature/sand_which.mp3"
     }
   }
 ]

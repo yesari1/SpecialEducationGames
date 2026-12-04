@@ -358,5 +358,23 @@
       "tr": "Çal Bakalım",
       "en": "Play Along"
     }
+  },
+  {
+    "id": "G77",
+    "name": {
+      "tr": "Emojisini Bul",
+      "en": "Find the Emoji"
+    },
+    "template": "pair",
+    "phase": 1
+  },
+  {
+    "id": "G78",
+    "name": {
+      "tr": "Birlikte Sayalım",
+      "en": "Count Together"
+    },
+    "template": "count_along",
+    "phase": 1
   }
 ]

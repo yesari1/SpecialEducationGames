@@ -1058,5 +1058,6 @@
   "obSkillYes": "Evet",
   "obAskHand": "Elimden tutar",
   "obAskPoint": "Gösterir",
-  "obAskSay": "Söyler"
+  "obAskSay": "Söyler",
+  "gameDidIt": "Yaptı!"
 }

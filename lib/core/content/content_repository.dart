@@ -98,6 +98,12 @@ class ContentItem {
     'assets/audio/en/produce/radish.mp3',
     'assets/audio/en/produce/mint.mp3',
   };
+  /// Letters of one alphabet only (Ç, Ğ, Ö, Ş, Ü, ı are Turkish; Q, W, X
+  /// English) are tagged 'only_tr' or 'only_en'.
+  bool inLanguage(String locale) => locale == 'en'
+      ? !tags.contains('only_tr')
+      : !tags.contains('only_en');
+
   final String id, theme, tier;
   final Map<String, dynamic> names, audio;
 
