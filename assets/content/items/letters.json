@@ -1,1 +1,674 @@
-[]
+[
+  {
+    "id": "letters.a",
+    "theme": "letters",
+    "tier": "easy",
+    "chapter": 1,
+    "tags": [],
+    "name": {
+      "tr": "A",
+      "en": "A"
+    },
+    "images": [],
+    "audio": {
+      "tr": "assets/audio/tr/letters/a_selected.mp3",
+      "en": "assets/audio/en/letters/a_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/letters/a_which.mp3",
+      "en": "assets/audio/en/letters/a_which.mp3"
+    }
+  },
+  {
+    "id": "letters.b",
+    "theme": "letters",
+    "tier": "easy",
+    "chapter": 1,
+    "tags": [],
+    "name": {
+      "tr": "B",
+      "en": "B"
+    },
+    "images": [],
+    "audio": {
+      "tr": "assets/audio/tr/letters/b_selected.mp3",
+      "en": "assets/audio/en/letters/b_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/letters/b_which.mp3",
+      "en": "assets/audio/en/letters/b_which.mp3"
+    }
+  },
+  {
+    "id": "letters.c",
+    "theme": "letters",
+    "tier": "medium",
+    "chapter": 1,
+    "tags": [],
+    "name": {
+      "tr": "C",
+      "en": "C"
+    },
+    "images": [],
+    "audio": {
+      "tr": "assets/audio/tr/letters/c_selected.mp3",
+      "en": "assets/audio/en/letters/c_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/letters/c_which.mp3",
+      "en": "assets/audio/en/letters/c_which.mp3"
+    }
+  },
+  {
+    "id": "letters.cc",
+    "theme": "letters",
+    "tier": "medium",
+    "chapter": 1,
+    "tags": [
+      "only_tr"
+    ],
+    "name": {
+      "tr": "Ç",
+      "en": "Ç"
+    },
+    "images": [],
+    "audio": {
+      "tr": "assets/audio/tr/letters/cc_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/letters/cc_which.mp3"
+    }
+  },
+  {
+    "id": "letters.d",
+    "theme": "letters",
+    "tier": "easy",
+    "chapter": 1,
+    "tags": [],
+    "name": {
+      "tr": "D",
+      "en": "D"
+    },
+    "images": [],
+    "audio": {
+      "tr": "assets/audio/tr/letters/d_selected.mp3",
+      "en": "assets/audio/en/letters/d_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/letters/d_which.mp3",
+      "en": "assets/audio/en/letters/d_which.mp3"
+    }
+  },
+  {
+    "id": "letters.e",
+    "theme": "letters",
+    "tier": "easy",
+    "chapter": 1,
+    "tags": [],
+    "name": {
+      "tr": "E",
+      "en": "E"
+    },
+    "images": [],
+    "audio": {
+      "tr": "assets/audio/tr/letters/e_selected.mp3",
+      "en": "assets/audio/en/letters/e_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/letters/e_which.mp3",
+      "en": "assets/audio/en/letters/e_which.mp3"
+    }
+  },
+  {
+    "id": "letters.f",
+    "theme": "letters",
+    "tier": "medium",
+    "chapter": 1,
+    "tags": [],
+    "name": {
+      "tr": "F",
+      "en": "F"
+    },
+    "images": [],
+    "audio": {
+      "tr": "assets/audio/tr/letters/f_selected.mp3",
+      "en": "assets/audio/en/letters/f_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/letters/f_which.mp3",
+      "en": "assets/audio/en/letters/f_which.mp3"
+    }
+  },
+  {
+    "id": "letters.g",
+    "theme": "letters",
+    "tier": "medium",
+    "chapter": 1,
+    "tags": [],
+    "name": {
+      "tr": "G",
+      "en": "G"
+    },
+    "images": [],
+    "audio": {
+      "tr": "assets/audio/tr/letters/g_selected.mp3",
+      "en": "assets/audio/en/letters/g_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/letters/g_which.mp3",
+      "en": "assets/audio/en/letters/g_which.mp3"
+    }
+  },
+  {
+    "id": "letters.gg",
+    "theme": "letters",
+    "tier": "hard",
+    "chapter": 1,
+    "tags": [
+      "only_tr"
+    ],
+    "name": {
+      "tr": "Ğ",
+      "en": "Ğ"
+    },
+    "images": [],
+    "audio": {
+      "tr": "assets/audio/tr/letters/gg_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/letters/gg_which.mp3"
+    }
+  },
+  {
+    "id": "letters.h",
+    "theme": "letters",
+    "tier": "medium",
+    "chapter": 1,
+    "tags": [],
+    "name": {
+      "tr": "H",
+      "en": "H"
+    },
+    "images": [],
+    "audio": {
+      "tr": "assets/audio/tr/letters/h_selected.mp3",
+      "en": "assets/audio/en/letters/h_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/letters/h_which.mp3",
+      "en": "assets/audio/en/letters/h_which.mp3"
+    }
+  },
+  {
+    "id": "letters.ii",
+    "theme": "letters",
+    "tier": "medium",
+    "chapter": 1,
+    "tags": [
+      "only_tr"
+    ],
+    "name": {
+      "tr": "I",
+      "en": "I"
+    },
+    "images": [],
+    "audio": {
+      "tr": "assets/audio/tr/letters/ii_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/letters/ii_which.mp3"
+    }
+  },
+  {
+    "id": "letters.i",
+    "theme": "letters",
+    "tier": "easy",
+    "chapter": 1,
+    "tags": [],
+    "name": {
+      "tr": "İ",
+      "en": "I"
+    },
+    "images": [],
+    "audio": {
+      "tr": "assets/audio/tr/letters/i_selected.mp3",
+      "en": "assets/audio/en/letters/i_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/letters/i_which.mp3",
+      "en": "assets/audio/en/letters/i_which.mp3"
+    }
+  },
+  {
+    "id": "letters.j",
+    "theme": "letters",
+    "tier": "hard",
+    "chapter": 1,
+    "tags": [],
+    "name": {
+      "tr": "J",
+      "en": "J"
+    },
+    "images": [],
+    "audio": {
+      "tr": "assets/audio/tr/letters/j_selected.mp3",
+      "en": "assets/audio/en/letters/j_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/letters/j_which.mp3",
+      "en": "assets/audio/en/letters/j_which.mp3"
+    }
+  },
+  {
+    "id": "letters.k",
+    "theme": "letters",
+    "tier": "easy",
+    "chapter": 1,
+    "tags": [],
+    "name": {
+      "tr": "K",
+      "en": "K"
+    },
+    "images": [],
+    "audio": {
+      "tr": "assets/audio/tr/letters/k_selected.mp3",
+      "en": "assets/audio/en/letters/k_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/letters/k_which.mp3",
+      "en": "assets/audio/en/letters/k_which.mp3"
+    }
+  },
+  {
+    "id": "letters.l",
+    "theme": "letters",
+    "tier": "medium",
+    "chapter": 1,
+    "tags": [],
+    "name": {
+      "tr": "L",
+      "en": "L"
+    },
+    "images": [],
+    "audio": {
+      "tr": "assets/audio/tr/letters/l_selected.mp3",
+      "en": "assets/audio/en/letters/l_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/letters/l_which.mp3",
+      "en": "assets/audio/en/letters/l_which.mp3"
+    }
+  },
+  {
+    "id": "letters.m",
+    "theme": "letters",
+    "tier": "easy",
+    "chapter": 1,
+    "tags": [],
+    "name": {
+      "tr": "M",
+      "en": "M"
+    },
+    "images": [],
+    "audio": {
+      "tr": "assets/audio/tr/letters/m_selected.mp3",
+      "en": "assets/audio/en/letters/m_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/letters/m_which.mp3",
+      "en": "assets/audio/en/letters/m_which.mp3"
+    }
+  },
+  {
+    "id": "letters.n",
+    "theme": "letters",
+    "tier": "medium",
+    "chapter": 1,
+    "tags": [],
+    "name": {
+      "tr": "N",
+      "en": "N"
+    },
+    "images": [],
+    "audio": {
+      "tr": "assets/audio/tr/letters/n_selected.mp3",
+      "en": "assets/audio/en/letters/n_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/letters/n_which.mp3",
+      "en": "assets/audio/en/letters/n_which.mp3"
+    }
+  },
+  {
+    "id": "letters.o",
+    "theme": "letters",
+    "tier": "easy",
+    "chapter": 1,
+    "tags": [],
+    "name": {
+      "tr": "O",
+      "en": "O"
+    },
+    "images": [],
+    "audio": {
+      "tr": "assets/audio/tr/letters/o_selected.mp3",
+      "en": "assets/audio/en/letters/o_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/letters/o_which.mp3",
+      "en": "assets/audio/en/letters/o_which.mp3"
+    }
+  },
+  {
+    "id": "letters.oo",
+    "theme": "letters",
+    "tier": "medium",
+    "chapter": 1,
+    "tags": [
+      "only_tr"
+    ],
+    "name": {
+      "tr": "Ö",
+      "en": "Ö"
+    },
+    "images": [],
+    "audio": {
+      "tr": "assets/audio/tr/letters/oo_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/letters/oo_which.mp3"
+    }
+  },
+  {
+    "id": "letters.p",
+    "theme": "letters",
+    "tier": "medium",
+    "chapter": 1,
+    "tags": [],
+    "name": {
+      "tr": "P",
+      "en": "P"
+    },
+    "images": [],
+    "audio": {
+      "tr": "assets/audio/tr/letters/p_selected.mp3",
+      "en": "assets/audio/en/letters/p_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/letters/p_which.mp3",
+      "en": "assets/audio/en/letters/p_which.mp3"
+    }
+  },
+  {
+    "id": "letters.r",
+    "theme": "letters",
+    "tier": "medium",
+    "chapter": 1,
+    "tags": [],
+    "name": {
+      "tr": "R",
+      "en": "R"
+    },
+    "images": [],
+    "audio": {
+      "tr": "assets/audio/tr/letters/r_selected.mp3",
+      "en": "assets/audio/en/letters/r_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/letters/r_which.mp3",
+      "en": "assets/audio/en/letters/r_which.mp3"
+    }
+  },
+  {
+    "id": "letters.s",
+    "theme": "letters",
+    "tier": "medium",
+    "chapter": 1,
+    "tags": [],
+    "name": {
+      "tr": "S",
+      "en": "S"
+    },
+    "images": [],
+    "audio": {
+      "tr": "assets/audio/tr/letters/s_selected.mp3",
+      "en": "assets/audio/en/letters/s_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/letters/s_which.mp3",
+      "en": "assets/audio/en/letters/s_which.mp3"
+    }
+  },
+  {
+    "id": "letters.ss",
+    "theme": "letters",
+    "tier": "medium",
+    "chapter": 1,
+    "tags": [
+      "only_tr"
+    ],
+    "name": {
+      "tr": "Ş",
+      "en": "Ş"
+    },
+    "images": [],
+    "audio": {
+      "tr": "assets/audio/tr/letters/ss_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/letters/ss_which.mp3"
+    }
+  },
+  {
+    "id": "letters.t",
+    "theme": "letters",
+    "tier": "medium",
+    "chapter": 1,
+    "tags": [],
+    "name": {
+      "tr": "T",
+      "en": "T"
+    },
+    "images": [],
+    "audio": {
+      "tr": "assets/audio/tr/letters/t_selected.mp3",
+      "en": "assets/audio/en/letters/t_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/letters/t_which.mp3",
+      "en": "assets/audio/en/letters/t_which.mp3"
+    }
+  },
+  {
+    "id": "letters.u",
+    "theme": "letters",
+    "tier": "easy",
+    "chapter": 1,
+    "tags": [],
+    "name": {
+      "tr": "U",
+      "en": "U"
+    },
+    "images": [],
+    "audio": {
+      "tr": "assets/audio/tr/letters/u_selected.mp3",
+      "en": "assets/audio/en/letters/u_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/letters/u_which.mp3",
+      "en": "assets/audio/en/letters/u_which.mp3"
+    }
+  },
+  {
+    "id": "letters.uu",
+    "theme": "letters",
+    "tier": "medium",
+    "chapter": 1,
+    "tags": [
+      "only_tr"
+    ],
+    "name": {
+      "tr": "Ü",
+      "en": "Ü"
+    },
+    "images": [],
+    "audio": {
+      "tr": "assets/audio/tr/letters/uu_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/letters/uu_which.mp3"
+    }
+  },
+  {
+    "id": "letters.v",
+    "theme": "letters",
+    "tier": "hard",
+    "chapter": 1,
+    "tags": [],
+    "name": {
+      "tr": "V",
+      "en": "V"
+    },
+    "images": [],
+    "audio": {
+      "tr": "assets/audio/tr/letters/v_selected.mp3",
+      "en": "assets/audio/en/letters/v_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/letters/v_which.mp3",
+      "en": "assets/audio/en/letters/v_which.mp3"
+    }
+  },
+  {
+    "id": "letters.y",
+    "theme": "letters",
+    "tier": "medium",
+    "chapter": 1,
+    "tags": [],
+    "name": {
+      "tr": "Y",
+      "en": "Y"
+    },
+    "images": [],
+    "audio": {
+      "tr": "assets/audio/tr/letters/y_selected.mp3",
+      "en": "assets/audio/en/letters/y_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/letters/y_which.mp3",
+      "en": "assets/audio/en/letters/y_which.mp3"
+    }
+  },
+  {
+    "id": "letters.z",
+    "theme": "letters",
+    "tier": "medium",
+    "chapter": 1,
+    "tags": [],
+    "name": {
+      "tr": "Z",
+      "en": "Z"
+    },
+    "images": [],
+    "audio": {
+      "tr": "assets/audio/tr/letters/z_selected.mp3",
+      "en": "assets/audio/en/letters/z_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/letters/z_which.mp3",
+      "en": "assets/audio/en/letters/z_which.mp3"
+    }
+  },
+  {
+    "id": "letters.q",
+    "theme": "letters",
+    "tier": "hard",
+    "chapter": 1,
+    "tags": [
+      "only_en"
+    ],
+    "name": {
+      "tr": "Q",
+      "en": "Q"
+    },
+    "images": [],
+    "audio": {
+      "en": "assets/audio/en/letters/q_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "en": "assets/audio/en/letters/q_which.mp3"
+    }
+  },
+  {
+    "id": "letters.w",
+    "theme": "letters",
+    "tier": "hard",
+    "chapter": 1,
+    "tags": [
+      "only_en"
+    ],
+    "name": {
+      "tr": "W",
+      "en": "W"
+    },
+    "images": [],
+    "audio": {
+      "en": "assets/audio/en/letters/w_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "en": "assets/audio/en/letters/w_which.mp3"
+    }
+  },
+  {
+    "id": "letters.x",
+    "theme": "letters",
+    "tier": "hard",
+    "chapter": 1,
+    "tags": [
+      "only_en"
+    ],
+    "name": {
+      "tr": "X",
+      "en": "X"
+    },
+    "images": [],
+    "audio": {
+      "en": "assets/audio/en/letters/x_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "en": "assets/audio/en/letters/x_which.mp3"
+    }
+  }
+]

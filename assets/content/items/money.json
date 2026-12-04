@@ -1,0 +1,446 @@
+[
+  {
+    "id": "money.coin_1tl",
+    "theme": "money",
+    "tier": "easy",
+    "chapter": 1,
+    "tags": [
+      "coin"
+    ],
+    "name": {
+      "tr": "1 lira",
+      "en": "1 lira"
+    },
+    "images": [
+      "assets/images/money/coin_1tl.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/money/coin_1tl_selected.mp3",
+      "en": "assets/audio/en/money/coin_1tl_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/money/coin_1tl_which.mp3",
+      "en": "assets/audio/en/money/coin_1tl_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/money/coin_1tl.webp": {
+        "id": "money.coin_1tl",
+        "path": "assets/images/money/coin_1tl.webp",
+        "kind": "illustration",
+        "author": "Yes Studio",
+        "source": "Drawn with code (tools/basamak/money_art.py): a simple example, marked ÖRNEK, no portrait or security marks",
+        "license": "Created for this app",
+        "licenseVerified": true,
+        "createdOn": "2026-12-04"
+      }
+    }
+  },
+  {
+    "id": "money.coin_50kr",
+    "theme": "money",
+    "tier": "easy",
+    "chapter": 1,
+    "tags": [
+      "coin"
+    ],
+    "name": {
+      "tr": "50 kuruş",
+      "en": "50 kuruş"
+    },
+    "images": [
+      "assets/images/money/coin_50kr.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/money/coin_50kr_selected.mp3",
+      "en": "assets/audio/en/money/coin_50kr_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/money/coin_50kr_which.mp3",
+      "en": "assets/audio/en/money/coin_50kr_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/money/coin_50kr.webp": {
+        "id": "money.coin_50kr",
+        "path": "assets/images/money/coin_50kr.webp",
+        "kind": "illustration",
+        "author": "Yes Studio",
+        "source": "Drawn with code (tools/basamak/money_art.py): a simple example, marked ÖRNEK, no portrait or security marks",
+        "license": "Created for this app",
+        "licenseVerified": true,
+        "createdOn": "2026-12-04"
+      }
+    }
+  },
+  {
+    "id": "money.coin_25kr",
+    "theme": "money",
+    "tier": "medium",
+    "chapter": 1,
+    "tags": [
+      "coin"
+    ],
+    "name": {
+      "tr": "25 kuruş",
+      "en": "25 kuruş"
+    },
+    "images": [
+      "assets/images/money/coin_25kr.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/money/coin_25kr_selected.mp3",
+      "en": "assets/audio/en/money/coin_25kr_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/money/coin_25kr_which.mp3",
+      "en": "assets/audio/en/money/coin_25kr_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/money/coin_25kr.webp": {
+        "id": "money.coin_25kr",
+        "path": "assets/images/money/coin_25kr.webp",
+        "kind": "illustration",
+        "author": "Yes Studio",
+        "source": "Drawn with code (tools/basamak/money_art.py): a simple example, marked ÖRNEK, no portrait or security marks",
+        "license": "Created for this app",
+        "licenseVerified": true,
+        "createdOn": "2026-12-04"
+      }
+    }
+  },
+  {
+    "id": "money.coin_10kr",
+    "theme": "money",
+    "tier": "medium",
+    "chapter": 1,
+    "tags": [
+      "coin"
+    ],
+    "name": {
+      "tr": "10 kuruş",
+      "en": "10 kuruş"
+    },
+    "images": [
+      "assets/images/money/coin_10kr.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/money/coin_10kr_selected.mp3",
+      "en": "assets/audio/en/money/coin_10kr_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/money/coin_10kr_which.mp3",
+      "en": "assets/audio/en/money/coin_10kr_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/money/coin_10kr.webp": {
+        "id": "money.coin_10kr",
+        "path": "assets/images/money/coin_10kr.webp",
+        "kind": "illustration",
+        "author": "Yes Studio",
+        "source": "Drawn with code (tools/basamak/money_art.py): a simple example, marked ÖRNEK, no portrait or security marks",
+        "license": "Created for this app",
+        "licenseVerified": true,
+        "createdOn": "2026-12-04"
+      }
+    }
+  },
+  {
+    "id": "money.coin_5kr",
+    "theme": "money",
+    "tier": "hard",
+    "chapter": 1,
+    "tags": [
+      "coin"
+    ],
+    "name": {
+      "tr": "5 kuruş",
+      "en": "5 kuruş"
+    },
+    "images": [
+      "assets/images/money/coin_5kr.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/money/coin_5kr_selected.mp3",
+      "en": "assets/audio/en/money/coin_5kr_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/money/coin_5kr_which.mp3",
+      "en": "assets/audio/en/money/coin_5kr_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/money/coin_5kr.webp": {
+        "id": "money.coin_5kr",
+        "path": "assets/images/money/coin_5kr.webp",
+        "kind": "illustration",
+        "author": "Yes Studio",
+        "source": "Drawn with code (tools/basamak/money_art.py): a simple example, marked ÖRNEK, no portrait or security marks",
+        "license": "Created for this app",
+        "licenseVerified": true,
+        "createdOn": "2026-12-04"
+      }
+    }
+  },
+  {
+    "id": "money.coin_1kr",
+    "theme": "money",
+    "tier": "hard",
+    "chapter": 1,
+    "tags": [
+      "coin"
+    ],
+    "name": {
+      "tr": "1 kuruş",
+      "en": "1 kuruş"
+    },
+    "images": [
+      "assets/images/money/coin_1kr.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/money/coin_1kr_selected.mp3",
+      "en": "assets/audio/en/money/coin_1kr_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/money/coin_1kr_which.mp3",
+      "en": "assets/audio/en/money/coin_1kr_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/money/coin_1kr.webp": {
+        "id": "money.coin_1kr",
+        "path": "assets/images/money/coin_1kr.webp",
+        "kind": "illustration",
+        "author": "Yes Studio",
+        "source": "Drawn with code (tools/basamak/money_art.py): a simple example, marked ÖRNEK, no portrait or security marks",
+        "license": "Created for this app",
+        "licenseVerified": true,
+        "createdOn": "2026-12-04"
+      }
+    }
+  },
+  {
+    "id": "money.note_5",
+    "theme": "money",
+    "tier": "easy",
+    "chapter": 1,
+    "tags": [
+      "note"
+    ],
+    "name": {
+      "tr": "5 lira",
+      "en": "5 lira"
+    },
+    "images": [
+      "assets/images/money/note_5.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/money/note_5_selected.mp3",
+      "en": "assets/audio/en/money/note_5_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/money/note_5_which.mp3",
+      "en": "assets/audio/en/money/note_5_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/money/note_5.webp": {
+        "id": "money.note_5",
+        "path": "assets/images/money/note_5.webp",
+        "kind": "illustration",
+        "author": "Yes Studio",
+        "source": "Drawn with code (tools/basamak/money_art.py): a simple example, marked ÖRNEK, no portrait or security marks",
+        "license": "Created for this app",
+        "licenseVerified": true,
+        "createdOn": "2026-12-04"
+      }
+    }
+  },
+  {
+    "id": "money.note_10",
+    "theme": "money",
+    "tier": "easy",
+    "chapter": 1,
+    "tags": [
+      "note"
+    ],
+    "name": {
+      "tr": "10 lira",
+      "en": "10 lira"
+    },
+    "images": [
+      "assets/images/money/note_10.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/money/note_10_selected.mp3",
+      "en": "assets/audio/en/money/note_10_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/money/note_10_which.mp3",
+      "en": "assets/audio/en/money/note_10_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/money/note_10.webp": {
+        "id": "money.note_10",
+        "path": "assets/images/money/note_10.webp",
+        "kind": "illustration",
+        "author": "Yes Studio",
+        "source": "Drawn with code (tools/basamak/money_art.py): a simple example, marked ÖRNEK, no portrait or security marks",
+        "license": "Created for this app",
+        "licenseVerified": true,
+        "createdOn": "2026-12-04"
+      }
+    }
+  },
+  {
+    "id": "money.note_20",
+    "theme": "money",
+    "tier": "easy",
+    "chapter": 1,
+    "tags": [
+      "note"
+    ],
+    "name": {
+      "tr": "20 lira",
+      "en": "20 lira"
+    },
+    "images": [
+      "assets/images/money/note_20.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/money/note_20_selected.mp3",
+      "en": "assets/audio/en/money/note_20_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/money/note_20_which.mp3",
+      "en": "assets/audio/en/money/note_20_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/money/note_20.webp": {
+        "id": "money.note_20",
+        "path": "assets/images/money/note_20.webp",
+        "kind": "illustration",
+        "author": "Yes Studio",
+        "source": "Drawn with code (tools/basamak/money_art.py): a simple example, marked ÖRNEK, no portrait or security marks",
+        "license": "Created for this app",
+        "licenseVerified": true,
+        "createdOn": "2026-12-04"
+      }
+    }
+  },
+  {
+    "id": "money.note_50",
+    "theme": "money",
+    "tier": "medium",
+    "chapter": 1,
+    "tags": [
+      "note"
+    ],
+    "name": {
+      "tr": "50 lira",
+      "en": "50 lira"
+    },
+    "images": [
+      "assets/images/money/note_50.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/money/note_50_selected.mp3",
+      "en": "assets/audio/en/money/note_50_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/money/note_50_which.mp3",
+      "en": "assets/audio/en/money/note_50_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/money/note_50.webp": {
+        "id": "money.note_50",
+        "path": "assets/images/money/note_50.webp",
+        "kind": "illustration",
+        "author": "Yes Studio",
+        "source": "Drawn with code (tools/basamak/money_art.py): a simple example, marked ÖRNEK, no portrait or security marks",
+        "license": "Created for this app",
+        "licenseVerified": true,
+        "createdOn": "2026-12-04"
+      }
+    }
+  },
+  {
+    "id": "money.note_100",
+    "theme": "money",
+    "tier": "medium",
+    "chapter": 1,
+    "tags": [
+      "note"
+    ],
+    "name": {
+      "tr": "100 lira",
+      "en": "100 lira"
+    },
+    "images": [
+      "assets/images/money/note_100.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/money/note_100_selected.mp3",
+      "en": "assets/audio/en/money/note_100_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/money/note_100_which.mp3",
+      "en": "assets/audio/en/money/note_100_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/money/note_100.webp": {
+        "id": "money.note_100",
+        "path": "assets/images/money/note_100.webp",
+        "kind": "illustration",
+        "author": "Yes Studio",
+        "source": "Drawn with code (tools/basamak/money_art.py): a simple example, marked ÖRNEK, no portrait or security marks",
+        "license": "Created for this app",
+        "licenseVerified": true,
+        "createdOn": "2026-12-04"
+      }
+    }
+  },
+  {
+    "id": "money.note_200",
+    "theme": "money",
+    "tier": "medium",
+    "chapter": 1,
+    "tags": [
+      "note"
+    ],
+    "name": {
+      "tr": "200 lira",
+      "en": "200 lira"
+    },
+    "images": [
+      "assets/images/money/note_200.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/money/note_200_selected.mp3",
+      "en": "assets/audio/en/money/note_200_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/money/note_200_which.mp3",
+      "en": "assets/audio/en/money/note_200_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/money/note_200.webp": {
+        "id": "money.note_200",
+        "path": "assets/images/money/note_200.webp",
+        "kind": "illustration",
+        "author": "Yes Studio",
+        "source": "Drawn with code (tools/basamak/money_art.py): a simple example, marked ÖRNEK, no portrait or security marks",
+        "license": "Created for this app",
+        "licenseVerified": true,
+        "createdOn": "2026-12-04"
+      }
+    }
+  }
+]

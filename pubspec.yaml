@@ -61,6 +61,7 @@ dependencies:
   firebase_messaging: 15.2.10
   device_info_plus: 13.3.0
   in_app_purchase_storekit: ^0.4.17
+  image_picker: ^1.2.4
 
 dev_dependencies:
   flutter_test:

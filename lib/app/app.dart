@@ -29,6 +29,9 @@ import '../features/game/game_screen.dart';
 import '../features/park/bubbles_screen.dart';
 import '../features/park/coloring_screen.dart';
 import '../features/park/puzzle_screen.dart';
+import '../features/park/draw_screen.dart';
+import '../features/park/busy_board_screen.dart';
+import '../features/park/calm_screen.dart';
 
 class EducationApp extends StatefulWidget {
   final AppState state;
@@ -276,6 +279,22 @@ class _EducationAppState extends State<EducationApp>
             GoRoute(
               path: 'park/bubbles',
               builder: (_, _) => BubblesScreen(state: state),
+            ),
+            GoRoute(
+              path: 'park/draw',
+              builder: (_, _) => DrawScreen(state: state),
+            ),
+            GoRoute(
+              path: 'park/busy',
+              builder: (_, _) => BusyBoardScreen(state: state),
+            ),
+            GoRoute(
+              path: 'park/calm',
+              builder: (_, _) => CalmScreen(state: state),
+            ),
+            GoRoute(
+              path: 'park/mypuzzle',
+              builder: (_, _) => PuzzleScreen(state: state, ownPhoto: true),
             ),
             GoRoute(
               path: 'stories',

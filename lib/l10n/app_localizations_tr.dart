@@ -1669,4 +1669,25 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get gameDidIt => 'Yaptı!';
+
+  @override
+  String get parkDraw => 'Serbest Çizim';
+
+  @override
+  String get parkBusy => 'Meşgul Tahta';
+
+  @override
+  String get parkCalm => 'Sakin Köşe';
+
+  @override
+  String get parkMyPuzzle => 'Kendi Yapbozun';
+
+  @override
+  String get parkPickPhoto => 'Fotoğraf seç';
+
+  @override
+  String get parkBreatheIn => 'Nefes al';
+
+  @override
+  String get parkBreatheOut => 'Nefes ver';
 }

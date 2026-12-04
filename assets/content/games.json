@@ -376,5 +376,212 @@
     },
     "template": "count_along",
     "phase": 1
+  },
+  {
+    "id": "G92",
+    "name": {
+      "tr": "Zıtları Bul",
+      "en": "Find the Opposite"
+    },
+    "template": "pair",
+    "phase": 1
+  },
+  {
+    "id": "G93",
+    "name": {
+      "tr": "Nasıl Bir?",
+      "en": "What Is It Like?"
+    },
+    "template": "pair",
+    "phase": 1
+  },
+  {
+    "id": "G83",
+    "name": {
+      "tr": "Kutunun Neresinde?",
+      "en": "Where Is the Ball?"
+    },
+    "template": "pair",
+    "phase": 1
+  },
+  {
+    "id": "G81",
+    "name": {
+      "tr": "Evet mi Hayır mı?",
+      "en": "Yes or No?"
+    },
+    "template": "pair",
+    "phase": 1
+  },
+  {
+    "id": "G82",
+    "name": {
+      "tr": "Önce Hangisi?",
+      "en": "What Comes First?"
+    },
+    "template": "pair",
+    "phase": 1
+  },
+  {
+    "id": "G86",
+    "name": {
+      "tr": "Odalara Yerleştir",
+      "en": "Which Room?"
+    },
+    "template": "pair",
+    "phase": 1
+  },
+  {
+    "id": "G87",
+    "name": {
+      "tr": "Güvenli mi?",
+      "en": "Is It Safe?"
+    },
+    "template": "pair",
+    "phase": 1
+  },
+  {
+    "id": "G90",
+    "name": {
+      "tr": "Küp mü Küre mi?",
+      "en": "Cube or Sphere?"
+    },
+    "template": "pair",
+    "phase": 1
+  },
+  {
+    "id": "G85",
+    "name": {
+      "tr": "Sen de Yap",
+      "en": "Copy Me"
+    },
+    "template": "imitate",
+    "phase": 1
+  },
+  {
+    "id": "G94",
+    "name": {
+      "tr": "Neyle Yapıyor?",
+      "en": "What Do They Use?"
+    },
+    "template": "pair",
+    "phase": 1
+  },
+  {
+    "id": "G84",
+    "name": {
+      "tr": "Nereye Bakıyor?",
+      "en": "Where Is He Looking?"
+    },
+    "template": "gaze",
+    "phase": 1
+  },
+  {
+    "id": "G79",
+    "name": {
+      "tr": "Eşini Bul",
+      "en": "Memory"
+    },
+    "template": "memory",
+    "phase": 1
+  },
+  {
+    "id": "G80",
+    "name": {
+      "tr": "Diğer Yarısı Nerede?",
+      "en": "Find the Other Half"
+    },
+    "template": "halves",
+    "phase": 1
+  },
+  {
+    "id": "G88",
+    "name": {
+      "tr": "Çizgiyi Takip Et",
+      "en": "Follow the Line"
+    },
+    "template": "trace",
+    "phase": 1
+  },
+  {
+    "id": "G89",
+    "name": {
+      "tr": "Rakamı Çiz",
+      "en": "Draw the Number"
+    },
+    "template": "trace",
+    "phase": 1
+  },
+  {
+    "id": "G91",
+    "name": {
+      "tr": "Büyükten Küçüğe",
+      "en": "Biggest to Smallest"
+    },
+    "template": "size_order",
+    "phase": 1
+  },
+  {
+    "id": "G95",
+    "name": {
+      "tr": "Paraları Tanıyalım",
+      "en": "Coins"
+    },
+    "template": "money_coin",
+    "phase": 1
+  },
+  {
+    "id": "G96",
+    "name": {
+      "tr": "Kâğıt Paralar",
+      "en": "Banknotes"
+    },
+    "template": "money_note",
+    "phase": 1
+  },
+  {
+    "id": "G97",
+    "name": {
+      "tr": "Hangisi Daha Çok?",
+      "en": "Which Is More?"
+    },
+    "template": "pair",
+    "phase": 1
+  },
+  {
+    "id": "G98",
+    "name": {
+      "tr": "Saati Kuralım",
+      "en": "Set the Clock"
+    },
+    "template": "clock",
+    "phase": 1
+  },
+  {
+    "id": "G99",
+    "name": {
+      "tr": "Harfi Bul",
+      "en": "Find the Letter"
+    },
+    "template": "identify",
+    "phase": 1
+  },
+  {
+    "id": "G100",
+    "name": {
+      "tr": "Harfi Çiz",
+      "en": "Draw the Letter"
+    },
+    "template": "trace",
+    "phase": 1
+  },
+  {
+    "id": "G101",
+    "name": {
+      "tr": "Kelimeyi Diz",
+      "en": "Build the Word"
+    },
+    "template": "word_build",
+    "phase": 1
   }
 ]

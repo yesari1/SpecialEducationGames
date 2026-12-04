@@ -326,8 +326,14 @@ class TraceTemplate extends _CuedTemplate {
   @override
   String get id => 'trace';
 
+  static const _traceText = {
+    'trace_line': ('Parmağınla çizginin üstünden geç.', 'Trace the line with your finger.'),
+    'trace_digit': ('Parmağınla rakamın üstünden geç.', 'Trace the number with your finger.'),
+    'trace_letter': ('Parmağınla harfin üstünden geç.', 'Trace the letter with your finger.'),
+  };
+
   static const _shapes = {
-    'circle', 'oval', 'square', 'rectangle', 'triangle', 'diamond', //
+    'circle', 'oval', 'square', 'rectangle', 'triangle', 'rhombus', //
   };
 
   @override
@@ -359,8 +365,8 @@ class TraceTemplate extends _CuedTemplate {
     return RoundSpec(
       target: target,
       choices: [target],
-      promptTr: 'Parmağınla üzerinden geç.',
-      promptEn: 'Trace it with your finger.',
+      promptTr: _traceText[stem]!.$1,
+      promptEn: _traceText[stem]!.$2,
       fullStage: true,
       promptCues: _cues(stem),
       extras: {
@@ -444,6 +450,11 @@ class ClockTemplate extends _CuedTemplate {
   const ClockTemplate();
   @override
   String get id => 'clock';
+
+  /// "Saati 3'e kur.", "6'ya", "9'a": the ending each hour takes.
+  static const _to = [
+    'e', 'ye', 'e', 'e', 'e', 'ya', 'ye', 'e', 'a', 'a', 'e', 'ye', //
+  ];
   @override
   RoundSpec buildRound(ModeContext ctx) {
     final hours = [for (var h = 1; h <= 12; h++) h];
@@ -456,7 +467,7 @@ class ClockTemplate extends _CuedTemplate {
     return RoundSpec(
       target: target,
       choices: [target],
-      promptTr: 'Saati $hour\'e kur.',
+      promptTr: 'Saati $hour\'${_to[hour - 1]} kur.',
       promptEn: 'Set the clock to $hour o\'clock.',
       fullStage: true,
       promptCues: _cues('clock_$hour'),

@@ -1676,5 +1676,33 @@
   "gameDidIt": "Did it!",
   "@gameDidIt": {
     "description": "Sen de Yap: the grown-up taps it when the child did the movement."
+  },
+  "parkDraw": "Free Drawing",
+  "@parkDraw": {
+    "description": "Play Park: free drawing on a white page."
+  },
+  "parkBusy": "Busy Board",
+  "@parkBusy": {
+    "description": "Play Park: a board with buttons, a switch, a bead and a gear."
+  },
+  "parkCalm": "Calm Corner",
+  "@parkCalm": {
+    "description": "Play Park: a slow breathing balloon."
+  },
+  "parkMyPuzzle": "My Own Puzzle",
+  "@parkMyPuzzle": {
+    "description": "Play Park: a jigsaw from a family photo."
+  },
+  "parkPickPhoto": "Choose a photo",
+  "@parkPickPhoto": {
+    "description": "Play Park: opens the phone photo picker for the own puzzle."
+  },
+  "parkBreatheIn": "Breathe in",
+  "@parkBreatheIn": {
+    "description": "Calm corner: while the balloon fills."
+  },
+  "parkBreatheOut": "Breathe out",
+  "@parkBreatheOut": {
+    "description": "Calm corner: while the balloon empties."
   }
 }

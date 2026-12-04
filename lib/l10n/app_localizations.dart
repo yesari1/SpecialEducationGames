@@ -3006,6 +3006,48 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Did it!'**
   String get gameDidIt;
+
+  /// Play Park: free drawing on a white page.
+  ///
+  /// In en, this message translates to:
+  /// **'Free Drawing'**
+  String get parkDraw;
+
+  /// Play Park: a board with buttons, a switch, a bead and a gear.
+  ///
+  /// In en, this message translates to:
+  /// **'Busy Board'**
+  String get parkBusy;
+
+  /// Play Park: a slow breathing balloon.
+  ///
+  /// In en, this message translates to:
+  /// **'Calm Corner'**
+  String get parkCalm;
+
+  /// Play Park: a jigsaw from a family photo.
+  ///
+  /// In en, this message translates to:
+  /// **'My Own Puzzle'**
+  String get parkMyPuzzle;
+
+  /// Play Park: opens the phone photo picker for the own puzzle.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose a photo'**
+  String get parkPickPhoto;
+
+  /// Calm corner: while the balloon fills.
+  ///
+  /// In en, this message translates to:
+  /// **'Breathe in'**
+  String get parkBreatheIn;
+
+  /// Calm corner: while the balloon empties.
+  ///
+  /// In en, this message translates to:
+  /// **'Breathe out'**
+  String get parkBreatheOut;
 }
 
 class _AppLocalizationsDelegate

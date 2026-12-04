@@ -1059,5 +1059,12 @@
   "obAskHand": "Elimden tutar",
   "obAskPoint": "Gösterir",
   "obAskSay": "Söyler",
-  "gameDidIt": "Yaptı!"
+  "gameDidIt": "Yaptı!",
+  "parkDraw": "Serbest Çizim",
+  "parkBusy": "Meşgul Tahta",
+  "parkCalm": "Sakin Köşe",
+  "parkMyPuzzle": "Kendi Yapbozun",
+  "parkPickPhoto": "Fotoğraf seç",
+  "parkBreatheIn": "Nefes al",
+  "parkBreatheOut": "Nefes ver"
 }

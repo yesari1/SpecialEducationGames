@@ -20,10 +20,16 @@ import '../../l10n/scoped_localizations.dart';
 /// has no card, and a row with no cards has no title.
 List<(String, List<String>)> homeRows(AppLocalizations l10n) => [
   (l10n.homeRowAnimalsFood, const ['animals', 'produce', 'food']),
-  (l10n.homeRowDaily, const ['cleaning', 'clothes', 'kitchen']),
-  (l10n.homeRowHomeOutside, const ['home', 'vehicles', 'jobs', 'nature']),
-  (l10n.homeRowBasics, const ['colors', 'shapes', 'numbers']),
-  (l10n.homeRowBodyFeelings, const ['body', 'emotions']),
+  (l10n.homeRowDaily, const ['cleaning', 'clothes', 'kitchen', 'money']),
+  (
+    l10n.homeRowHomeOutside,
+    const ['home', 'school', 'vehicles', 'jobs', 'nature'],
+  ),
+  (
+    l10n.homeRowBasics,
+    const ['colors', 'shapes', 'numbers', 'concepts', 'letters'],
+  ),
+  (l10n.homeRowBodyFeelings, const ['body', 'emotions', 'actions']),
 ];
 
 class HomeScreen extends StatefulWidget {
@@ -629,6 +635,10 @@ class _ParkSection extends StatelessWidget {
         ('music', l10n.parkMusic, '/theme/music'),
       ('puzzle', l10n.parkPuzzle, '/park/puzzle'),
       ('bubbles', l10n.parkBubbles, '/park/bubbles'),
+      ('draw', l10n.parkDraw, '/park/draw'),
+      ('busy', l10n.parkBusy, '/park/busy'),
+      ('calm', l10n.parkCalm, '/park/calm'),
+      ('mypuzzle', l10n.parkMyPuzzle, '/park/mypuzzle'),
     ];
     return HorizontalCards(
       count: tiles.length,
@@ -898,6 +908,7 @@ ContentItem? gameFace(
     ('body', 'G48') => child,
     ('emotions', 'G44') => 'assets/images/need/toothache.webp',
     ('emotions', 'G45') => 'assets/images/faces/elif_happy.webp',
+    ('emotions', 'G84') => 'assets/images/gaze/left.webp',
     _ => null,
   };
   if (picture != null) {
@@ -925,6 +936,16 @@ ContentItem? gameFace(
     'G71': 'grow.can',
     'G72': 'season.blossom',
     'G73': 'nature.rainbow',
+    'G77': 'emoji.happy',
+    'G81': 'answer.yes',
+    'G83': 'place_box.in',
+    'G85': 'actions.clap',
+    'G86': 'room.bedroom',
+    'G87': 'answer.yes',
+    'G90': 'shape3d.block',
+    'G92': 'concepts.hot',
+    'G93': 'concepts.big',
+    'G94': 'cleaning.toothbrush',
   }[gameId];
   return id == null ? null : content.anyItem(id);
 }
@@ -971,6 +992,31 @@ IconData gameIcon(String id) => switch (id) {
   'G74' => Icons.hearing_rounded,
   'G75' => Icons.touch_app_rounded,
   'G76' => Icons.music_note_rounded,
+  'G77' => Icons.emoji_emotions_rounded,
+  'G78' => Icons.touch_app_rounded,
+  'G79' => Icons.grid_view_rounded,
+  'G80' => Icons.vertical_split_rounded,
+  'G81' => Icons.thumbs_up_down_rounded,
+  'G82' => Icons.format_list_numbered_rounded,
+  'G83' => Icons.inventory_2_rounded,
+  'G84' => Icons.visibility_rounded,
+  'G85' => Icons.accessibility_new_rounded,
+  'G86' => Icons.bed_rounded,
+  'G87' => Icons.health_and_safety_rounded,
+  'G88' => Icons.gesture_rounded,
+  'G89' => Icons.draw_rounded,
+  'G90' => Icons.view_in_ar_rounded,
+  'G91' => Icons.stacked_bar_chart_rounded,
+  'G92' => Icons.compare_arrows_rounded,
+  'G93' => Icons.help_rounded,
+  'G94' => Icons.back_hand_rounded,
+  'G95' => Icons.monetization_on_rounded,
+  'G96' => Icons.payments_rounded,
+  'G97' => Icons.savings_rounded,
+  'G98' => Icons.schedule_rounded,
+  'G99' => Icons.abc_rounded,
+  'G100' => Icons.draw_rounded,
+  'G101' => Icons.spellcheck_rounded,
   _ => Icons.search_rounded,
 };
 
@@ -993,6 +1039,11 @@ const themeCovers = {
   'jobs',
   'nature',
   'music',
+  'school',
+  'concepts',
+  'actions',
+  'money',
+  'letters',
 };
 
 Widget themeCover(String themeId, ContentItem hero) =>

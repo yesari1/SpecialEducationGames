@@ -1,0 +1,682 @@
+[
+  {
+    "id": "actions.eat",
+    "theme": "actions",
+    "tier": "easy",
+    "chapter": 1,
+    "tags": [],
+    "name": {
+      "tr": "Yemek yiyor",
+      "en": "Eating"
+    },
+    "images": [
+      "assets/images/actions/eat.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/actions/eat_selected.mp3",
+      "en": "assets/audio/en/actions/eat_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/actions/eat_which.mp3",
+      "en": "assets/audio/en/actions/eat_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/actions/eat.webp": {
+        "id": "actions.eat",
+        "path": "assets/images/actions/eat.webp",
+        "kind": "illustration",
+        "author": "Yes Studio",
+        "source": "ChatGPT image generation (Codex), SEG soft clay style",
+        "license": "Created for this app",
+        "licenseVerified": false,
+        "createdOn": "2026-12-04",
+        "sha256": "59a0ecf43b6694e8ebee41f1ba16e8aa49d0822fc17cc9f8926e8365cc4837fc"
+      }
+    }
+  },
+  {
+    "id": "actions.drink",
+    "theme": "actions",
+    "tier": "easy",
+    "chapter": 1,
+    "tags": [],
+    "name": {
+      "tr": "Su içiyor",
+      "en": "Drinking"
+    },
+    "images": [
+      "assets/images/actions/drink.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/actions/drink_selected.mp3",
+      "en": "assets/audio/en/actions/drink_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/actions/drink_which.mp3",
+      "en": "assets/audio/en/actions/drink_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/actions/drink.webp": {
+        "id": "actions.drink",
+        "path": "assets/images/actions/drink.webp",
+        "kind": "illustration",
+        "author": "Yes Studio",
+        "source": "ChatGPT image generation (Codex), SEG soft clay style",
+        "license": "Created for this app",
+        "licenseVerified": false,
+        "createdOn": "2026-12-04",
+        "sha256": "9ce75018e9989b664bb8fa096bc22e807f7f89fb2c6dcf12deeade89f6cb8fd8"
+      }
+    }
+  },
+  {
+    "id": "actions.sleep",
+    "theme": "actions",
+    "tier": "easy",
+    "chapter": 1,
+    "tags": [],
+    "name": {
+      "tr": "Uyuyor",
+      "en": "Sleeping"
+    },
+    "images": [
+      "assets/images/actions/sleep.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/actions/sleep_selected.mp3",
+      "en": "assets/audio/en/actions/sleep_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/actions/sleep_which.mp3",
+      "en": "assets/audio/en/actions/sleep_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/actions/sleep.webp": {
+        "id": "actions.sleep",
+        "path": "assets/images/actions/sleep.webp",
+        "kind": "illustration",
+        "author": "Yes Studio",
+        "source": "ChatGPT image generation (Codex), SEG soft clay style",
+        "license": "Created for this app",
+        "licenseVerified": false,
+        "createdOn": "2026-12-04",
+        "sha256": "e18fd197b3d675443c999a169f1e00d6a8ba305aa407223091c5f5adb480567c"
+      }
+    }
+  },
+  {
+    "id": "actions.run",
+    "theme": "actions",
+    "tier": "easy",
+    "chapter": 1,
+    "tags": [],
+    "name": {
+      "tr": "Koşuyor",
+      "en": "Running"
+    },
+    "images": [
+      "assets/images/actions/run.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/actions/run_selected.mp3",
+      "en": "assets/audio/en/actions/run_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/actions/run_which.mp3",
+      "en": "assets/audio/en/actions/run_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/actions/run.webp": {
+        "id": "actions.run",
+        "path": "assets/images/actions/run.webp",
+        "kind": "illustration",
+        "author": "Yes Studio",
+        "source": "ChatGPT image generation (Codex), SEG soft clay style",
+        "license": "Created for this app",
+        "licenseVerified": false,
+        "createdOn": "2026-12-04",
+        "sha256": "97522717ddc6c26d28c616a0f82da8f2974ea288f61ab1c9b8c90110b8200f53"
+      }
+    }
+  },
+  {
+    "id": "actions.wash",
+    "theme": "actions",
+    "tier": "easy",
+    "chapter": 1,
+    "tags": [],
+    "name": {
+      "tr": "Elini yıkıyor",
+      "en": "Washing hands"
+    },
+    "images": [
+      "assets/images/actions/wash.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/actions/wash_selected.mp3",
+      "en": "assets/audio/en/actions/wash_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/actions/wash_which.mp3",
+      "en": "assets/audio/en/actions/wash_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/actions/wash.webp": {
+        "id": "actions.wash",
+        "path": "assets/images/actions/wash.webp",
+        "kind": "illustration",
+        "author": "Yes Studio",
+        "source": "ChatGPT image generation (Codex), SEG soft clay style",
+        "license": "Created for this app",
+        "licenseVerified": false,
+        "createdOn": "2026-12-04",
+        "sha256": "3661eaea68ca41249c0ad9c245e64a2f88d60bcccf9055752f6419de33ed86e3"
+      }
+    }
+  },
+  {
+    "id": "actions.brush",
+    "theme": "actions",
+    "tier": "easy",
+    "chapter": 1,
+    "tags": [],
+    "name": {
+      "tr": "Dişini fırçalıyor",
+      "en": "Brushing teeth"
+    },
+    "images": [
+      "assets/images/actions/brush.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/actions/brush_selected.mp3",
+      "en": "assets/audio/en/actions/brush_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/actions/brush_which.mp3",
+      "en": "assets/audio/en/actions/brush_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/actions/brush.webp": {
+        "id": "actions.brush",
+        "path": "assets/images/actions/brush.webp",
+        "kind": "illustration",
+        "author": "Yes Studio",
+        "source": "ChatGPT image generation (Codex), SEG soft clay style",
+        "license": "Created for this app",
+        "licenseVerified": false,
+        "createdOn": "2026-12-04",
+        "sha256": "af1ba2a31f953cfb2fc4de67bba6b82a4b16f3f6eee721949f63a9c79ec962d9"
+      }
+    }
+  },
+  {
+    "id": "actions.jump",
+    "theme": "actions",
+    "tier": "easy",
+    "chapter": 1,
+    "tags": [],
+    "name": {
+      "tr": "Zıplıyor",
+      "en": "Jumping"
+    },
+    "images": [
+      "assets/images/actions/jump.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/actions/jump_selected.mp3",
+      "en": "assets/audio/en/actions/jump_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/actions/jump_which.mp3",
+      "en": "assets/audio/en/actions/jump_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/actions/jump.webp": {
+        "id": "actions.jump",
+        "path": "assets/images/actions/jump.webp",
+        "kind": "illustration",
+        "author": "Yes Studio",
+        "source": "ChatGPT image generation (Codex), SEG soft clay style",
+        "license": "Created for this app",
+        "licenseVerified": false,
+        "createdOn": "2026-12-04",
+        "sha256": "7fbc85607ba9231d7120fe5aa6d08a4824bd0cb6a6b929d1c9d8c56ab016855c"
+      }
+    }
+  },
+  {
+    "id": "actions.sit",
+    "theme": "actions",
+    "tier": "easy",
+    "chapter": 1,
+    "tags": [],
+    "name": {
+      "tr": "Oturuyor",
+      "en": "Sitting"
+    },
+    "images": [
+      "assets/images/actions/sit.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/actions/sit_selected.mp3",
+      "en": "assets/audio/en/actions/sit_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/actions/sit_which.mp3",
+      "en": "assets/audio/en/actions/sit_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/actions/sit.webp": {
+        "id": "actions.sit",
+        "path": "assets/images/actions/sit.webp",
+        "kind": "illustration",
+        "author": "Yes Studio",
+        "source": "ChatGPT image generation (Codex), SEG soft clay style",
+        "license": "Created for this app",
+        "licenseVerified": false,
+        "createdOn": "2026-12-04",
+        "sha256": "58a3a213bdf07da86e4540446aa09a7fa5f873d714fc9f473ab1c3cfc8f80a31"
+      }
+    }
+  },
+  {
+    "id": "actions.wave",
+    "theme": "actions",
+    "tier": "medium",
+    "chapter": 1,
+    "tags": [],
+    "name": {
+      "tr": "El sallıyor",
+      "en": "Waving"
+    },
+    "images": [
+      "assets/images/actions/wave.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/actions/wave_selected.mp3",
+      "en": "assets/audio/en/actions/wave_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/actions/wave_which.mp3",
+      "en": "assets/audio/en/actions/wave_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/actions/wave.webp": {
+        "id": "actions.wave",
+        "path": "assets/images/actions/wave.webp",
+        "kind": "illustration",
+        "author": "Yes Studio",
+        "source": "ChatGPT image generation (Codex), SEG soft clay style",
+        "license": "Created for this app",
+        "licenseVerified": false,
+        "createdOn": "2026-12-04",
+        "sha256": "0bc3166abc6197ec1919df5cea2b834cd5c3d9b41ef681770de1d220a855a8c6"
+      }
+    }
+  },
+  {
+    "id": "actions.clap",
+    "theme": "actions",
+    "tier": "medium",
+    "chapter": 1,
+    "tags": [],
+    "name": {
+      "tr": "El çırpıyor",
+      "en": "Clapping"
+    },
+    "images": [
+      "assets/images/actions/clap.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/actions/clap_selected.mp3",
+      "en": "assets/audio/en/actions/clap_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/actions/clap_which.mp3",
+      "en": "assets/audio/en/actions/clap_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/actions/clap.webp": {
+        "id": "actions.clap",
+        "path": "assets/images/actions/clap.webp",
+        "kind": "illustration",
+        "author": "Yes Studio",
+        "source": "ChatGPT image generation (Codex), SEG soft clay style",
+        "license": "Created for this app",
+        "licenseVerified": false,
+        "createdOn": "2026-12-04",
+        "sha256": "e8fc5aadbdce06efe7e825807d17818d3c748e16b3250ba59a19e45ee21dbd87"
+      }
+    }
+  },
+  {
+    "id": "actions.read",
+    "theme": "actions",
+    "tier": "medium",
+    "chapter": 1,
+    "tags": [],
+    "name": {
+      "tr": "Kitap okuyor",
+      "en": "Reading"
+    },
+    "images": [
+      "assets/images/actions/read.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/actions/read_selected.mp3",
+      "en": "assets/audio/en/actions/read_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/actions/read_which.mp3",
+      "en": "assets/audio/en/actions/read_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/actions/read.webp": {
+        "id": "actions.read",
+        "path": "assets/images/actions/read.webp",
+        "kind": "illustration",
+        "author": "Yes Studio",
+        "source": "ChatGPT image generation (Codex), SEG soft clay style",
+        "license": "Created for this app",
+        "licenseVerified": false,
+        "createdOn": "2026-12-04",
+        "sha256": "968605c90db83c4f545713f44fb7ff67c23281d4524b014d14ea8aa8374040d9"
+      }
+    }
+  },
+  {
+    "id": "actions.draw",
+    "theme": "actions",
+    "tier": "medium",
+    "chapter": 1,
+    "tags": [],
+    "name": {
+      "tr": "Resim yapıyor",
+      "en": "Drawing"
+    },
+    "images": [
+      "assets/images/actions/draw.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/actions/draw_selected.mp3",
+      "en": "assets/audio/en/actions/draw_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/actions/draw_which.mp3",
+      "en": "assets/audio/en/actions/draw_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/actions/draw.webp": {
+        "id": "actions.draw",
+        "path": "assets/images/actions/draw.webp",
+        "kind": "illustration",
+        "author": "Yes Studio",
+        "source": "ChatGPT image generation (Codex), SEG soft clay style",
+        "license": "Created for this app",
+        "licenseVerified": false,
+        "createdOn": "2026-12-04",
+        "sha256": "e30a1f45ff4781a2d32e1c849b4e4122e9c71785c22e79c1d5434b69deffe8ab"
+      }
+    }
+  },
+  {
+    "id": "actions.swim",
+    "theme": "actions",
+    "tier": "medium",
+    "chapter": 1,
+    "tags": [],
+    "name": {
+      "tr": "Yüzüyor",
+      "en": "Swimming"
+    },
+    "images": [
+      "assets/images/actions/swim.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/actions/swim_selected.mp3",
+      "en": "assets/audio/en/actions/swim_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/actions/swim_which.mp3",
+      "en": "assets/audio/en/actions/swim_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/actions/swim.webp": {
+        "id": "actions.swim",
+        "path": "assets/images/actions/swim.webp",
+        "kind": "illustration",
+        "author": "Yes Studio",
+        "source": "ChatGPT image generation (Codex), SEG soft clay style",
+        "license": "Created for this app",
+        "licenseVerified": false,
+        "createdOn": "2026-12-04",
+        "sha256": "f5bdfa7a69d3aa007102b1498b5d6b42275e04723bfbca7f7c4e5add48689548"
+      }
+    }
+  },
+  {
+    "id": "actions.ride",
+    "theme": "actions",
+    "tier": "medium",
+    "chapter": 1,
+    "tags": [],
+    "name": {
+      "tr": "Bisiklet sürüyor",
+      "en": "Riding a bike"
+    },
+    "images": [
+      "assets/images/actions/ride.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/actions/ride_selected.mp3",
+      "en": "assets/audio/en/actions/ride_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/actions/ride_which.mp3",
+      "en": "assets/audio/en/actions/ride_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/actions/ride.webp": {
+        "id": "actions.ride",
+        "path": "assets/images/actions/ride.webp",
+        "kind": "illustration",
+        "author": "Yes Studio",
+        "source": "ChatGPT image generation (Codex), SEG soft clay style",
+        "license": "Created for this app",
+        "licenseVerified": false,
+        "createdOn": "2026-12-04",
+        "sha256": "2951d884f488ce1fe6bd0c6ca494e9393c7924fc36d2b53af8184bd1b546a983"
+      }
+    }
+  },
+  {
+    "id": "actions.sing",
+    "theme": "actions",
+    "tier": "medium",
+    "chapter": 1,
+    "tags": [],
+    "name": {
+      "tr": "Şarkı söylüyor",
+      "en": "Singing"
+    },
+    "images": [
+      "assets/images/actions/sing.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/actions/sing_selected.mp3",
+      "en": "assets/audio/en/actions/sing_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/actions/sing_which.mp3",
+      "en": "assets/audio/en/actions/sing_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/actions/sing.webp": {
+        "id": "actions.sing",
+        "path": "assets/images/actions/sing.webp",
+        "kind": "illustration",
+        "author": "Yes Studio",
+        "source": "ChatGPT image generation (Codex), SEG soft clay style",
+        "license": "Created for this app",
+        "licenseVerified": false,
+        "createdOn": "2026-12-04",
+        "sha256": "07fb31bed1a3f660cff38904fcc842bdf71a7f0ef2e8f8c1f3c066d44ea6d969"
+      }
+    }
+  },
+  {
+    "id": "actions.arms_up",
+    "theme": "actions",
+    "tier": "hard",
+    "chapter": 1,
+    "tags": [
+      "only_imitate"
+    ],
+    "name": {
+      "tr": "Kollarını kaldırıyor",
+      "en": "Arms up"
+    },
+    "images": [
+      "assets/images/actions/arms_up.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/actions/arms_up_selected.mp3",
+      "en": "assets/audio/en/actions/arms_up_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {},
+    "imageProvenance": {
+      "assets/images/actions/arms_up.webp": {
+        "id": "actions.arms_up",
+        "path": "assets/images/actions/arms_up.webp",
+        "kind": "illustration",
+        "author": "Yes Studio",
+        "source": "ChatGPT image generation (Codex), SEG soft clay style",
+        "license": "Created for this app",
+        "licenseVerified": false,
+        "createdOn": "2026-12-04",
+        "sha256": "57b4f5196d51ac3fd75d03cfe9984c79d569e1107a0e7e222949194298ea88fd"
+      }
+    }
+  },
+  {
+    "id": "actions.hands_head",
+    "theme": "actions",
+    "tier": "hard",
+    "chapter": 1,
+    "tags": [
+      "only_imitate"
+    ],
+    "name": {
+      "tr": "Ellerini başına koyuyor",
+      "en": "Hands on head"
+    },
+    "images": [
+      "assets/images/actions/hands_head.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/actions/hands_head_selected.mp3",
+      "en": "assets/audio/en/actions/hands_head_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {},
+    "imageProvenance": {
+      "assets/images/actions/hands_head.webp": {
+        "id": "actions.hands_head",
+        "path": "assets/images/actions/hands_head.webp",
+        "kind": "illustration",
+        "author": "Yes Studio",
+        "source": "ChatGPT image generation (Codex), SEG soft clay style",
+        "license": "Created for this app",
+        "licenseVerified": false,
+        "createdOn": "2026-12-04",
+        "sha256": "e940108d2e9687bc33d8a31b6a118ced7a7ac75e1e1c0e7e6b445d1928f21ed2"
+      }
+    }
+  },
+  {
+    "id": "actions.touch_nose",
+    "theme": "actions",
+    "tier": "hard",
+    "chapter": 1,
+    "tags": [
+      "only_imitate"
+    ],
+    "name": {
+      "tr": "Burnuna dokunuyor",
+      "en": "Touching nose"
+    },
+    "images": [
+      "assets/images/actions/touch_nose.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/actions/touch_nose_selected.mp3",
+      "en": "assets/audio/en/actions/touch_nose_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {},
+    "imageProvenance": {
+      "assets/images/actions/touch_nose.webp": {
+        "id": "actions.touch_nose",
+        "path": "assets/images/actions/touch_nose.webp",
+        "kind": "illustration",
+        "author": "Yes Studio",
+        "source": "ChatGPT image generation (Codex), SEG soft clay style",
+        "license": "Created for this app",
+        "licenseVerified": false,
+        "createdOn": "2026-12-04",
+        "sha256": "85f093ac31c9767a1883eff125b9449a864c922f82f00daedd8fc7a1600b4737"
+      }
+    }
+  },
+  {
+    "id": "actions.stomp",
+    "theme": "actions",
+    "tier": "hard",
+    "chapter": 1,
+    "tags": [
+      "only_imitate"
+    ],
+    "name": {
+      "tr": "Ayağını yere vuruyor",
+      "en": "Stamping"
+    },
+    "images": [
+      "assets/images/actions/stomp.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/actions/stomp_selected.mp3",
+      "en": "assets/audio/en/actions/stomp_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {},
+    "imageProvenance": {
+      "assets/images/actions/stomp.webp": {
+        "id": "actions.stomp",
+        "path": "assets/images/actions/stomp.webp",
+        "kind": "illustration",
+        "author": "Yes Studio",
+        "source": "ChatGPT image generation (Codex), SEG soft clay style",
+        "license": "Created for this app",
+        "licenseVerified": false,
+        "createdOn": "2026-12-04",
+        "sha256": "389601e1f6bd18936062c605d60b85fdc13b2d507e5d5b6aaa86fe51629b8981"
+      }
+    }
+  }
+]

@@ -33,6 +33,10 @@ class PairRound {
   /// The only cards of this round (a sequence's steps, one object in four
   /// places); empty uses the game's pool.
   final List<String> choices;
+
+  /// The theme this round belongs to when one game is a card of several
+  /// themes ("Evet mi Hayır mı?" in Animals and in Vehicles); null fits all.
+  final String? theme;
   const PairRound({
     required this.stimulus,
     required this.target,
@@ -45,6 +49,7 @@ class PairRound {
     this.who,
     this.avoid = const [],
     this.choices = const [],
+    this.theme,
   });
 
   factory PairRound.fromJson(Map<String, dynamic> j) => PairRound(
@@ -61,6 +66,7 @@ class PairRound {
     who: j['who'] as String?,
     avoid: List<String>.from((j['avoid'] ?? const []) as List),
     choices: List<String>.from((j['choices'] ?? const []) as List),
+    theme: j['theme'] as String?,
   );
 
   String textFor(String locale) => text[locale] ?? text['tr'] ?? '';
@@ -107,8 +113,11 @@ class PairGame {
   Set<String> rightFor(PairRound round) => {
     round.target,
     ...round.alsoRight,
-    for (final other in rounds)
-      if (round.stimulus != null && other.stimulus == round.stimulus)
-        other.target,
+    // A round with cards of its own ("Is this a cat?" yes / no) asks its
+    // own question: only its own target is right.
+    if (round.choices.isEmpty)
+      for (final other in rounds)
+        if (round.stimulus != null && other.stimulus == round.stimulus)
+          other.target,
   };
 }

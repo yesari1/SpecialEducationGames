@@ -3404,5 +3404,3563 @@
         }
       }
     ]
+  },
+  "G92": {
+    "theme": "concepts",
+    "choicePool": [
+      "concepts.hot",
+      "concepts.cold",
+      "concepts.full",
+      "concepts.empty",
+      "concepts.open",
+      "concepts.closed",
+      "concepts.big",
+      "concepts.small",
+      "concepts.long",
+      "concepts.short",
+      "concepts.fast",
+      "concepts.slow",
+      "concepts.soft",
+      "concepts.hard"
+    ],
+    "rounds": [
+      {
+        "stimulus": "concepts.hot",
+        "target": "concepts.cold",
+        "text": {
+          "tr": "Sıcağın tersi hangisi?",
+          "en": "What is the opposite of hot?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G92_hot.mp3",
+          "en": "assets/audio/en/pairs/G92_hot.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G92_hot_done.mp3",
+          "en": "assets/audio/en/pairs/G92_hot_done.mp3"
+        },
+        "avoid": [
+          "concepts.hot"
+        ]
+      },
+      {
+        "stimulus": "concepts.cold",
+        "target": "concepts.hot",
+        "text": {
+          "tr": "Soğuğun tersi hangisi?",
+          "en": "What is the opposite of cold?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G92_cold.mp3",
+          "en": "assets/audio/en/pairs/G92_cold.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G92_cold_done.mp3",
+          "en": "assets/audio/en/pairs/G92_cold_done.mp3"
+        },
+        "avoid": [
+          "concepts.cold"
+        ]
+      },
+      {
+        "stimulus": "concepts.full",
+        "target": "concepts.empty",
+        "text": {
+          "tr": "Dolunun tersi hangisi?",
+          "en": "What is the opposite of full?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G92_full.mp3",
+          "en": "assets/audio/en/pairs/G92_full.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G92_full_done.mp3",
+          "en": "assets/audio/en/pairs/G92_full_done.mp3"
+        },
+        "avoid": [
+          "concepts.full"
+        ]
+      },
+      {
+        "stimulus": "concepts.empty",
+        "target": "concepts.full",
+        "text": {
+          "tr": "Boşun tersi hangisi?",
+          "en": "What is the opposite of empty?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G92_empty.mp3",
+          "en": "assets/audio/en/pairs/G92_empty.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G92_empty_done.mp3",
+          "en": "assets/audio/en/pairs/G92_empty_done.mp3"
+        },
+        "avoid": [
+          "concepts.empty"
+        ]
+      },
+      {
+        "stimulus": "concepts.open",
+        "target": "concepts.closed",
+        "text": {
+          "tr": "Açığın tersi hangisi?",
+          "en": "What is the opposite of open?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G92_open.mp3",
+          "en": "assets/audio/en/pairs/G92_open.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G92_open_done.mp3",
+          "en": "assets/audio/en/pairs/G92_open_done.mp3"
+        },
+        "avoid": [
+          "concepts.open"
+        ]
+      },
+      {
+        "stimulus": "concepts.closed",
+        "target": "concepts.open",
+        "text": {
+          "tr": "Kapalının tersi hangisi?",
+          "en": "What is the opposite of closed?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G92_closed.mp3",
+          "en": "assets/audio/en/pairs/G92_closed.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G92_closed_done.mp3",
+          "en": "assets/audio/en/pairs/G92_closed_done.mp3"
+        },
+        "avoid": [
+          "concepts.closed"
+        ]
+      },
+      {
+        "stimulus": "concepts.big",
+        "target": "concepts.small",
+        "text": {
+          "tr": "Büyüğün tersi hangisi?",
+          "en": "What is the opposite of big?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G92_big.mp3",
+          "en": "assets/audio/en/pairs/G92_big.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G92_big_done.mp3",
+          "en": "assets/audio/en/pairs/G92_big_done.mp3"
+        },
+        "avoid": [
+          "concepts.big"
+        ]
+      },
+      {
+        "stimulus": "concepts.small",
+        "target": "concepts.big",
+        "text": {
+          "tr": "Küçüğün tersi hangisi?",
+          "en": "What is the opposite of small?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G92_small.mp3",
+          "en": "assets/audio/en/pairs/G92_small.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G92_small_done.mp3",
+          "en": "assets/audio/en/pairs/G92_small_done.mp3"
+        },
+        "avoid": [
+          "concepts.small"
+        ]
+      },
+      {
+        "stimulus": "concepts.long",
+        "target": "concepts.short",
+        "text": {
+          "tr": "Uzunun tersi hangisi?",
+          "en": "What is the opposite of long?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G92_long.mp3",
+          "en": "assets/audio/en/pairs/G92_long.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G92_long_done.mp3",
+          "en": "assets/audio/en/pairs/G92_long_done.mp3"
+        },
+        "avoid": [
+          "concepts.long"
+        ]
+      },
+      {
+        "stimulus": "concepts.short",
+        "target": "concepts.long",
+        "text": {
+          "tr": "Kısanın tersi hangisi?",
+          "en": "What is the opposite of short?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G92_short.mp3",
+          "en": "assets/audio/en/pairs/G92_short.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G92_short_done.mp3",
+          "en": "assets/audio/en/pairs/G92_short_done.mp3"
+        },
+        "avoid": [
+          "concepts.short"
+        ]
+      },
+      {
+        "stimulus": "concepts.fast",
+        "target": "concepts.slow",
+        "text": {
+          "tr": "Hızlının tersi hangisi?",
+          "en": "What is the opposite of fast?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G92_fast.mp3",
+          "en": "assets/audio/en/pairs/G92_fast.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G92_fast_done.mp3",
+          "en": "assets/audio/en/pairs/G92_fast_done.mp3"
+        },
+        "avoid": [
+          "concepts.fast"
+        ]
+      },
+      {
+        "stimulus": "concepts.slow",
+        "target": "concepts.fast",
+        "text": {
+          "tr": "Yavaşın tersi hangisi?",
+          "en": "What is the opposite of slow?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G92_slow.mp3",
+          "en": "assets/audio/en/pairs/G92_slow.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G92_slow_done.mp3",
+          "en": "assets/audio/en/pairs/G92_slow_done.mp3"
+        },
+        "avoid": [
+          "concepts.slow"
+        ]
+      },
+      {
+        "stimulus": "concepts.soft",
+        "target": "concepts.hard",
+        "text": {
+          "tr": "Yumuşağın tersi hangisi?",
+          "en": "What is the opposite of soft?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G92_soft.mp3",
+          "en": "assets/audio/en/pairs/G92_soft.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G92_soft_done.mp3",
+          "en": "assets/audio/en/pairs/G92_soft_done.mp3"
+        },
+        "avoid": [
+          "concepts.soft"
+        ]
+      },
+      {
+        "stimulus": "concepts.hard",
+        "target": "concepts.soft",
+        "text": {
+          "tr": "Sertin tersi hangisi?",
+          "en": "What is the opposite of hard?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G92_hard.mp3",
+          "en": "assets/audio/en/pairs/G92_hard.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G92_hard_done.mp3",
+          "en": "assets/audio/en/pairs/G92_hard_done.mp3"
+        },
+        "avoid": [
+          "concepts.hard"
+        ]
+      }
+    ]
+  },
+  "G93": {
+    "theme": "concepts",
+    "rounds": [
+      {
+        "stimulus": "food.ice_cream",
+        "target": "concepts.cold",
+        "text": {
+          "tr": "Dondurma sıcak mı, soğuk mu?",
+          "en": "Is ice cream hot or cold?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G93_1.mp3",
+          "en": "assets/audio/en/pairs/G93_1.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G93_1_done.mp3",
+          "en": "assets/audio/en/pairs/G93_1_done.mp3"
+        },
+        "choices": [
+          "concepts.cold",
+          "concepts.hot"
+        ]
+      },
+      {
+        "stimulus": "food.soup",
+        "target": "concepts.hot",
+        "text": {
+          "tr": "Çorba sıcak mı, soğuk mu?",
+          "en": "Is soup hot or cold?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G93_2.mp3",
+          "en": "assets/audio/en/pairs/G93_2.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G93_2_done.mp3",
+          "en": "assets/audio/en/pairs/G93_2_done.mp3"
+        },
+        "choices": [
+          "concepts.hot",
+          "concepts.cold"
+        ]
+      },
+      {
+        "stimulus": "nature.snow",
+        "target": "concepts.cold",
+        "text": {
+          "tr": "Kar sıcak mı, soğuk mu?",
+          "en": "Is snow hot or cold?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G93_3.mp3",
+          "en": "assets/audio/en/pairs/G93_3.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G93_3_done.mp3",
+          "en": "assets/audio/en/pairs/G93_3_done.mp3"
+        },
+        "choices": [
+          "concepts.cold",
+          "concepts.hot"
+        ]
+      },
+      {
+        "stimulus": "nature.sun",
+        "target": "concepts.hot",
+        "text": {
+          "tr": "Güneş sıcak mı, soğuk mu?",
+          "en": "Is the sun hot or cold?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G93_4.mp3",
+          "en": "assets/audio/en/pairs/G93_4.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G93_4_done.mp3",
+          "en": "assets/audio/en/pairs/G93_4_done.mp3"
+        },
+        "choices": [
+          "concepts.hot",
+          "concepts.cold"
+        ]
+      },
+      {
+        "stimulus": "animals.elephant",
+        "target": "concepts.big",
+        "text": {
+          "tr": "Fil büyük mü, küçük mü?",
+          "en": "Is an elephant big or small?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G93_5.mp3",
+          "en": "assets/audio/en/pairs/G93_5.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G93_5_done.mp3",
+          "en": "assets/audio/en/pairs/G93_5_done.mp3"
+        },
+        "choices": [
+          "concepts.big",
+          "concepts.small"
+        ]
+      },
+      {
+        "stimulus": "animals.mouse",
+        "target": "concepts.small",
+        "text": {
+          "tr": "Fare büyük mü, küçük mü?",
+          "en": "Is a mouse big or small?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G93_6.mp3",
+          "en": "assets/audio/en/pairs/G93_6.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G93_6_done.mp3",
+          "en": "assets/audio/en/pairs/G93_6_done.mp3"
+        },
+        "choices": [
+          "concepts.small",
+          "concepts.big"
+        ]
+      },
+      {
+        "stimulus": "animals.rabbit",
+        "target": "concepts.fast",
+        "text": {
+          "tr": "Tavşan hızlı mı, yavaş mı?",
+          "en": "Is a rabbit fast or slow?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G93_7.mp3",
+          "en": "assets/audio/en/pairs/G93_7.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G93_7_done.mp3",
+          "en": "assets/audio/en/pairs/G93_7_done.mp3"
+        },
+        "choices": [
+          "concepts.fast",
+          "concepts.slow"
+        ]
+      },
+      {
+        "stimulus": "animals.turtle",
+        "target": "concepts.slow",
+        "text": {
+          "tr": "Kaplumbağa hızlı mı, yavaş mı?",
+          "en": "Is a turtle fast or slow?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G93_8.mp3",
+          "en": "assets/audio/en/pairs/G93_8.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G93_8_done.mp3",
+          "en": "assets/audio/en/pairs/G93_8_done.mp3"
+        },
+        "choices": [
+          "concepts.slow",
+          "concepts.fast"
+        ]
+      },
+      {
+        "stimulus": "home.pillow",
+        "target": "concepts.soft",
+        "text": {
+          "tr": "Yastık yumuşak mı, sert mi?",
+          "en": "Is a pillow soft or hard?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G93_9.mp3",
+          "en": "assets/audio/en/pairs/G93_9.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G93_9_done.mp3",
+          "en": "assets/audio/en/pairs/G93_9_done.mp3"
+        },
+        "choices": [
+          "concepts.soft",
+          "concepts.hard"
+        ]
+      },
+      {
+        "stimulus": "animals.giraffe",
+        "target": "concepts.long",
+        "text": {
+          "tr": "Zürafanın boynu uzun mu, kısa mı?",
+          "en": "Is a giraffe's neck long or short?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G93_10.mp3",
+          "en": "assets/audio/en/pairs/G93_10.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G93_10_done.mp3",
+          "en": "assets/audio/en/pairs/G93_10_done.mp3"
+        },
+        "choices": [
+          "concepts.long",
+          "concepts.short"
+        ]
+      }
+    ]
+  },
+  "G83": {
+    "theme": "concepts",
+    "rounds": [
+      {
+        "stimulus": null,
+        "target": "place_box.in",
+        "text": {
+          "tr": "Hangisinde top kutunun içinde?",
+          "en": "Which one shows the ball in the box?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G83_in.mp3",
+          "en": "assets/audio/en/pairs/G83_in.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G83_in_done.mp3",
+          "en": "assets/audio/en/pairs/G83_in_done.mp3"
+        },
+        "choices": [
+          "place_box.in",
+          "place_box.on",
+          "place_box.under",
+          "place_box.next"
+        ]
+      },
+      {
+        "stimulus": null,
+        "target": "place_box.on",
+        "text": {
+          "tr": "Hangisinde top kutunun üstünde?",
+          "en": "Which one shows the ball on the box?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G83_on.mp3",
+          "en": "assets/audio/en/pairs/G83_on.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G83_on_done.mp3",
+          "en": "assets/audio/en/pairs/G83_on_done.mp3"
+        },
+        "choices": [
+          "place_box.in",
+          "place_box.on",
+          "place_box.under",
+          "place_box.next"
+        ]
+      },
+      {
+        "stimulus": null,
+        "target": "place_box.under",
+        "text": {
+          "tr": "Hangisinde top kutunun altında?",
+          "en": "Which one shows the ball under the box?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G83_under.mp3",
+          "en": "assets/audio/en/pairs/G83_under.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G83_under_done.mp3",
+          "en": "assets/audio/en/pairs/G83_under_done.mp3"
+        },
+        "choices": [
+          "place_box.in",
+          "place_box.on",
+          "place_box.under",
+          "place_box.next"
+        ]
+      },
+      {
+        "stimulus": null,
+        "target": "place_box.next",
+        "text": {
+          "tr": "Hangisinde top kutunun yanında?",
+          "en": "Which one shows the ball next to the box?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G83_next.mp3",
+          "en": "assets/audio/en/pairs/G83_next.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G83_next_done.mp3",
+          "en": "assets/audio/en/pairs/G83_next_done.mp3"
+        },
+        "choices": [
+          "place_box.in",
+          "place_box.on",
+          "place_box.under",
+          "place_box.next"
+        ]
+      }
+    ]
+  },
+  "G81": {
+    "theme": "animals",
+    "rounds": [
+      {
+        "stimulus": "animals.cat",
+        "target": "answer.yes",
+        "text": {
+          "tr": "Bu bir kedi mi?",
+          "en": "Is this a cat?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_animals_cat.mp3",
+          "en": "assets/audio/en/pairs/G81_animals_cat.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_animals_cat_is.mp3",
+          "en": "assets/audio/en/pairs/G81_animals_cat_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "animals"
+      },
+      {
+        "stimulus": "animals.cat",
+        "target": "answer.no",
+        "text": {
+          "tr": "Bu bir at mı?",
+          "en": "Is this a horse?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_animals_horse.mp3",
+          "en": "assets/audio/en/pairs/G81_animals_horse.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_animals_cat_is.mp3",
+          "en": "assets/audio/en/pairs/G81_animals_cat_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "animals"
+      },
+      {
+        "stimulus": "animals.dog",
+        "target": "answer.yes",
+        "text": {
+          "tr": "Bu bir köpek mi?",
+          "en": "Is this a dog?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_animals_dog.mp3",
+          "en": "assets/audio/en/pairs/G81_animals_dog.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_animals_dog_is.mp3",
+          "en": "assets/audio/en/pairs/G81_animals_dog_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "animals"
+      },
+      {
+        "stimulus": "animals.dog",
+        "target": "answer.no",
+        "text": {
+          "tr": "Bu bir koyun mu?",
+          "en": "Is this a sheep?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_animals_sheep.mp3",
+          "en": "assets/audio/en/pairs/G81_animals_sheep.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_animals_dog_is.mp3",
+          "en": "assets/audio/en/pairs/G81_animals_dog_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "animals"
+      },
+      {
+        "stimulus": "animals.bird",
+        "target": "answer.yes",
+        "text": {
+          "tr": "Bu bir kuş mu?",
+          "en": "Is this a bird?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_animals_bird.mp3",
+          "en": "assets/audio/en/pairs/G81_animals_bird.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_animals_bird_is.mp3",
+          "en": "assets/audio/en/pairs/G81_animals_bird_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "animals"
+      },
+      {
+        "stimulus": "animals.bird",
+        "target": "answer.no",
+        "text": {
+          "tr": "Bu bir fil mi?",
+          "en": "Is this an elephant?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_animals_elephant.mp3",
+          "en": "assets/audio/en/pairs/G81_animals_elephant.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_animals_bird_is.mp3",
+          "en": "assets/audio/en/pairs/G81_animals_bird_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "animals"
+      },
+      {
+        "stimulus": "animals.fish",
+        "target": "answer.yes",
+        "text": {
+          "tr": "Bu bir balık mı?",
+          "en": "Is this a fish?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_animals_fish.mp3",
+          "en": "assets/audio/en/pairs/G81_animals_fish.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_animals_fish_is.mp3",
+          "en": "assets/audio/en/pairs/G81_animals_fish_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "animals"
+      },
+      {
+        "stimulus": "animals.fish",
+        "target": "answer.no",
+        "text": {
+          "tr": "Bu bir aslan mı?",
+          "en": "Is this a lion?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_animals_lion.mp3",
+          "en": "assets/audio/en/pairs/G81_animals_lion.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_animals_fish_is.mp3",
+          "en": "assets/audio/en/pairs/G81_animals_fish_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "animals"
+      },
+      {
+        "stimulus": "animals.rabbit",
+        "target": "answer.yes",
+        "text": {
+          "tr": "Bu bir tavşan mı?",
+          "en": "Is this a rabbit?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_animals_rabbit.mp3",
+          "en": "assets/audio/en/pairs/G81_animals_rabbit.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_animals_rabbit_is.mp3",
+          "en": "assets/audio/en/pairs/G81_animals_rabbit_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "animals"
+      },
+      {
+        "stimulus": "animals.rabbit",
+        "target": "answer.no",
+        "text": {
+          "tr": "Bu bir ördek mi?",
+          "en": "Is this a duck?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_animals_duck.mp3",
+          "en": "assets/audio/en/pairs/G81_animals_duck.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_animals_rabbit_is.mp3",
+          "en": "assets/audio/en/pairs/G81_animals_rabbit_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "animals"
+      },
+      {
+        "stimulus": "animals.cow",
+        "target": "answer.yes",
+        "text": {
+          "tr": "Bu bir inek mi?",
+          "en": "Is this a cow?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_animals_cow.mp3",
+          "en": "assets/audio/en/pairs/G81_animals_cow.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_animals_cow_is.mp3",
+          "en": "assets/audio/en/pairs/G81_animals_cow_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "animals"
+      },
+      {
+        "stimulus": "animals.cow",
+        "target": "answer.no",
+        "text": {
+          "tr": "Bu bir maymun mu?",
+          "en": "Is this a monkey?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_animals_monkey.mp3",
+          "en": "assets/audio/en/pairs/G81_animals_monkey.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_animals_cow_is.mp3",
+          "en": "assets/audio/en/pairs/G81_animals_cow_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "animals"
+      },
+      {
+        "stimulus": "animals.horse",
+        "target": "answer.yes",
+        "text": {
+          "tr": "Bu bir at mı?",
+          "en": "Is this a horse?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_animals_horse.mp3",
+          "en": "assets/audio/en/pairs/G81_animals_horse.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_animals_horse_is.mp3",
+          "en": "assets/audio/en/pairs/G81_animals_horse_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "animals"
+      },
+      {
+        "stimulus": "animals.horse",
+        "target": "answer.no",
+        "text": {
+          "tr": "Bu bir kedi mi?",
+          "en": "Is this a cat?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_animals_cat.mp3",
+          "en": "assets/audio/en/pairs/G81_animals_cat.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_animals_horse_is.mp3",
+          "en": "assets/audio/en/pairs/G81_animals_horse_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "animals"
+      },
+      {
+        "stimulus": "animals.sheep",
+        "target": "answer.yes",
+        "text": {
+          "tr": "Bu bir koyun mu?",
+          "en": "Is this a sheep?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_animals_sheep.mp3",
+          "en": "assets/audio/en/pairs/G81_animals_sheep.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_animals_sheep_is.mp3",
+          "en": "assets/audio/en/pairs/G81_animals_sheep_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "animals"
+      },
+      {
+        "stimulus": "animals.sheep",
+        "target": "answer.no",
+        "text": {
+          "tr": "Bu bir köpek mi?",
+          "en": "Is this a dog?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_animals_dog.mp3",
+          "en": "assets/audio/en/pairs/G81_animals_dog.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_animals_sheep_is.mp3",
+          "en": "assets/audio/en/pairs/G81_animals_sheep_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "animals"
+      },
+      {
+        "stimulus": "animals.elephant",
+        "target": "answer.yes",
+        "text": {
+          "tr": "Bu bir fil mi?",
+          "en": "Is this an elephant?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_animals_elephant.mp3",
+          "en": "assets/audio/en/pairs/G81_animals_elephant.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_animals_elephant_is.mp3",
+          "en": "assets/audio/en/pairs/G81_animals_elephant_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "animals"
+      },
+      {
+        "stimulus": "animals.elephant",
+        "target": "answer.no",
+        "text": {
+          "tr": "Bu bir kuş mu?",
+          "en": "Is this a bird?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_animals_bird.mp3",
+          "en": "assets/audio/en/pairs/G81_animals_bird.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_animals_elephant_is.mp3",
+          "en": "assets/audio/en/pairs/G81_animals_elephant_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "animals"
+      },
+      {
+        "stimulus": "animals.lion",
+        "target": "answer.yes",
+        "text": {
+          "tr": "Bu bir aslan mı?",
+          "en": "Is this a lion?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_animals_lion.mp3",
+          "en": "assets/audio/en/pairs/G81_animals_lion.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_animals_lion_is.mp3",
+          "en": "assets/audio/en/pairs/G81_animals_lion_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "animals"
+      },
+      {
+        "stimulus": "animals.lion",
+        "target": "answer.no",
+        "text": {
+          "tr": "Bu bir balık mı?",
+          "en": "Is this a fish?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_animals_fish.mp3",
+          "en": "assets/audio/en/pairs/G81_animals_fish.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_animals_lion_is.mp3",
+          "en": "assets/audio/en/pairs/G81_animals_lion_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "animals"
+      },
+      {
+        "stimulus": "animals.duck",
+        "target": "answer.yes",
+        "text": {
+          "tr": "Bu bir ördek mi?",
+          "en": "Is this a duck?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_animals_duck.mp3",
+          "en": "assets/audio/en/pairs/G81_animals_duck.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_animals_duck_is.mp3",
+          "en": "assets/audio/en/pairs/G81_animals_duck_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "animals"
+      },
+      {
+        "stimulus": "animals.duck",
+        "target": "answer.no",
+        "text": {
+          "tr": "Bu bir tavşan mı?",
+          "en": "Is this a rabbit?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_animals_rabbit.mp3",
+          "en": "assets/audio/en/pairs/G81_animals_rabbit.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_animals_duck_is.mp3",
+          "en": "assets/audio/en/pairs/G81_animals_duck_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "animals"
+      },
+      {
+        "stimulus": "animals.monkey",
+        "target": "answer.yes",
+        "text": {
+          "tr": "Bu bir maymun mu?",
+          "en": "Is this a monkey?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_animals_monkey.mp3",
+          "en": "assets/audio/en/pairs/G81_animals_monkey.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_animals_monkey_is.mp3",
+          "en": "assets/audio/en/pairs/G81_animals_monkey_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "animals"
+      },
+      {
+        "stimulus": "animals.monkey",
+        "target": "answer.no",
+        "text": {
+          "tr": "Bu bir inek mi?",
+          "en": "Is this a cow?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_animals_cow.mp3",
+          "en": "assets/audio/en/pairs/G81_animals_cow.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_animals_monkey_is.mp3",
+          "en": "assets/audio/en/pairs/G81_animals_monkey_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "animals"
+      },
+      {
+        "stimulus": "produce.apple",
+        "target": "answer.yes",
+        "text": {
+          "tr": "Bu bir elma mı?",
+          "en": "Is this an apple?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_produce_apple.mp3",
+          "en": "assets/audio/en/pairs/G81_produce_apple.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_produce_apple_is.mp3",
+          "en": "assets/audio/en/pairs/G81_produce_apple_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "produce"
+      },
+      {
+        "stimulus": "produce.apple",
+        "target": "answer.no",
+        "text": {
+          "tr": "Bu bir havuç mu?",
+          "en": "Is this a carrot?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_produce_carrot.mp3",
+          "en": "assets/audio/en/pairs/G81_produce_carrot.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_produce_apple_is.mp3",
+          "en": "assets/audio/en/pairs/G81_produce_apple_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "produce"
+      },
+      {
+        "stimulus": "produce.banana",
+        "target": "answer.yes",
+        "text": {
+          "tr": "Bu bir muz mu?",
+          "en": "Is this a banana?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_produce_banana.mp3",
+          "en": "assets/audio/en/pairs/G81_produce_banana.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_produce_banana_is.mp3",
+          "en": "assets/audio/en/pairs/G81_produce_banana_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "produce"
+      },
+      {
+        "stimulus": "produce.banana",
+        "target": "answer.no",
+        "text": {
+          "tr": "Bu bir domates mi?",
+          "en": "Is this a tomato?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_produce_tomato.mp3",
+          "en": "assets/audio/en/pairs/G81_produce_tomato.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_produce_banana_is.mp3",
+          "en": "assets/audio/en/pairs/G81_produce_banana_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "produce"
+      },
+      {
+        "stimulus": "produce.strawberry",
+        "target": "answer.yes",
+        "text": {
+          "tr": "Bu bir çilek mi?",
+          "en": "Is this a strawberry?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_produce_strawberry.mp3",
+          "en": "assets/audio/en/pairs/G81_produce_strawberry.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_produce_strawberry_is.mp3",
+          "en": "assets/audio/en/pairs/G81_produce_strawberry_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "produce"
+      },
+      {
+        "stimulus": "produce.strawberry",
+        "target": "answer.no",
+        "text": {
+          "tr": "Bu bir patates mi?",
+          "en": "Is this a potato?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_produce_potato.mp3",
+          "en": "assets/audio/en/pairs/G81_produce_potato.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_produce_strawberry_is.mp3",
+          "en": "assets/audio/en/pairs/G81_produce_strawberry_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "produce"
+      },
+      {
+        "stimulus": "produce.grape",
+        "target": "answer.yes",
+        "text": {
+          "tr": "Bu bir üzüm mü?",
+          "en": "Is this a grape?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_produce_grape.mp3",
+          "en": "assets/audio/en/pairs/G81_produce_grape.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_produce_grape_is.mp3",
+          "en": "assets/audio/en/pairs/G81_produce_grape_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "produce"
+      },
+      {
+        "stimulus": "produce.grape",
+        "target": "answer.no",
+        "text": {
+          "tr": "Bu bir salatalık mı?",
+          "en": "Is this a cucumber?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_produce_cucumber.mp3",
+          "en": "assets/audio/en/pairs/G81_produce_cucumber.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_produce_grape_is.mp3",
+          "en": "assets/audio/en/pairs/G81_produce_grape_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "produce"
+      },
+      {
+        "stimulus": "produce.watermelon",
+        "target": "answer.yes",
+        "text": {
+          "tr": "Bu bir karpuz mu?",
+          "en": "Is this a watermelon?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_produce_watermelon.mp3",
+          "en": "assets/audio/en/pairs/G81_produce_watermelon.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_produce_watermelon_is.mp3",
+          "en": "assets/audio/en/pairs/G81_produce_watermelon_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "produce"
+      },
+      {
+        "stimulus": "produce.watermelon",
+        "target": "answer.no",
+        "text": {
+          "tr": "Bu bir limon mu?",
+          "en": "Is this a lemon?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_produce_lemon.mp3",
+          "en": "assets/audio/en/pairs/G81_produce_lemon.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_produce_watermelon_is.mp3",
+          "en": "assets/audio/en/pairs/G81_produce_watermelon_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "produce"
+      },
+      {
+        "stimulus": "produce.pear",
+        "target": "answer.yes",
+        "text": {
+          "tr": "Bu bir armut mu?",
+          "en": "Is this a pear?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_produce_pear.mp3",
+          "en": "assets/audio/en/pairs/G81_produce_pear.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_produce_pear_is.mp3",
+          "en": "assets/audio/en/pairs/G81_produce_pear_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "produce"
+      },
+      {
+        "stimulus": "produce.pear",
+        "target": "answer.no",
+        "text": {
+          "tr": "Bu bir kiraz mı?",
+          "en": "Is this a cherry?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_produce_cherry.mp3",
+          "en": "assets/audio/en/pairs/G81_produce_cherry.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_produce_pear_is.mp3",
+          "en": "assets/audio/en/pairs/G81_produce_pear_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "produce"
+      },
+      {
+        "stimulus": "produce.carrot",
+        "target": "answer.yes",
+        "text": {
+          "tr": "Bu bir havuç mu?",
+          "en": "Is this a carrot?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_produce_carrot.mp3",
+          "en": "assets/audio/en/pairs/G81_produce_carrot.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_produce_carrot_is.mp3",
+          "en": "assets/audio/en/pairs/G81_produce_carrot_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "produce"
+      },
+      {
+        "stimulus": "produce.carrot",
+        "target": "answer.no",
+        "text": {
+          "tr": "Bu bir elma mı?",
+          "en": "Is this an apple?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_produce_apple.mp3",
+          "en": "assets/audio/en/pairs/G81_produce_apple.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_produce_carrot_is.mp3",
+          "en": "assets/audio/en/pairs/G81_produce_carrot_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "produce"
+      },
+      {
+        "stimulus": "produce.tomato",
+        "target": "answer.yes",
+        "text": {
+          "tr": "Bu bir domates mi?",
+          "en": "Is this a tomato?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_produce_tomato.mp3",
+          "en": "assets/audio/en/pairs/G81_produce_tomato.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_produce_tomato_is.mp3",
+          "en": "assets/audio/en/pairs/G81_produce_tomato_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "produce"
+      },
+      {
+        "stimulus": "produce.tomato",
+        "target": "answer.no",
+        "text": {
+          "tr": "Bu bir muz mu?",
+          "en": "Is this a banana?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_produce_banana.mp3",
+          "en": "assets/audio/en/pairs/G81_produce_banana.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_produce_tomato_is.mp3",
+          "en": "assets/audio/en/pairs/G81_produce_tomato_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "produce"
+      },
+      {
+        "stimulus": "produce.potato",
+        "target": "answer.yes",
+        "text": {
+          "tr": "Bu bir patates mi?",
+          "en": "Is this a potato?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_produce_potato.mp3",
+          "en": "assets/audio/en/pairs/G81_produce_potato.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_produce_potato_is.mp3",
+          "en": "assets/audio/en/pairs/G81_produce_potato_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "produce"
+      },
+      {
+        "stimulus": "produce.potato",
+        "target": "answer.no",
+        "text": {
+          "tr": "Bu bir çilek mi?",
+          "en": "Is this a strawberry?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_produce_strawberry.mp3",
+          "en": "assets/audio/en/pairs/G81_produce_strawberry.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_produce_potato_is.mp3",
+          "en": "assets/audio/en/pairs/G81_produce_potato_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "produce"
+      },
+      {
+        "stimulus": "produce.cucumber",
+        "target": "answer.yes",
+        "text": {
+          "tr": "Bu bir salatalık mı?",
+          "en": "Is this a cucumber?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_produce_cucumber.mp3",
+          "en": "assets/audio/en/pairs/G81_produce_cucumber.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_produce_cucumber_is.mp3",
+          "en": "assets/audio/en/pairs/G81_produce_cucumber_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "produce"
+      },
+      {
+        "stimulus": "produce.cucumber",
+        "target": "answer.no",
+        "text": {
+          "tr": "Bu bir üzüm mü?",
+          "en": "Is this a grape?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_produce_grape.mp3",
+          "en": "assets/audio/en/pairs/G81_produce_grape.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_produce_cucumber_is.mp3",
+          "en": "assets/audio/en/pairs/G81_produce_cucumber_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "produce"
+      },
+      {
+        "stimulus": "produce.lemon",
+        "target": "answer.yes",
+        "text": {
+          "tr": "Bu bir limon mu?",
+          "en": "Is this a lemon?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_produce_lemon.mp3",
+          "en": "assets/audio/en/pairs/G81_produce_lemon.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_produce_lemon_is.mp3",
+          "en": "assets/audio/en/pairs/G81_produce_lemon_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "produce"
+      },
+      {
+        "stimulus": "produce.lemon",
+        "target": "answer.no",
+        "text": {
+          "tr": "Bu bir karpuz mu?",
+          "en": "Is this a watermelon?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_produce_watermelon.mp3",
+          "en": "assets/audio/en/pairs/G81_produce_watermelon.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_produce_lemon_is.mp3",
+          "en": "assets/audio/en/pairs/G81_produce_lemon_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "produce"
+      },
+      {
+        "stimulus": "produce.cherry",
+        "target": "answer.yes",
+        "text": {
+          "tr": "Bu bir kiraz mı?",
+          "en": "Is this a cherry?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_produce_cherry.mp3",
+          "en": "assets/audio/en/pairs/G81_produce_cherry.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_produce_cherry_is.mp3",
+          "en": "assets/audio/en/pairs/G81_produce_cherry_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "produce"
+      },
+      {
+        "stimulus": "produce.cherry",
+        "target": "answer.no",
+        "text": {
+          "tr": "Bu bir armut mu?",
+          "en": "Is this a pear?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_produce_pear.mp3",
+          "en": "assets/audio/en/pairs/G81_produce_pear.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_produce_cherry_is.mp3",
+          "en": "assets/audio/en/pairs/G81_produce_cherry_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "produce"
+      },
+      {
+        "stimulus": "vehicles.car",
+        "target": "answer.yes",
+        "text": {
+          "tr": "Bu bir araba mı?",
+          "en": "Is this a car?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_vehicles_car.mp3",
+          "en": "assets/audio/en/pairs/G81_vehicles_car.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_vehicles_car_is.mp3",
+          "en": "assets/audio/en/pairs/G81_vehicles_car_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "vehicles"
+      },
+      {
+        "stimulus": "vehicles.car",
+        "target": "answer.no",
+        "text": {
+          "tr": "Bu bir bisiklet mi?",
+          "en": "Is this a bicycle?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_vehicles_bicycle.mp3",
+          "en": "assets/audio/en/pairs/G81_vehicles_bicycle.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_vehicles_car_is.mp3",
+          "en": "assets/audio/en/pairs/G81_vehicles_car_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "vehicles"
+      },
+      {
+        "stimulus": "vehicles.bus",
+        "target": "answer.yes",
+        "text": {
+          "tr": "Bu bir otobüs mü?",
+          "en": "Is this a bus?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_vehicles_bus.mp3",
+          "en": "assets/audio/en/pairs/G81_vehicles_bus.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_vehicles_bus_is.mp3",
+          "en": "assets/audio/en/pairs/G81_vehicles_bus_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "vehicles"
+      },
+      {
+        "stimulus": "vehicles.bus",
+        "target": "answer.no",
+        "text": {
+          "tr": "Bu bir motosiklet mi?",
+          "en": "Is this a motorcycle?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_vehicles_motorcycle.mp3",
+          "en": "assets/audio/en/pairs/G81_vehicles_motorcycle.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_vehicles_bus_is.mp3",
+          "en": "assets/audio/en/pairs/G81_vehicles_bus_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "vehicles"
+      },
+      {
+        "stimulus": "vehicles.truck",
+        "target": "answer.yes",
+        "text": {
+          "tr": "Bu bir kamyon mu?",
+          "en": "Is this a truck?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_vehicles_truck.mp3",
+          "en": "assets/audio/en/pairs/G81_vehicles_truck.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_vehicles_truck_is.mp3",
+          "en": "assets/audio/en/pairs/G81_vehicles_truck_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "vehicles"
+      },
+      {
+        "stimulus": "vehicles.truck",
+        "target": "answer.no",
+        "text": {
+          "tr": "Bu bir ambulans mı?",
+          "en": "Is this an ambulance?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_vehicles_ambulance.mp3",
+          "en": "assets/audio/en/pairs/G81_vehicles_ambulance.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_vehicles_truck_is.mp3",
+          "en": "assets/audio/en/pairs/G81_vehicles_truck_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "vehicles"
+      },
+      {
+        "stimulus": "vehicles.train",
+        "target": "answer.yes",
+        "text": {
+          "tr": "Bu bir tren mi?",
+          "en": "Is this a train?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_vehicles_train.mp3",
+          "en": "assets/audio/en/pairs/G81_vehicles_train.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_vehicles_train_is.mp3",
+          "en": "assets/audio/en/pairs/G81_vehicles_train_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "vehicles"
+      },
+      {
+        "stimulus": "vehicles.train",
+        "target": "answer.no",
+        "text": {
+          "tr": "Bu bir helikopter mi?",
+          "en": "Is this a helicopter?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_vehicles_helicopter.mp3",
+          "en": "assets/audio/en/pairs/G81_vehicles_helicopter.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_vehicles_train_is.mp3",
+          "en": "assets/audio/en/pairs/G81_vehicles_train_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "vehicles"
+      },
+      {
+        "stimulus": "vehicles.airplane",
+        "target": "answer.yes",
+        "text": {
+          "tr": "Bu bir uçak mı?",
+          "en": "Is this an airplane?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_vehicles_airplane.mp3",
+          "en": "assets/audio/en/pairs/G81_vehicles_airplane.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_vehicles_airplane_is.mp3",
+          "en": "assets/audio/en/pairs/G81_vehicles_airplane_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "vehicles"
+      },
+      {
+        "stimulus": "vehicles.airplane",
+        "target": "answer.no",
+        "text": {
+          "tr": "Bu bir traktör mü?",
+          "en": "Is this a tractor?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_vehicles_tractor.mp3",
+          "en": "assets/audio/en/pairs/G81_vehicles_tractor.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_vehicles_airplane_is.mp3",
+          "en": "assets/audio/en/pairs/G81_vehicles_airplane_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "vehicles"
+      },
+      {
+        "stimulus": "vehicles.ship",
+        "target": "answer.yes",
+        "text": {
+          "tr": "Bu bir gemi mi?",
+          "en": "Is this a ship?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_vehicles_ship.mp3",
+          "en": "assets/audio/en/pairs/G81_vehicles_ship.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_vehicles_ship_is.mp3",
+          "en": "assets/audio/en/pairs/G81_vehicles_ship_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "vehicles"
+      },
+      {
+        "stimulus": "vehicles.ship",
+        "target": "answer.no",
+        "text": {
+          "tr": "Bu bir itfaiye aracı mı?",
+          "en": "Is this a fire truck?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_vehicles_fire_truck.mp3",
+          "en": "assets/audio/en/pairs/G81_vehicles_fire_truck.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_vehicles_ship_is.mp3",
+          "en": "assets/audio/en/pairs/G81_vehicles_ship_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "vehicles"
+      },
+      {
+        "stimulus": "vehicles.bicycle",
+        "target": "answer.yes",
+        "text": {
+          "tr": "Bu bir bisiklet mi?",
+          "en": "Is this a bicycle?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_vehicles_bicycle.mp3",
+          "en": "assets/audio/en/pairs/G81_vehicles_bicycle.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_vehicles_bicycle_is.mp3",
+          "en": "assets/audio/en/pairs/G81_vehicles_bicycle_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "vehicles"
+      },
+      {
+        "stimulus": "vehicles.bicycle",
+        "target": "answer.no",
+        "text": {
+          "tr": "Bu bir araba mı?",
+          "en": "Is this a car?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_vehicles_car.mp3",
+          "en": "assets/audio/en/pairs/G81_vehicles_car.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_vehicles_bicycle_is.mp3",
+          "en": "assets/audio/en/pairs/G81_vehicles_bicycle_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "vehicles"
+      },
+      {
+        "stimulus": "vehicles.motorcycle",
+        "target": "answer.yes",
+        "text": {
+          "tr": "Bu bir motosiklet mi?",
+          "en": "Is this a motorcycle?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_vehicles_motorcycle.mp3",
+          "en": "assets/audio/en/pairs/G81_vehicles_motorcycle.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_vehicles_motorcycle_is.mp3",
+          "en": "assets/audio/en/pairs/G81_vehicles_motorcycle_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "vehicles"
+      },
+      {
+        "stimulus": "vehicles.motorcycle",
+        "target": "answer.no",
+        "text": {
+          "tr": "Bu bir otobüs mü?",
+          "en": "Is this a bus?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_vehicles_bus.mp3",
+          "en": "assets/audio/en/pairs/G81_vehicles_bus.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_vehicles_motorcycle_is.mp3",
+          "en": "assets/audio/en/pairs/G81_vehicles_motorcycle_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "vehicles"
+      },
+      {
+        "stimulus": "vehicles.ambulance",
+        "target": "answer.yes",
+        "text": {
+          "tr": "Bu bir ambulans mı?",
+          "en": "Is this an ambulance?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_vehicles_ambulance.mp3",
+          "en": "assets/audio/en/pairs/G81_vehicles_ambulance.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_vehicles_ambulance_is.mp3",
+          "en": "assets/audio/en/pairs/G81_vehicles_ambulance_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "vehicles"
+      },
+      {
+        "stimulus": "vehicles.ambulance",
+        "target": "answer.no",
+        "text": {
+          "tr": "Bu bir kamyon mu?",
+          "en": "Is this a truck?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_vehicles_truck.mp3",
+          "en": "assets/audio/en/pairs/G81_vehicles_truck.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_vehicles_ambulance_is.mp3",
+          "en": "assets/audio/en/pairs/G81_vehicles_ambulance_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "vehicles"
+      },
+      {
+        "stimulus": "vehicles.helicopter",
+        "target": "answer.yes",
+        "text": {
+          "tr": "Bu bir helikopter mi?",
+          "en": "Is this a helicopter?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_vehicles_helicopter.mp3",
+          "en": "assets/audio/en/pairs/G81_vehicles_helicopter.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_vehicles_helicopter_is.mp3",
+          "en": "assets/audio/en/pairs/G81_vehicles_helicopter_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "vehicles"
+      },
+      {
+        "stimulus": "vehicles.helicopter",
+        "target": "answer.no",
+        "text": {
+          "tr": "Bu bir tren mi?",
+          "en": "Is this a train?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_vehicles_train.mp3",
+          "en": "assets/audio/en/pairs/G81_vehicles_train.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_vehicles_helicopter_is.mp3",
+          "en": "assets/audio/en/pairs/G81_vehicles_helicopter_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "vehicles"
+      },
+      {
+        "stimulus": "vehicles.tractor",
+        "target": "answer.yes",
+        "text": {
+          "tr": "Bu bir traktör mü?",
+          "en": "Is this a tractor?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_vehicles_tractor.mp3",
+          "en": "assets/audio/en/pairs/G81_vehicles_tractor.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_vehicles_tractor_is.mp3",
+          "en": "assets/audio/en/pairs/G81_vehicles_tractor_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "vehicles"
+      },
+      {
+        "stimulus": "vehicles.tractor",
+        "target": "answer.no",
+        "text": {
+          "tr": "Bu bir uçak mı?",
+          "en": "Is this an airplane?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_vehicles_airplane.mp3",
+          "en": "assets/audio/en/pairs/G81_vehicles_airplane.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_vehicles_tractor_is.mp3",
+          "en": "assets/audio/en/pairs/G81_vehicles_tractor_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "vehicles"
+      },
+      {
+        "stimulus": "vehicles.fire_truck",
+        "target": "answer.yes",
+        "text": {
+          "tr": "Bu bir itfaiye aracı mı?",
+          "en": "Is this a fire truck?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_vehicles_fire_truck.mp3",
+          "en": "assets/audio/en/pairs/G81_vehicles_fire_truck.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_vehicles_fire_truck_is.mp3",
+          "en": "assets/audio/en/pairs/G81_vehicles_fire_truck_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "vehicles"
+      },
+      {
+        "stimulus": "vehicles.fire_truck",
+        "target": "answer.no",
+        "text": {
+          "tr": "Bu bir gemi mi?",
+          "en": "Is this a ship?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_vehicles_ship.mp3",
+          "en": "assets/audio/en/pairs/G81_vehicles_ship.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_vehicles_fire_truck_is.mp3",
+          "en": "assets/audio/en/pairs/G81_vehicles_fire_truck_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "vehicles"
+      },
+      {
+        "stimulus": "colors.red",
+        "target": "answer.yes",
+        "text": {
+          "tr": "Bu kırmızı mı?",
+          "en": "Is this red?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_colors_red.mp3",
+          "en": "assets/audio/en/pairs/G81_colors_red.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_colors_red_is.mp3",
+          "en": "assets/audio/en/pairs/G81_colors_red_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "colors"
+      },
+      {
+        "stimulus": "colors.red",
+        "target": "answer.no",
+        "text": {
+          "tr": "Bu mor mu?",
+          "en": "Is this purple?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_colors_purple.mp3",
+          "en": "assets/audio/en/pairs/G81_colors_purple.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_colors_red_is.mp3",
+          "en": "assets/audio/en/pairs/G81_colors_red_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "colors"
+      },
+      {
+        "stimulus": "colors.blue",
+        "target": "answer.yes",
+        "text": {
+          "tr": "Bu mavi mi?",
+          "en": "Is this blue?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_colors_blue.mp3",
+          "en": "assets/audio/en/pairs/G81_colors_blue.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_colors_blue_is.mp3",
+          "en": "assets/audio/en/pairs/G81_colors_blue_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "colors"
+      },
+      {
+        "stimulus": "colors.blue",
+        "target": "answer.no",
+        "text": {
+          "tr": "Bu turuncu mu?",
+          "en": "Is this orange?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_colors_orange.mp3",
+          "en": "assets/audio/en/pairs/G81_colors_orange.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_colors_blue_is.mp3",
+          "en": "assets/audio/en/pairs/G81_colors_blue_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "colors"
+      },
+      {
+        "stimulus": "colors.yellow",
+        "target": "answer.yes",
+        "text": {
+          "tr": "Bu sarı mı?",
+          "en": "Is this yellow?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_colors_yellow.mp3",
+          "en": "assets/audio/en/pairs/G81_colors_yellow.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_colors_yellow_is.mp3",
+          "en": "assets/audio/en/pairs/G81_colors_yellow_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "colors"
+      },
+      {
+        "stimulus": "colors.yellow",
+        "target": "answer.no",
+        "text": {
+          "tr": "Bu pembe mi?",
+          "en": "Is this pink?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_colors_pink.mp3",
+          "en": "assets/audio/en/pairs/G81_colors_pink.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_colors_yellow_is.mp3",
+          "en": "assets/audio/en/pairs/G81_colors_yellow_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "colors"
+      },
+      {
+        "stimulus": "colors.green",
+        "target": "answer.yes",
+        "text": {
+          "tr": "Bu yeşil mi?",
+          "en": "Is this green?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_colors_green.mp3",
+          "en": "assets/audio/en/pairs/G81_colors_green.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_colors_green_is.mp3",
+          "en": "assets/audio/en/pairs/G81_colors_green_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "colors"
+      },
+      {
+        "stimulus": "colors.green",
+        "target": "answer.no",
+        "text": {
+          "tr": "Bu kahverengi mi?",
+          "en": "Is this brown?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_colors_brown.mp3",
+          "en": "assets/audio/en/pairs/G81_colors_brown.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_colors_green_is.mp3",
+          "en": "assets/audio/en/pairs/G81_colors_green_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "colors"
+      },
+      {
+        "stimulus": "colors.purple",
+        "target": "answer.yes",
+        "text": {
+          "tr": "Bu mor mu?",
+          "en": "Is this purple?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_colors_purple.mp3",
+          "en": "assets/audio/en/pairs/G81_colors_purple.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_colors_purple_is.mp3",
+          "en": "assets/audio/en/pairs/G81_colors_purple_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "colors"
+      },
+      {
+        "stimulus": "colors.purple",
+        "target": "answer.no",
+        "text": {
+          "tr": "Bu kırmızı mı?",
+          "en": "Is this red?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_colors_red.mp3",
+          "en": "assets/audio/en/pairs/G81_colors_red.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_colors_purple_is.mp3",
+          "en": "assets/audio/en/pairs/G81_colors_purple_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "colors"
+      },
+      {
+        "stimulus": "colors.orange",
+        "target": "answer.yes",
+        "text": {
+          "tr": "Bu turuncu mu?",
+          "en": "Is this orange?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_colors_orange.mp3",
+          "en": "assets/audio/en/pairs/G81_colors_orange.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_colors_orange_is.mp3",
+          "en": "assets/audio/en/pairs/G81_colors_orange_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "colors"
+      },
+      {
+        "stimulus": "colors.orange",
+        "target": "answer.no",
+        "text": {
+          "tr": "Bu mavi mi?",
+          "en": "Is this blue?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_colors_blue.mp3",
+          "en": "assets/audio/en/pairs/G81_colors_blue.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_colors_orange_is.mp3",
+          "en": "assets/audio/en/pairs/G81_colors_orange_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "colors"
+      },
+      {
+        "stimulus": "colors.pink",
+        "target": "answer.yes",
+        "text": {
+          "tr": "Bu pembe mi?",
+          "en": "Is this pink?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_colors_pink.mp3",
+          "en": "assets/audio/en/pairs/G81_colors_pink.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_colors_pink_is.mp3",
+          "en": "assets/audio/en/pairs/G81_colors_pink_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "colors"
+      },
+      {
+        "stimulus": "colors.pink",
+        "target": "answer.no",
+        "text": {
+          "tr": "Bu sarı mı?",
+          "en": "Is this yellow?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_colors_yellow.mp3",
+          "en": "assets/audio/en/pairs/G81_colors_yellow.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_colors_pink_is.mp3",
+          "en": "assets/audio/en/pairs/G81_colors_pink_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "colors"
+      },
+      {
+        "stimulus": "colors.brown",
+        "target": "answer.yes",
+        "text": {
+          "tr": "Bu kahverengi mi?",
+          "en": "Is this brown?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_colors_brown.mp3",
+          "en": "assets/audio/en/pairs/G81_colors_brown.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_colors_brown_is.mp3",
+          "en": "assets/audio/en/pairs/G81_colors_brown_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "colors"
+      },
+      {
+        "stimulus": "colors.brown",
+        "target": "answer.no",
+        "text": {
+          "tr": "Bu yeşil mi?",
+          "en": "Is this green?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G81_colors_green.mp3",
+          "en": "assets/audio/en/pairs/G81_colors_green.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G81_colors_brown_is.mp3",
+          "en": "assets/audio/en/pairs/G81_colors_brown_is.mp3"
+        },
+        "choices": [
+          "answer.yes",
+          "answer.no"
+        ],
+        "theme": "colors"
+      }
+    ]
+  },
+  "G82": {
+    "theme": "kitchen",
+    "rounds": [
+      {
+        "stimulus": null,
+        "target": "seq.boy_winter_2",
+        "text": {
+          "tr": "Önce hangisi olur?",
+          "en": "Which one comes first?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G82_first.mp3",
+          "en": "assets/audio/en/pairs/G82_first.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G82_1_done.mp3",
+          "en": "assets/audio/en/pairs/G82_1_done.mp3"
+        },
+        "choices": [
+          "seq.boy_winter_2",
+          "seq.boy_winter_3"
+        ],
+        "theme": "clothes",
+        "who": "boy"
+      },
+      {
+        "stimulus": null,
+        "target": "seq.girl_winter_2",
+        "text": {
+          "tr": "Önce hangisi olur?",
+          "en": "Which one comes first?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G82_first.mp3",
+          "en": "assets/audio/en/pairs/G82_first.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G82_1_done.mp3",
+          "en": "assets/audio/en/pairs/G82_1_done.mp3"
+        },
+        "choices": [
+          "seq.girl_winter_2",
+          "seq.girl_winter_3"
+        ],
+        "theme": "clothes",
+        "who": "girl"
+      },
+      {
+        "stimulus": null,
+        "target": "seq.boy_park_3",
+        "text": {
+          "tr": "Önce hangisi olur?",
+          "en": "Which one comes first?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G82_first.mp3",
+          "en": "assets/audio/en/pairs/G82_first.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G82_3_done.mp3",
+          "en": "assets/audio/en/pairs/G82_3_done.mp3"
+        },
+        "choices": [
+          "seq.boy_park_3",
+          "seq.boy_park_4"
+        ],
+        "theme": "clothes",
+        "who": "boy"
+      },
+      {
+        "stimulus": null,
+        "target": "seq.girl_park_2",
+        "text": {
+          "tr": "Önce hangisi olur?",
+          "en": "Which one comes first?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G82_first.mp3",
+          "en": "assets/audio/en/pairs/G82_first.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G82_3_done.mp3",
+          "en": "assets/audio/en/pairs/G82_3_done.mp3"
+        },
+        "choices": [
+          "seq.girl_park_2",
+          "seq.girl_park_3"
+        ],
+        "theme": "clothes",
+        "who": "girl"
+      },
+      {
+        "stimulus": null,
+        "target": "seq.boy_sport_2",
+        "text": {
+          "tr": "Önce hangisi olur?",
+          "en": "Which one comes first?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G82_first.mp3",
+          "en": "assets/audio/en/pairs/G82_first.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G82_5_done.mp3",
+          "en": "assets/audio/en/pairs/G82_5_done.mp3"
+        },
+        "choices": [
+          "seq.boy_sport_2",
+          "seq.boy_sport_3"
+        ],
+        "theme": "clothes",
+        "who": "boy"
+      },
+      {
+        "stimulus": null,
+        "target": "seq.boy_rain_1",
+        "text": {
+          "tr": "Önce hangisi olur?",
+          "en": "Which one comes first?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G82_first.mp3",
+          "en": "assets/audio/en/pairs/G82_first.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G82_6_done.mp3",
+          "en": "assets/audio/en/pairs/G82_6_done.mp3"
+        },
+        "choices": [
+          "seq.boy_rain_1",
+          "seq.boy_rain_2"
+        ],
+        "theme": "clothes",
+        "who": "boy"
+      },
+      {
+        "stimulus": null,
+        "target": "seq.girl_rain_1",
+        "text": {
+          "tr": "Önce hangisi olur?",
+          "en": "Which one comes first?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G82_first.mp3",
+          "en": "assets/audio/en/pairs/G82_first.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G82_6_done.mp3",
+          "en": "assets/audio/en/pairs/G82_6_done.mp3"
+        },
+        "choices": [
+          "seq.girl_rain_1",
+          "seq.girl_rain_2"
+        ],
+        "theme": "clothes",
+        "who": "girl"
+      },
+      {
+        "stimulus": null,
+        "target": "seq.boy_sleep_2",
+        "text": {
+          "tr": "Önce hangisi olur?",
+          "en": "Which one comes first?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G82_first.mp3",
+          "en": "assets/audio/en/pairs/G82_first.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G82_8_done.mp3",
+          "en": "assets/audio/en/pairs/G82_8_done.mp3"
+        },
+        "choices": [
+          "seq.boy_sleep_2",
+          "seq.boy_sleep_3"
+        ],
+        "theme": "clothes",
+        "who": "boy"
+      },
+      {
+        "stimulus": null,
+        "target": "seq.girl_sleep_2",
+        "text": {
+          "tr": "Önce hangisi olur?",
+          "en": "Which one comes first?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G82_first.mp3",
+          "en": "assets/audio/en/pairs/G82_first.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G82_8_done.mp3",
+          "en": "assets/audio/en/pairs/G82_8_done.mp3"
+        },
+        "choices": [
+          "seq.girl_sleep_2",
+          "seq.girl_sleep_3"
+        ],
+        "theme": "clothes",
+        "who": "girl"
+      },
+      {
+        "stimulus": null,
+        "target": "seq.cake_1",
+        "text": {
+          "tr": "Önce hangisi olur?",
+          "en": "Which one comes first?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G82_first.mp3",
+          "en": "assets/audio/en/pairs/G82_first.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G82_10_done.mp3",
+          "en": "assets/audio/en/pairs/G82_10_done.mp3"
+        },
+        "choices": [
+          "seq.cake_1",
+          "seq.cake_3",
+          "seq.cake_4"
+        ],
+        "theme": "kitchen"
+      },
+      {
+        "stimulus": null,
+        "target": "seq.sandwich_1",
+        "text": {
+          "tr": "Önce hangisi olur?",
+          "en": "Which one comes first?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G82_first.mp3",
+          "en": "assets/audio/en/pairs/G82_first.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G82_11_done.mp3",
+          "en": "assets/audio/en/pairs/G82_11_done.mp3"
+        },
+        "choices": [
+          "seq.sandwich_1",
+          "seq.sandwich_2",
+          "seq.sandwich_3"
+        ],
+        "theme": "kitchen"
+      },
+      {
+        "stimulus": null,
+        "target": "put.dirty_plate",
+        "text": {
+          "tr": "Önce hangisi olur?",
+          "en": "Which one comes first?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G82_first.mp3",
+          "en": "assets/audio/en/pairs/G82_first.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G82_12_done.mp3",
+          "en": "assets/audio/en/pairs/G82_12_done.mp3"
+        },
+        "choices": [
+          "put.dirty_plate",
+          "seq.plate_2",
+          "put.clean_plate"
+        ],
+        "theme": "kitchen"
+      },
+      {
+        "stimulus": null,
+        "target": "seq.egg_1",
+        "text": {
+          "tr": "Önce hangisi olur?",
+          "en": "Which one comes first?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G82_first.mp3",
+          "en": "assets/audio/en/pairs/G82_first.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G82_13_done.mp3",
+          "en": "assets/audio/en/pairs/G82_13_done.mp3"
+        },
+        "choices": [
+          "seq.egg_1",
+          "seq.egg_2",
+          "seq.egg_3"
+        ],
+        "theme": "nature"
+      },
+      {
+        "stimulus": null,
+        "target": "seq.butterfly_1",
+        "text": {
+          "tr": "Önce hangisi olur?",
+          "en": "Which one comes first?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G82_first.mp3",
+          "en": "assets/audio/en/pairs/G82_first.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G82_14_done.mp3",
+          "en": "assets/audio/en/pairs/G82_14_done.mp3"
+        },
+        "choices": [
+          "seq.butterfly_1",
+          "seq.butterfly_2",
+          "seq.butterfly_3"
+        ],
+        "theme": "nature"
+      },
+      {
+        "stimulus": null,
+        "target": "seq.grow_1",
+        "text": {
+          "tr": "Önce hangisi olur?",
+          "en": "Which one comes first?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G82_first.mp3",
+          "en": "assets/audio/en/pairs/G82_first.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G82_15_done.mp3",
+          "en": "assets/audio/en/pairs/G82_15_done.mp3"
+        },
+        "choices": [
+          "seq.grow_1",
+          "seq.grow_2"
+        ],
+        "theme": "nature"
+      }
+    ]
+  },
+  "G86": {
+    "theme": "home",
+    "look": "drop",
+    "choicePool": [
+      "room.kitchen",
+      "room.bathroom",
+      "room.bedroom",
+      "room.living"
+    ],
+    "rounds": [
+      {
+        "stimulus": "home.bed",
+        "target": "room.bedroom",
+        "text": {
+          "tr": "Yatak hangi odada olur?",
+          "en": "Which room does the bed go in?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G86_bed.mp3",
+          "en": "assets/audio/en/pairs/G86_bed.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G86_bed_done.mp3",
+          "en": "assets/audio/en/pairs/G86_bed_done.mp3"
+        }
+      },
+      {
+        "stimulus": "home.pillow",
+        "target": "room.bedroom",
+        "text": {
+          "tr": "Yastık hangi odada olur?",
+          "en": "Which room does the pillow go in?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G86_pillow.mp3",
+          "en": "assets/audio/en/pairs/G86_pillow.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G86_pillow_done.mp3",
+          "en": "assets/audio/en/pairs/G86_pillow_done.mp3"
+        }
+      },
+      {
+        "stimulus": "home.blanket",
+        "target": "room.bedroom",
+        "text": {
+          "tr": "Battaniye hangi odada olur?",
+          "en": "Which room does the blanket go in?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G86_blanket.mp3",
+          "en": "assets/audio/en/pairs/G86_blanket.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G86_blanket_done.mp3",
+          "en": "assets/audio/en/pairs/G86_blanket_done.mp3"
+        }
+      },
+      {
+        "stimulus": "home.wardrobe",
+        "target": "room.bedroom",
+        "text": {
+          "tr": "Gardırop hangi odada olur?",
+          "en": "Which room does the wardrobe go in?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G86_wardrobe.mp3",
+          "en": "assets/audio/en/pairs/G86_wardrobe.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G86_wardrobe_done.mp3",
+          "en": "assets/audio/en/pairs/G86_wardrobe_done.mp3"
+        }
+      },
+      {
+        "stimulus": "home.sofa",
+        "target": "room.living",
+        "text": {
+          "tr": "Koltuk hangi odada olur?",
+          "en": "Which room does the sofa go in?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G86_sofa.mp3",
+          "en": "assets/audio/en/pairs/G86_sofa.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G86_sofa_done.mp3",
+          "en": "assets/audio/en/pairs/G86_sofa_done.mp3"
+        }
+      },
+      {
+        "stimulus": "home.television",
+        "target": "room.living",
+        "text": {
+          "tr": "Televizyon hangi odada olur?",
+          "en": "Which room does the television go in?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G86_television.mp3",
+          "en": "assets/audio/en/pairs/G86_television.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G86_television_done.mp3",
+          "en": "assets/audio/en/pairs/G86_television_done.mp3"
+        }
+      },
+      {
+        "stimulus": "home.fridge",
+        "target": "room.kitchen",
+        "text": {
+          "tr": "Buzdolabı hangi odada olur?",
+          "en": "Which room does the fridge go in?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G86_fridge.mp3",
+          "en": "assets/audio/en/pairs/G86_fridge.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G86_fridge_done.mp3",
+          "en": "assets/audio/en/pairs/G86_fridge_done.mp3"
+        }
+      },
+      {
+        "stimulus": "home.oven",
+        "target": "room.kitchen",
+        "text": {
+          "tr": "Fırın hangi odada olur?",
+          "en": "Which room does the oven go in?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G86_oven.mp3",
+          "en": "assets/audio/en/pairs/G86_oven.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G86_oven_done.mp3",
+          "en": "assets/audio/en/pairs/G86_oven_done.mp3"
+        }
+      },
+      {
+        "stimulus": "home.stove",
+        "target": "room.kitchen",
+        "text": {
+          "tr": "Ocak hangi odada olur?",
+          "en": "Which room does the stove go in?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G86_stove.mp3",
+          "en": "assets/audio/en/pairs/G86_stove.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G86_stove_done.mp3",
+          "en": "assets/audio/en/pairs/G86_stove_done.mp3"
+        }
+      },
+      {
+        "stimulus": "home.pot",
+        "target": "room.kitchen",
+        "text": {
+          "tr": "Tencere hangi odada olur?",
+          "en": "Which room does the pot go in?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G86_pot.mp3",
+          "en": "assets/audio/en/pairs/G86_pot.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G86_pot_done.mp3",
+          "en": "assets/audio/en/pairs/G86_pot_done.mp3"
+        }
+      },
+      {
+        "stimulus": "home.teapot",
+        "target": "room.kitchen",
+        "text": {
+          "tr": "Çaydanlık hangi odada olur?",
+          "en": "Which room does the teapot go in?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G86_teapot.mp3",
+          "en": "assets/audio/en/pairs/G86_teapot.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G86_teapot_done.mp3",
+          "en": "assets/audio/en/pairs/G86_teapot_done.mp3"
+        }
+      },
+      {
+        "stimulus": "home.toothbrush",
+        "target": "room.bathroom",
+        "text": {
+          "tr": "Diş fırçası hangi odada olur?",
+          "en": "Which room does the toothbrush go in?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G86_toothbrush.mp3",
+          "en": "assets/audio/en/pairs/G86_toothbrush.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G86_toothbrush_done.mp3",
+          "en": "assets/audio/en/pairs/G86_toothbrush_done.mp3"
+        }
+      },
+      {
+        "stimulus": "home.towel",
+        "target": "room.bathroom",
+        "text": {
+          "tr": "Havlu hangi odada olur?",
+          "en": "Which room does the towel go in?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G86_towel.mp3",
+          "en": "assets/audio/en/pairs/G86_towel.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G86_towel_done.mp3",
+          "en": "assets/audio/en/pairs/G86_towel_done.mp3"
+        }
+      },
+      {
+        "stimulus": "home.bathtub",
+        "target": "room.bathroom",
+        "text": {
+          "tr": "Küvet hangi odada olur?",
+          "en": "Which room does the bathtub go in?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G86_bathtub.mp3",
+          "en": "assets/audio/en/pairs/G86_bathtub.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G86_bathtub_done.mp3",
+          "en": "assets/audio/en/pairs/G86_bathtub_done.mp3"
+        }
+      },
+      {
+        "stimulus": "home.toilet",
+        "target": "room.bathroom",
+        "text": {
+          "tr": "Tuvalet hangi odada olur?",
+          "en": "Which room does the toilet go in?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G86_toilet.mp3",
+          "en": "assets/audio/en/pairs/G86_toilet.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G86_toilet_done.mp3",
+          "en": "assets/audio/en/pairs/G86_toilet_done.mp3"
+        }
+      },
+      {
+        "stimulus": "home.washing_machine",
+        "target": "room.bathroom",
+        "text": {
+          "tr": "Çamaşır makinesi hangi odada olur?",
+          "en": "Which room does the washing machine go in?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G86_washing_machine.mp3",
+          "en": "assets/audio/en/pairs/G86_washing_machine.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G86_washing_machine_done.mp3",
+          "en": "assets/audio/en/pairs/G86_washing_machine_done.mp3"
+        }
+      }
+    ]
+  },
+  "G87": {
+    "theme": "home",
+    "look": "drop",
+    "choicePool": [
+      "answer.yes",
+      "answer.no"
+    ],
+    "rounds": [
+      {
+        "stimulus": "danger.socket",
+        "target": "answer.no",
+        "text": {
+          "tr": "Buna dokunabilir miyiz?",
+          "en": "Can we touch this?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G87_ask.mp3",
+          "en": "assets/audio/en/pairs/G87_ask.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G87_socket_done.mp3",
+          "en": "assets/audio/en/pairs/G87_socket_done.mp3"
+        }
+      },
+      {
+        "stimulus": "danger.stove",
+        "target": "answer.no",
+        "text": {
+          "tr": "Buna dokunabilir miyiz?",
+          "en": "Can we touch this?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G87_ask.mp3",
+          "en": "assets/audio/en/pairs/G87_ask.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G87_stove_done.mp3",
+          "en": "assets/audio/en/pairs/G87_stove_done.mp3"
+        }
+      },
+      {
+        "stimulus": "danger.medicine",
+        "target": "answer.no",
+        "text": {
+          "tr": "Buna dokunabilir miyiz?",
+          "en": "Can we touch this?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G87_ask.mp3",
+          "en": "assets/audio/en/pairs/G87_ask.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G87_medicine_done.mp3",
+          "en": "assets/audio/en/pairs/G87_medicine_done.mp3"
+        }
+      },
+      {
+        "stimulus": "danger.matches",
+        "target": "answer.no",
+        "text": {
+          "tr": "Buna dokunabilir miyiz?",
+          "en": "Can we touch this?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G87_ask.mp3",
+          "en": "assets/audio/en/pairs/G87_ask.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G87_matches_done.mp3",
+          "en": "assets/audio/en/pairs/G87_matches_done.mp3"
+        }
+      },
+      {
+        "stimulus": "danger.iron",
+        "target": "answer.no",
+        "text": {
+          "tr": "Buna dokunabilir miyiz?",
+          "en": "Can we touch this?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G87_ask.mp3",
+          "en": "assets/audio/en/pairs/G87_ask.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G87_iron_done.mp3",
+          "en": "assets/audio/en/pairs/G87_iron_done.mp3"
+        }
+      },
+      {
+        "stimulus": "danger.knife",
+        "target": "answer.no",
+        "text": {
+          "tr": "Buna dokunabilir miyiz?",
+          "en": "Can we touch this?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G87_ask.mp3",
+          "en": "assets/audio/en/pairs/G87_ask.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G87_knife_done.mp3",
+          "en": "assets/audio/en/pairs/G87_knife_done.mp3"
+        }
+      },
+      {
+        "stimulus": "animals.cat",
+        "target": "answer.yes",
+        "text": {
+          "tr": "Buna dokunabilir miyiz?",
+          "en": "Can we touch this?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G87_ask.mp3",
+          "en": "assets/audio/en/pairs/G87_ask.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G87_animals_cat_done.mp3",
+          "en": "assets/audio/en/pairs/G87_animals_cat_done.mp3"
+        }
+      },
+      {
+        "stimulus": "home.pillow",
+        "target": "answer.yes",
+        "text": {
+          "tr": "Buna dokunabilir miyiz?",
+          "en": "Can we touch this?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G87_ask.mp3",
+          "en": "assets/audio/en/pairs/G87_ask.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G87_home_pillow_done.mp3",
+          "en": "assets/audio/en/pairs/G87_home_pillow_done.mp3"
+        }
+      },
+      {
+        "stimulus": "produce.apple",
+        "target": "answer.yes",
+        "text": {
+          "tr": "Buna dokunabilir miyiz?",
+          "en": "Can we touch this?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G87_ask.mp3",
+          "en": "assets/audio/en/pairs/G87_ask.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G87_produce_apple_done.mp3",
+          "en": "assets/audio/en/pairs/G87_produce_apple_done.mp3"
+        }
+      }
+    ]
+  },
+  "G90": {
+    "theme": "shapes",
+    "look": "drop",
+    "choicePool": [
+      "shapes.cube",
+      "shapes.sphere"
+    ],
+    "rounds": [
+      {
+        "stimulus": "shape3d.block",
+        "target": "shapes.cube",
+        "text": {
+          "tr": "Bu küp mü, küre mi?",
+          "en": "Is it a cube or a sphere?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G90_ask.mp3",
+          "en": "assets/audio/en/pairs/G90_ask.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G90_shape3d_block_done.mp3",
+          "en": "assets/audio/en/pairs/G90_shape3d_block_done.mp3"
+        }
+      },
+      {
+        "stimulus": "shape3d.ice",
+        "target": "shapes.cube",
+        "text": {
+          "tr": "Bu küp mü, küre mi?",
+          "en": "Is it a cube or a sphere?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G90_ask.mp3",
+          "en": "assets/audio/en/pairs/G90_ask.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G90_shape3d_ice_done.mp3",
+          "en": "assets/audio/en/pairs/G90_shape3d_ice_done.mp3"
+        }
+      },
+      {
+        "stimulus": "shape3d.globe",
+        "target": "shapes.sphere",
+        "text": {
+          "tr": "Bu küp mü, küre mi?",
+          "en": "Is it a cube or a sphere?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G90_ask.mp3",
+          "en": "assets/audio/en/pairs/G90_ask.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G90_shape3d_globe_done.mp3",
+          "en": "assets/audio/en/pairs/G90_shape3d_globe_done.mp3"
+        }
+      },
+      {
+        "stimulus": "shape3d.marble",
+        "target": "shapes.sphere",
+        "text": {
+          "tr": "Bu küp mü, küre mi?",
+          "en": "Is it a cube or a sphere?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G90_ask.mp3",
+          "en": "assets/audio/en/pairs/G90_ask.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G90_shape3d_marble_done.mp3",
+          "en": "assets/audio/en/pairs/G90_shape3d_marble_done.mp3"
+        }
+      },
+      {
+        "stimulus": "produce.orange",
+        "target": "shapes.sphere",
+        "text": {
+          "tr": "Bu küp mü, küre mi?",
+          "en": "Is it a cube or a sphere?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G90_ask.mp3",
+          "en": "assets/audio/en/pairs/G90_ask.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G90_produce_orange_done.mp3",
+          "en": "assets/audio/en/pairs/G90_produce_orange_done.mp3"
+        }
+      }
+    ]
+  },
+  "G94": {
+    "theme": "actions",
+    "choicePool": [
+      "kitchen.spoon",
+      "kitchen.glass",
+      "cleaning.toothbrush",
+      "cleaning.soap",
+      "vehicles.bicycle",
+      "home.bed"
+    ],
+    "rounds": [
+      {
+        "stimulus": "actions.eat",
+        "target": "kitchen.spoon",
+        "text": {
+          "tr": "Ali yemeğini neyle yiyor?",
+          "en": "What is Leo eating with?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G94_eat.mp3",
+          "en": "assets/audio/en/pairs/G94_eat.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G94_eat_done.mp3",
+          "en": "assets/audio/en/pairs/G94_eat_done.mp3"
+        }
+      },
+      {
+        "stimulus": "actions.drink",
+        "target": "kitchen.glass",
+        "text": {
+          "tr": "Ali suyunu neyle içiyor?",
+          "en": "What is Leo drinking from?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G94_drink.mp3",
+          "en": "assets/audio/en/pairs/G94_drink.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G94_drink_done.mp3",
+          "en": "assets/audio/en/pairs/G94_drink_done.mp3"
+        }
+      },
+      {
+        "stimulus": "actions.brush",
+        "target": "cleaning.toothbrush",
+        "text": {
+          "tr": "Ali dişlerini neyle fırçalıyor?",
+          "en": "What is Leo brushing his teeth with?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G94_brush.mp3",
+          "en": "assets/audio/en/pairs/G94_brush.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G94_brush_done.mp3",
+          "en": "assets/audio/en/pairs/G94_brush_done.mp3"
+        }
+      },
+      {
+        "stimulus": "actions.wash",
+        "target": "cleaning.soap",
+        "text": {
+          "tr": "Ali ellerini neyle yıkıyor?",
+          "en": "What is Leo washing his hands with?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G94_wash.mp3",
+          "en": "assets/audio/en/pairs/G94_wash.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G94_wash_done.mp3",
+          "en": "assets/audio/en/pairs/G94_wash_done.mp3"
+        }
+      },
+      {
+        "stimulus": "actions.ride",
+        "target": "vehicles.bicycle",
+        "text": {
+          "tr": "Ali neye biniyor?",
+          "en": "What is Leo riding?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G94_ride.mp3",
+          "en": "assets/audio/en/pairs/G94_ride.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G94_ride_done.mp3",
+          "en": "assets/audio/en/pairs/G94_ride_done.mp3"
+        }
+      },
+      {
+        "stimulus": "actions.sleep",
+        "target": "home.bed",
+        "text": {
+          "tr": "Ali nerede uyuyor?",
+          "en": "Where is Leo sleeping?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G94_sleep.mp3",
+          "en": "assets/audio/en/pairs/G94_sleep.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G94_sleep_done.mp3",
+          "en": "assets/audio/en/pairs/G94_sleep_done.mp3"
+        }
+      }
+    ]
+  },
+  "G97": {
+    "theme": "money",
+    "rounds": [
+      {
+        "stimulus": null,
+        "target": "money.note_20",
+        "text": {
+          "tr": "Hangisi daha çok para?",
+          "en": "Which one is more money?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G97_ask.mp3",
+          "en": "assets/audio/en/pairs/G97_ask.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G97_note_20_note_10.mp3",
+          "en": "assets/audio/en/pairs/G97_note_20_note_10.mp3"
+        },
+        "choices": [
+          "money.note_20",
+          "money.note_10"
+        ]
+      },
+      {
+        "stimulus": null,
+        "target": "money.note_50",
+        "text": {
+          "tr": "Hangisi daha çok para?",
+          "en": "Which one is more money?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G97_ask.mp3",
+          "en": "assets/audio/en/pairs/G97_ask.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G97_note_50_note_5.mp3",
+          "en": "assets/audio/en/pairs/G97_note_50_note_5.mp3"
+        },
+        "choices": [
+          "money.note_50",
+          "money.note_5"
+        ]
+      },
+      {
+        "stimulus": null,
+        "target": "money.note_100",
+        "text": {
+          "tr": "Hangisi daha çok para?",
+          "en": "Which one is more money?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G97_ask.mp3",
+          "en": "assets/audio/en/pairs/G97_ask.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G97_note_100_note_20.mp3",
+          "en": "assets/audio/en/pairs/G97_note_100_note_20.mp3"
+        },
+        "choices": [
+          "money.note_100",
+          "money.note_20"
+        ]
+      },
+      {
+        "stimulus": null,
+        "target": "money.note_200",
+        "text": {
+          "tr": "Hangisi daha çok para?",
+          "en": "Which one is more money?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G97_ask.mp3",
+          "en": "assets/audio/en/pairs/G97_ask.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G97_note_200_note_50.mp3",
+          "en": "assets/audio/en/pairs/G97_note_200_note_50.mp3"
+        },
+        "choices": [
+          "money.note_200",
+          "money.note_50"
+        ]
+      },
+      {
+        "stimulus": null,
+        "target": "money.note_10",
+        "text": {
+          "tr": "Hangisi daha çok para?",
+          "en": "Which one is more money?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G97_ask.mp3",
+          "en": "assets/audio/en/pairs/G97_ask.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G97_note_10_note_5.mp3",
+          "en": "assets/audio/en/pairs/G97_note_10_note_5.mp3"
+        },
+        "choices": [
+          "money.note_10",
+          "money.note_5"
+        ]
+      },
+      {
+        "stimulus": null,
+        "target": "money.coin_1tl",
+        "text": {
+          "tr": "Hangisi daha çok para?",
+          "en": "Which one is more money?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G97_ask.mp3",
+          "en": "assets/audio/en/pairs/G97_ask.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G97_coin_1tl_coin_25kr.mp3",
+          "en": "assets/audio/en/pairs/G97_coin_1tl_coin_25kr.mp3"
+        },
+        "choices": [
+          "money.coin_1tl",
+          "money.coin_25kr"
+        ]
+      },
+      {
+        "stimulus": null,
+        "target": "money.coin_50kr",
+        "text": {
+          "tr": "Hangisi daha çok para?",
+          "en": "Which one is more money?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G97_ask.mp3",
+          "en": "assets/audio/en/pairs/G97_ask.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G97_coin_50kr_coin_10kr.mp3",
+          "en": "assets/audio/en/pairs/G97_coin_50kr_coin_10kr.mp3"
+        },
+        "choices": [
+          "money.coin_50kr",
+          "money.coin_10kr"
+        ]
+      },
+      {
+        "stimulus": null,
+        "target": "money.note_5",
+        "text": {
+          "tr": "Hangisi daha çok para?",
+          "en": "Which one is more money?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G97_ask.mp3",
+          "en": "assets/audio/en/pairs/G97_ask.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G97_note_5_coin_1tl.mp3",
+          "en": "assets/audio/en/pairs/G97_note_5_coin_1tl.mp3"
+        },
+        "choices": [
+          "money.note_5",
+          "money.coin_1tl"
+        ]
+      }
+    ]
   }
 }

@@ -59,7 +59,8 @@ class ModeContext {
     final band = this.band;
     final items = content
         .pool(themeId, band?.contentTier(difficulty) ?? difficulty)
-        .where((x) => x.inLanguage(locale))
+        // Movements only for "Sen de Yap" (arms up looks like jumping).
+        .where((x) => x.inLanguage(locale) && !x.tags.contains('only_imitate'))
         .toList();
     if (band == null || themeId != 'numbers') return items;
     final limit = band.maxNumber(difficulty);
@@ -876,6 +877,7 @@ class PairTemplate extends GameTemplate {
                   ? ctx.content.anyItem(r.target) != null
                   : poolIds.contains(r.target)) &&
               (r.who == null || r.who == ctx.who) &&
+              (r.theme == null || r.theme == ctx.themeId) &&
               (r.stimulus == null || ctx.content.anyItem(r.stimulus!) != null),
         )
         .toList();

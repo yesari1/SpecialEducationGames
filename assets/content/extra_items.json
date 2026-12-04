@@ -3860,5 +3860,805 @@
       "en": "assets/audio/en/emotions/calm_selected.mp3"
     },
     "tags": []
+  },
+  {
+    "id": "place_box.in",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "İçinde",
+      "en": "In"
+    },
+    "images": [
+      "assets/images/concepts/box_in.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/concepts/box_in_selected.mp3",
+      "en": "assets/audio/en/concepts/box_in_selected.mp3"
+    },
+    "tags": []
+  },
+  {
+    "id": "place_box.on",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "Üstünde",
+      "en": "On"
+    },
+    "images": [
+      "assets/images/concepts/box_on.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/concepts/box_on_selected.mp3",
+      "en": "assets/audio/en/concepts/box_on_selected.mp3"
+    },
+    "tags": []
+  },
+  {
+    "id": "place_box.under",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "Altında",
+      "en": "Under"
+    },
+    "images": [
+      "assets/images/concepts/box_under.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/concepts/box_under_selected.mp3",
+      "en": "assets/audio/en/concepts/box_under_selected.mp3"
+    },
+    "tags": []
+  },
+  {
+    "id": "place_box.next",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "Yanında",
+      "en": "Next to"
+    },
+    "images": [
+      "assets/images/concepts/box_next.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/concepts/box_next_selected.mp3",
+      "en": "assets/audio/en/concepts/box_next_selected.mp3"
+    },
+    "tags": []
+  },
+  {
+    "id": "answer.yes",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "Evet",
+      "en": "Yes"
+    },
+    "images": [
+      "assets/images/answer/yes.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/answer/yes.mp3",
+      "en": "assets/audio/en/answer/yes.mp3"
+    },
+    "tags": []
+  },
+  {
+    "id": "answer.no",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "Hayır",
+      "en": "No"
+    },
+    "images": [
+      "assets/images/answer/no.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/answer/no.mp3",
+      "en": "assets/audio/en/answer/no.mp3"
+    },
+    "tags": []
+  },
+  {
+    "id": "seq.cake_1",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "",
+      "en": ""
+    },
+    "images": [
+      "assets/images/seq/cake_1.webp"
+    ],
+    "audio": {},
+    "tags": []
+  },
+  {
+    "id": "seq.cake_3",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "",
+      "en": ""
+    },
+    "images": [
+      "assets/images/seq/cake_3.webp"
+    ],
+    "audio": {},
+    "tags": []
+  },
+  {
+    "id": "seq.cake_4",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "",
+      "en": ""
+    },
+    "images": [
+      "assets/images/seq/cake_4.webp"
+    ],
+    "audio": {},
+    "tags": []
+  },
+  {
+    "id": "seq.plate_2",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "",
+      "en": ""
+    },
+    "images": [
+      "assets/images/seq/plate_2.webp"
+    ],
+    "audio": {},
+    "tags": []
+  },
+  {
+    "id": "seq.sandwich_1",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "",
+      "en": ""
+    },
+    "images": [
+      "assets/images/seq/sandwich_1.webp"
+    ],
+    "audio": {},
+    "tags": []
+  },
+  {
+    "id": "seq.sandwich_2",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "",
+      "en": ""
+    },
+    "images": [
+      "assets/images/seq/sandwich_2.webp"
+    ],
+    "audio": {},
+    "tags": []
+  },
+  {
+    "id": "seq.sandwich_3",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "",
+      "en": ""
+    },
+    "images": [
+      "assets/images/seq/sandwich_3.webp"
+    ],
+    "audio": {},
+    "tags": []
+  },
+  {
+    "id": "seq.egg_1",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "",
+      "en": ""
+    },
+    "images": [
+      "assets/images/seq/egg_1.webp"
+    ],
+    "audio": {},
+    "tags": []
+  },
+  {
+    "id": "seq.egg_2",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "",
+      "en": ""
+    },
+    "images": [
+      "assets/images/seq/egg_2.webp"
+    ],
+    "audio": {},
+    "tags": []
+  },
+  {
+    "id": "seq.egg_3",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "",
+      "en": ""
+    },
+    "images": [
+      "assets/images/seq/egg_3.webp"
+    ],
+    "audio": {},
+    "tags": []
+  },
+  {
+    "id": "seq.butterfly_1",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "",
+      "en": ""
+    },
+    "images": [
+      "assets/images/seq/butterfly_1.webp"
+    ],
+    "audio": {},
+    "tags": []
+  },
+  {
+    "id": "seq.butterfly_2",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "",
+      "en": ""
+    },
+    "images": [
+      "assets/images/seq/butterfly_2.webp"
+    ],
+    "audio": {},
+    "tags": []
+  },
+  {
+    "id": "seq.butterfly_3",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "",
+      "en": ""
+    },
+    "images": [
+      "assets/images/seq/butterfly_3.webp"
+    ],
+    "audio": {},
+    "tags": []
+  },
+  {
+    "id": "seq.grow_1",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "",
+      "en": ""
+    },
+    "images": [
+      "assets/images/play/grow_1.webp"
+    ],
+    "audio": {},
+    "tags": []
+  },
+  {
+    "id": "seq.grow_2",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "",
+      "en": ""
+    },
+    "images": [
+      "assets/images/play/grow_2.webp"
+    ],
+    "audio": {},
+    "tags": []
+  },
+  {
+    "id": "seq.boy_winter_2",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "",
+      "en": ""
+    },
+    "images": [
+      "assets/images/wear/boy_winter_2.webp"
+    ],
+    "audio": {},
+    "tags": []
+  },
+  {
+    "id": "seq.boy_winter_3",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "",
+      "en": ""
+    },
+    "images": [
+      "assets/images/wear/boy_winter_3.webp"
+    ],
+    "audio": {},
+    "tags": []
+  },
+  {
+    "id": "seq.boy_park_2",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "",
+      "en": ""
+    },
+    "images": [
+      "assets/images/wear/boy_park_2.webp"
+    ],
+    "audio": {},
+    "tags": []
+  },
+  {
+    "id": "seq.boy_park_3",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "",
+      "en": ""
+    },
+    "images": [
+      "assets/images/wear/boy_park_3.webp"
+    ],
+    "audio": {},
+    "tags": []
+  },
+  {
+    "id": "seq.boy_park_4",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "",
+      "en": ""
+    },
+    "images": [
+      "assets/images/wear/boy_park_4.webp"
+    ],
+    "audio": {},
+    "tags": []
+  },
+  {
+    "id": "seq.boy_rain_1",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "",
+      "en": ""
+    },
+    "images": [
+      "assets/images/wear/boy_rain_1.webp"
+    ],
+    "audio": {},
+    "tags": []
+  },
+  {
+    "id": "seq.boy_rain_2",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "",
+      "en": ""
+    },
+    "images": [
+      "assets/images/wear/boy_rain_2.webp"
+    ],
+    "audio": {},
+    "tags": []
+  },
+  {
+    "id": "seq.boy_sleep_2",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "",
+      "en": ""
+    },
+    "images": [
+      "assets/images/wear/boy_sleep_2.webp"
+    ],
+    "audio": {},
+    "tags": []
+  },
+  {
+    "id": "seq.boy_sleep_3",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "",
+      "en": ""
+    },
+    "images": [
+      "assets/images/wear/boy_sleep_3.webp"
+    ],
+    "audio": {},
+    "tags": []
+  },
+  {
+    "id": "seq.boy_sport_2",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "",
+      "en": ""
+    },
+    "images": [
+      "assets/images/wear/boy_sport_2.webp"
+    ],
+    "audio": {},
+    "tags": []
+  },
+  {
+    "id": "seq.boy_sport_3",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "",
+      "en": ""
+    },
+    "images": [
+      "assets/images/wear/boy_sport_3.webp"
+    ],
+    "audio": {},
+    "tags": []
+  },
+  {
+    "id": "seq.girl_winter_2",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "",
+      "en": ""
+    },
+    "images": [
+      "assets/images/wear/girl_winter_2.webp"
+    ],
+    "audio": {},
+    "tags": []
+  },
+  {
+    "id": "seq.girl_winter_3",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "",
+      "en": ""
+    },
+    "images": [
+      "assets/images/wear/girl_winter_3.webp"
+    ],
+    "audio": {},
+    "tags": []
+  },
+  {
+    "id": "seq.girl_park_2",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "",
+      "en": ""
+    },
+    "images": [
+      "assets/images/wear/girl_park_2.webp"
+    ],
+    "audio": {},
+    "tags": []
+  },
+  {
+    "id": "seq.girl_park_3",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "",
+      "en": ""
+    },
+    "images": [
+      "assets/images/wear/girl_park_3.webp"
+    ],
+    "audio": {},
+    "tags": []
+  },
+  {
+    "id": "seq.girl_park_4",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "",
+      "en": ""
+    },
+    "images": [
+      "assets/images/wear/girl_park_4.webp"
+    ],
+    "audio": {},
+    "tags": []
+  },
+  {
+    "id": "seq.girl_rain_1",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "",
+      "en": ""
+    },
+    "images": [
+      "assets/images/wear/girl_rain_1.webp"
+    ],
+    "audio": {},
+    "tags": []
+  },
+  {
+    "id": "seq.girl_rain_2",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "",
+      "en": ""
+    },
+    "images": [
+      "assets/images/wear/girl_rain_2.webp"
+    ],
+    "audio": {},
+    "tags": []
+  },
+  {
+    "id": "seq.girl_sleep_2",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "",
+      "en": ""
+    },
+    "images": [
+      "assets/images/wear/girl_sleep_2.webp"
+    ],
+    "audio": {},
+    "tags": []
+  },
+  {
+    "id": "seq.girl_sleep_3",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "",
+      "en": ""
+    },
+    "images": [
+      "assets/images/wear/girl_sleep_3.webp"
+    ],
+    "audio": {},
+    "tags": []
+  },
+  {
+    "id": "room.kitchen",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "Mutfak",
+      "en": "Kitchen"
+    },
+    "images": [
+      "assets/images/room/kitchen.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/home/room_kitchen_selected.mp3",
+      "en": "assets/audio/en/home/room_kitchen_selected.mp3"
+    },
+    "tags": []
+  },
+  {
+    "id": "room.bathroom",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "Banyo",
+      "en": "Bathroom"
+    },
+    "images": [
+      "assets/images/room/bathroom.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/home/room_bathroom_selected.mp3",
+      "en": "assets/audio/en/home/room_bathroom_selected.mp3"
+    },
+    "tags": []
+  },
+  {
+    "id": "room.bedroom",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "Yatak odası",
+      "en": "Bedroom"
+    },
+    "images": [
+      "assets/images/room/bedroom.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/home/room_bedroom_selected.mp3",
+      "en": "assets/audio/en/home/room_bedroom_selected.mp3"
+    },
+    "tags": []
+  },
+  {
+    "id": "room.living",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "Salon",
+      "en": "Living room"
+    },
+    "images": [
+      "assets/images/room/living.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/home/room_living_selected.mp3",
+      "en": "assets/audio/en/home/room_living_selected.mp3"
+    },
+    "tags": []
+  },
+  {
+    "id": "danger.socket",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "Priz",
+      "en": "Socket"
+    },
+    "images": [
+      "assets/images/danger/socket.webp"
+    ],
+    "audio": {},
+    "tags": []
+  },
+  {
+    "id": "danger.stove",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "Ocak",
+      "en": "Stove"
+    },
+    "images": [
+      "assets/images/danger/stove.webp"
+    ],
+    "audio": {},
+    "tags": []
+  },
+  {
+    "id": "danger.medicine",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "İlaç",
+      "en": "Medicine"
+    },
+    "images": [
+      "assets/images/danger/medicine.webp"
+    ],
+    "audio": {},
+    "tags": []
+  },
+  {
+    "id": "danger.matches",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "Kibrit",
+      "en": "Matches"
+    },
+    "images": [
+      "assets/images/danger/matches.webp"
+    ],
+    "audio": {},
+    "tags": []
+  },
+  {
+    "id": "danger.iron",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "Ütü",
+      "en": "Iron"
+    },
+    "images": [
+      "assets/images/danger/iron.webp"
+    ],
+    "audio": {},
+    "tags": []
+  },
+  {
+    "id": "danger.knife",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "Bıçak",
+      "en": "Knife"
+    },
+    "images": [
+      "assets/images/danger/knife.webp"
+    ],
+    "audio": {},
+    "tags": []
+  },
+  {
+    "id": "shape3d.block",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "Oyun bloğu",
+      "en": "Toy block"
+    },
+    "images": [
+      "assets/images/shape3d/block.webp"
+    ],
+    "audio": {},
+    "tags": []
+  },
+  {
+    "id": "shape3d.ice",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "Buz küpü",
+      "en": "Ice cube"
+    },
+    "images": [
+      "assets/images/shape3d/ice.webp"
+    ],
+    "audio": {},
+    "tags": []
+  },
+  {
+    "id": "shape3d.globe",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "Dünya küresi",
+      "en": "Globe"
+    },
+    "images": [
+      "assets/images/shape3d/globe.webp"
+    ],
+    "audio": {},
+    "tags": []
+  },
+  {
+    "id": "shape3d.marble",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "Bilye",
+      "en": "Marble"
+    },
+    "images": [
+      "assets/images/shape3d/marble.webp"
+    ],
+    "audio": {},
+    "tags": []
   }
 ]

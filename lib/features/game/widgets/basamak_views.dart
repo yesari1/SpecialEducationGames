@@ -599,7 +599,7 @@ class _TraceBoardState extends State<TraceBoard> {
           ..lineTo(s.topCenter.dx, s.topCenter.dy)
           ..lineTo(s.bottomRight.dx, s.bottomRight.dy)
           ..close();
-      case 'diamond':
+      case 'rhombus':
         path
           ..moveTo(s.centerLeft.dx, s.centerLeft.dy)
           ..lineTo(s.topCenter.dx, s.topCenter.dy)

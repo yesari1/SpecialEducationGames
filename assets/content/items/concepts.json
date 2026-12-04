@@ -1,0 +1,578 @@
+[
+  {
+    "id": "concepts.hot",
+    "theme": "concepts",
+    "tier": "easy",
+    "chapter": 1,
+    "tags": [],
+    "name": {
+      "tr": "Sıcak",
+      "en": "Hot"
+    },
+    "images": [
+      "assets/images/concepts/hot.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/concepts/hot_selected.mp3",
+      "en": "assets/audio/en/concepts/hot_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/concepts/hot_which.mp3",
+      "en": "assets/audio/en/concepts/hot_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/concepts/hot.webp": {
+        "id": "concepts.hot",
+        "path": "assets/images/concepts/hot.webp",
+        "kind": "illustration",
+        "author": "Yes Studio",
+        "source": "ChatGPT image generation (Codex), SEG soft clay style",
+        "license": "Created for this app",
+        "licenseVerified": false,
+        "createdOn": "2026-12-04",
+        "sha256": "14b9bb95cd3479657addb41dbfc60f86f4a8aaaeb1c0fc8c726a40437c612d7f"
+      }
+    }
+  },
+  {
+    "id": "concepts.cold",
+    "theme": "concepts",
+    "tier": "easy",
+    "chapter": 1,
+    "tags": [],
+    "name": {
+      "tr": "Soğuk",
+      "en": "Cold"
+    },
+    "images": [
+      "assets/images/concepts/cold.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/concepts/cold_selected.mp3",
+      "en": "assets/audio/en/concepts/cold_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/concepts/cold_which.mp3",
+      "en": "assets/audio/en/concepts/cold_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/concepts/cold.webp": {
+        "id": "concepts.cold",
+        "path": "assets/images/concepts/cold.webp",
+        "kind": "illustration",
+        "author": "Yes Studio",
+        "source": "ChatGPT image generation (Codex), SEG soft clay style",
+        "license": "Created for this app",
+        "licenseVerified": false,
+        "createdOn": "2026-12-04",
+        "sha256": "e70aa62a1736cea43c4b3519bdc163317f190a7f06c160198baf7893937ad93e"
+      }
+    }
+  },
+  {
+    "id": "concepts.full",
+    "theme": "concepts",
+    "tier": "easy",
+    "chapter": 1,
+    "tags": [],
+    "name": {
+      "tr": "Dolu",
+      "en": "Full"
+    },
+    "images": [
+      "assets/images/concepts/full.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/concepts/full_selected.mp3",
+      "en": "assets/audio/en/concepts/full_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/concepts/full_which.mp3",
+      "en": "assets/audio/en/concepts/full_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/concepts/full.webp": {
+        "id": "concepts.full",
+        "path": "assets/images/concepts/full.webp",
+        "kind": "illustration",
+        "author": "Yes Studio",
+        "source": "ChatGPT image generation (Codex), SEG soft clay style",
+        "license": "Created for this app",
+        "licenseVerified": false,
+        "createdOn": "2026-12-04",
+        "sha256": "fe4372b522ae8e4c2742dc8422f8ffd356cb4ae535b43837e5b84525bd6dd786"
+      }
+    }
+  },
+  {
+    "id": "concepts.empty",
+    "theme": "concepts",
+    "tier": "easy",
+    "chapter": 1,
+    "tags": [],
+    "name": {
+      "tr": "Boş",
+      "en": "Empty"
+    },
+    "images": [
+      "assets/images/concepts/empty.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/concepts/empty_selected.mp3",
+      "en": "assets/audio/en/concepts/empty_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/concepts/empty_which.mp3",
+      "en": "assets/audio/en/concepts/empty_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/concepts/empty.webp": {
+        "id": "concepts.empty",
+        "path": "assets/images/concepts/empty.webp",
+        "kind": "illustration",
+        "author": "Yes Studio",
+        "source": "ChatGPT image generation (Codex), SEG soft clay style",
+        "license": "Created for this app",
+        "licenseVerified": false,
+        "createdOn": "2026-12-04",
+        "sha256": "5a879553d2f9487a4e69e462b2ceab80772f12374e629182c25cb156b1701ff5"
+      }
+    }
+  },
+  {
+    "id": "concepts.open",
+    "theme": "concepts",
+    "tier": "easy",
+    "chapter": 1,
+    "tags": [],
+    "name": {
+      "tr": "Açık",
+      "en": "Open"
+    },
+    "images": [
+      "assets/images/concepts/open.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/concepts/open_selected.mp3",
+      "en": "assets/audio/en/concepts/open_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/concepts/open_which.mp3",
+      "en": "assets/audio/en/concepts/open_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/concepts/open.webp": {
+        "id": "concepts.open",
+        "path": "assets/images/concepts/open.webp",
+        "kind": "illustration",
+        "author": "Yes Studio",
+        "source": "ChatGPT image generation (Codex), SEG soft clay style",
+        "license": "Created for this app",
+        "licenseVerified": false,
+        "createdOn": "2026-12-04",
+        "sha256": "127cfd7557ed8a9dcd209a85286aa8426bf72051cc0e782b4b530759c081e15f"
+      }
+    }
+  },
+  {
+    "id": "concepts.closed",
+    "theme": "concepts",
+    "tier": "easy",
+    "chapter": 1,
+    "tags": [],
+    "name": {
+      "tr": "Kapalı",
+      "en": "Closed"
+    },
+    "images": [
+      "assets/images/concepts/closed.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/concepts/closed_selected.mp3",
+      "en": "assets/audio/en/concepts/closed_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/concepts/closed_which.mp3",
+      "en": "assets/audio/en/concepts/closed_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/concepts/closed.webp": {
+        "id": "concepts.closed",
+        "path": "assets/images/concepts/closed.webp",
+        "kind": "illustration",
+        "author": "Yes Studio",
+        "source": "ChatGPT image generation (Codex), SEG soft clay style",
+        "license": "Created for this app",
+        "licenseVerified": false,
+        "createdOn": "2026-12-04",
+        "sha256": "4bd12ee91e509eb5bbfb05122420ec1083698ccfe6d5f34baeb4889cafe2aaa1"
+      }
+    }
+  },
+  {
+    "id": "concepts.big",
+    "theme": "concepts",
+    "tier": "easy",
+    "chapter": 1,
+    "tags": [],
+    "name": {
+      "tr": "Büyük",
+      "en": "Big"
+    },
+    "images": [
+      "assets/images/concepts/big.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/concepts/big_selected.mp3",
+      "en": "assets/audio/en/concepts/big_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/concepts/big_which.mp3",
+      "en": "assets/audio/en/concepts/big_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/concepts/big.webp": {
+        "id": "concepts.big",
+        "path": "assets/images/concepts/big.webp",
+        "kind": "illustration",
+        "author": "Yes Studio",
+        "source": "ChatGPT image generation (Codex), SEG soft clay style",
+        "license": "Created for this app",
+        "licenseVerified": false,
+        "createdOn": "2026-12-04",
+        "sha256": "c1fa61afa16aad913db6796f2d5d16e436da2e7c193fe82655b16fd7dd966dea"
+      }
+    }
+  },
+  {
+    "id": "concepts.small",
+    "theme": "concepts",
+    "tier": "easy",
+    "chapter": 1,
+    "tags": [],
+    "name": {
+      "tr": "Küçük",
+      "en": "Small"
+    },
+    "images": [
+      "assets/images/concepts/small.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/concepts/small_selected.mp3",
+      "en": "assets/audio/en/concepts/small_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/concepts/small_which.mp3",
+      "en": "assets/audio/en/concepts/small_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/concepts/small.webp": {
+        "id": "concepts.small",
+        "path": "assets/images/concepts/small.webp",
+        "kind": "illustration",
+        "author": "Yes Studio",
+        "source": "ChatGPT image generation (Codex), SEG soft clay style",
+        "license": "Created for this app",
+        "licenseVerified": false,
+        "createdOn": "2026-12-04",
+        "sha256": "cc0e763a32f6e9d903f2a4916f73b7276f09deb55516c678382c66086ad7d1b0"
+      }
+    }
+  },
+  {
+    "id": "concepts.long",
+    "theme": "concepts",
+    "tier": "medium",
+    "chapter": 1,
+    "tags": [],
+    "name": {
+      "tr": "Uzun",
+      "en": "Long"
+    },
+    "images": [
+      "assets/images/concepts/long.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/concepts/long_selected.mp3",
+      "en": "assets/audio/en/concepts/long_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/concepts/long_which.mp3",
+      "en": "assets/audio/en/concepts/long_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/concepts/long.webp": {
+        "id": "concepts.long",
+        "path": "assets/images/concepts/long.webp",
+        "kind": "illustration",
+        "author": "Yes Studio",
+        "source": "ChatGPT image generation (Codex), SEG soft clay style",
+        "license": "Created for this app",
+        "licenseVerified": false,
+        "createdOn": "2026-12-04",
+        "sha256": "3ea7ed93c320202ab1386752cab1a6204d879b81a2ba84d85d7a04f7c15a5712"
+      }
+    }
+  },
+  {
+    "id": "concepts.short",
+    "theme": "concepts",
+    "tier": "medium",
+    "chapter": 1,
+    "tags": [],
+    "name": {
+      "tr": "Kısa",
+      "en": "Short"
+    },
+    "images": [
+      "assets/images/concepts/short.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/concepts/short_selected.mp3",
+      "en": "assets/audio/en/concepts/short_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/concepts/short_which.mp3",
+      "en": "assets/audio/en/concepts/short_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/concepts/short.webp": {
+        "id": "concepts.short",
+        "path": "assets/images/concepts/short.webp",
+        "kind": "illustration",
+        "author": "Yes Studio",
+        "source": "ChatGPT image generation (Codex), SEG soft clay style",
+        "license": "Created for this app",
+        "licenseVerified": false,
+        "createdOn": "2026-12-04",
+        "sha256": "6f526ade84e100130a6cf195cf249722841bdf7e56fca3a343a10a9769ebca23"
+      }
+    }
+  },
+  {
+    "id": "concepts.fast",
+    "theme": "concepts",
+    "tier": "medium",
+    "chapter": 1,
+    "tags": [],
+    "name": {
+      "tr": "Hızlı",
+      "en": "Fast"
+    },
+    "images": [
+      "assets/images/concepts/fast.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/concepts/fast_selected.mp3",
+      "en": "assets/audio/en/concepts/fast_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/concepts/fast_which.mp3",
+      "en": "assets/audio/en/concepts/fast_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/concepts/fast.webp": {
+        "id": "concepts.fast",
+        "path": "assets/images/concepts/fast.webp",
+        "kind": "illustration",
+        "author": "Yes Studio",
+        "source": "ChatGPT image generation (Codex), SEG soft clay style",
+        "license": "Created for this app",
+        "licenseVerified": false,
+        "createdOn": "2026-12-04",
+        "sha256": "2316fb00fbe898b3bcdffe7c6c2d80e9d787e05e8540a9f3986cdd134f16930e"
+      }
+    }
+  },
+  {
+    "id": "concepts.slow",
+    "theme": "concepts",
+    "tier": "medium",
+    "chapter": 1,
+    "tags": [],
+    "name": {
+      "tr": "Yavaş",
+      "en": "Slow"
+    },
+    "images": [
+      "assets/images/concepts/slow.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/concepts/slow_selected.mp3",
+      "en": "assets/audio/en/concepts/slow_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/concepts/slow_which.mp3",
+      "en": "assets/audio/en/concepts/slow_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/concepts/slow.webp": {
+        "id": "concepts.slow",
+        "path": "assets/images/concepts/slow.webp",
+        "kind": "illustration",
+        "author": "Yes Studio",
+        "source": "ChatGPT image generation (Codex), SEG soft clay style",
+        "license": "Created for this app",
+        "licenseVerified": false,
+        "createdOn": "2026-12-04",
+        "sha256": "f100f55a586751649a0cd2ccc5b190e67c65f23bb2500ca39dd2bc1347e7e6cc"
+      }
+    }
+  },
+  {
+    "id": "concepts.soft",
+    "theme": "concepts",
+    "tier": "medium",
+    "chapter": 1,
+    "tags": [],
+    "name": {
+      "tr": "Yumuşak",
+      "en": "Soft"
+    },
+    "images": [
+      "assets/images/concepts/soft.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/concepts/soft_selected.mp3",
+      "en": "assets/audio/en/concepts/soft_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/concepts/soft_which.mp3",
+      "en": "assets/audio/en/concepts/soft_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/concepts/soft.webp": {
+        "id": "concepts.soft",
+        "path": "assets/images/concepts/soft.webp",
+        "kind": "illustration",
+        "author": "Yes Studio",
+        "source": "ChatGPT image generation (Codex), SEG soft clay style",
+        "license": "Created for this app",
+        "licenseVerified": false,
+        "createdOn": "2026-12-04",
+        "sha256": "5d06d7297bc2689af54c9c6e7c30514b880ae7fa0be1a17cdc2f9c0ddcc8561c"
+      }
+    }
+  },
+  {
+    "id": "concepts.hard",
+    "theme": "concepts",
+    "tier": "medium",
+    "chapter": 1,
+    "tags": [],
+    "name": {
+      "tr": "Sert",
+      "en": "Hard"
+    },
+    "images": [
+      "assets/images/concepts/hard.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/concepts/hard_selected.mp3",
+      "en": "assets/audio/en/concepts/hard_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/concepts/hard_which.mp3",
+      "en": "assets/audio/en/concepts/hard_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/concepts/hard.webp": {
+        "id": "concepts.hard",
+        "path": "assets/images/concepts/hard.webp",
+        "kind": "illustration",
+        "author": "Yes Studio",
+        "source": "ChatGPT image generation (Codex), SEG soft clay style",
+        "license": "Created for this app",
+        "licenseVerified": false,
+        "createdOn": "2026-12-04",
+        "sha256": "04f9f409d9b6317983b79349cd1cac48943bec72d875f1d04c6afaff7c1fb449"
+      }
+    }
+  },
+  {
+    "id": "concepts.many",
+    "theme": "concepts",
+    "tier": "medium",
+    "chapter": 1,
+    "tags": [],
+    "name": {
+      "tr": "Çok",
+      "en": "Many"
+    },
+    "images": [
+      "assets/images/concepts/many.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/concepts/many_selected.mp3",
+      "en": "assets/audio/en/concepts/many_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/concepts/many_which.mp3",
+      "en": "assets/audio/en/concepts/many_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/concepts/many.webp": {
+        "id": "concepts.many",
+        "path": "assets/images/concepts/many.webp",
+        "kind": "illustration",
+        "author": "Yes Studio",
+        "source": "ChatGPT image generation (Codex), SEG soft clay style",
+        "license": "Created for this app",
+        "licenseVerified": false,
+        "createdOn": "2026-12-04",
+        "sha256": "ca554fde35dde356e6c0c29f9189c0a068394d4e0cd461dd3242e5da2fc5853c"
+      }
+    }
+  },
+  {
+    "id": "concepts.few",
+    "theme": "concepts",
+    "tier": "medium",
+    "chapter": 1,
+    "tags": [],
+    "name": {
+      "tr": "Az",
+      "en": "Few"
+    },
+    "images": [
+      "assets/images/concepts/few.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/concepts/few_selected.mp3",
+      "en": "assets/audio/en/concepts/few_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/concepts/few_which.mp3",
+      "en": "assets/audio/en/concepts/few_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/concepts/few.webp": {
+        "id": "concepts.few",
+        "path": "assets/images/concepts/few.webp",
+        "kind": "illustration",
+        "author": "Yes Studio",
+        "source": "ChatGPT image generation (Codex), SEG soft clay style",
+        "license": "Created for this app",
+        "licenseVerified": false,
+        "createdOn": "2026-12-04",
+        "sha256": "ba5be576a899c10893114b80b26991f68348233e3da6e31965b6528211ae9c6b"
+      }
+    }
+  }
+]

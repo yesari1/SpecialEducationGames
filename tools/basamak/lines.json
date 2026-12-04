@@ -142,5 +142,4997 @@
     "lang": "en",
     "text": "Let's count together! Touch each one.",
     "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/concepts/hot_selected.mp3",
+    "lang": "tr",
+    "text": "Sıcak!",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/en/concepts/hot_selected.mp3",
+    "lang": "en",
+    "text": "Hot.",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/tr/concepts/hot_which.mp3",
+    "lang": "tr",
+    "text": "Hangisi sıcak?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/concepts/hot_which.mp3",
+    "lang": "en",
+    "text": "Which one is hot?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/concepts/cold_selected.mp3",
+    "lang": "tr",
+    "text": "Soğuk!",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/en/concepts/cold_selected.mp3",
+    "lang": "en",
+    "text": "Cold.",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/tr/concepts/cold_which.mp3",
+    "lang": "tr",
+    "text": "Hangisi soğuk?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/concepts/cold_which.mp3",
+    "lang": "en",
+    "text": "Which one is cold?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/concepts/full_selected.mp3",
+    "lang": "tr",
+    "text": "Dolu!",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/en/concepts/full_selected.mp3",
+    "lang": "en",
+    "text": "Full.",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/tr/concepts/full_which.mp3",
+    "lang": "tr",
+    "text": "Hangisi dolu?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/concepts/full_which.mp3",
+    "lang": "en",
+    "text": "Which one is full?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/concepts/empty_selected.mp3",
+    "lang": "tr",
+    "text": "Boş!",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/en/concepts/empty_selected.mp3",
+    "lang": "en",
+    "text": "Empty.",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/tr/concepts/empty_which.mp3",
+    "lang": "tr",
+    "text": "Hangisi boş?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/concepts/empty_which.mp3",
+    "lang": "en",
+    "text": "Which one is empty?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/concepts/open_selected.mp3",
+    "lang": "tr",
+    "text": "Açık!",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/en/concepts/open_selected.mp3",
+    "lang": "en",
+    "text": "Open.",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/tr/concepts/open_which.mp3",
+    "lang": "tr",
+    "text": "Hangisi açık?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/concepts/open_which.mp3",
+    "lang": "en",
+    "text": "Which one is open?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/concepts/closed_selected.mp3",
+    "lang": "tr",
+    "text": "Kapalı!",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/en/concepts/closed_selected.mp3",
+    "lang": "en",
+    "text": "Closed.",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/tr/concepts/closed_which.mp3",
+    "lang": "tr",
+    "text": "Hangisi kapalı?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/concepts/closed_which.mp3",
+    "lang": "en",
+    "text": "Which one is closed?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/concepts/big_selected.mp3",
+    "lang": "tr",
+    "text": "Büyük!",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/en/concepts/big_selected.mp3",
+    "lang": "en",
+    "text": "Big.",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/tr/concepts/big_which.mp3",
+    "lang": "tr",
+    "text": "Hangisi büyük?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/concepts/big_which.mp3",
+    "lang": "en",
+    "text": "Which one is big?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/concepts/small_selected.mp3",
+    "lang": "tr",
+    "text": "Küçük!",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/en/concepts/small_selected.mp3",
+    "lang": "en",
+    "text": "Small.",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/tr/concepts/small_which.mp3",
+    "lang": "tr",
+    "text": "Hangisi küçük?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/concepts/small_which.mp3",
+    "lang": "en",
+    "text": "Which one is small?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/concepts/long_selected.mp3",
+    "lang": "tr",
+    "text": "Uzun!",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/en/concepts/long_selected.mp3",
+    "lang": "en",
+    "text": "Long.",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/tr/concepts/long_which.mp3",
+    "lang": "tr",
+    "text": "Hangisi uzun?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/concepts/long_which.mp3",
+    "lang": "en",
+    "text": "Which one is long?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/concepts/short_selected.mp3",
+    "lang": "tr",
+    "text": "Kısa!",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/en/concepts/short_selected.mp3",
+    "lang": "en",
+    "text": "Short.",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/tr/concepts/short_which.mp3",
+    "lang": "tr",
+    "text": "Hangisi kısa?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/concepts/short_which.mp3",
+    "lang": "en",
+    "text": "Which one is short?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/concepts/fast_selected.mp3",
+    "lang": "tr",
+    "text": "Hızlı!",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/en/concepts/fast_selected.mp3",
+    "lang": "en",
+    "text": "Fast.",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/tr/concepts/fast_which.mp3",
+    "lang": "tr",
+    "text": "Hangisi hızlı?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/concepts/fast_which.mp3",
+    "lang": "en",
+    "text": "Which one is fast?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/concepts/slow_selected.mp3",
+    "lang": "tr",
+    "text": "Yavaş!",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/en/concepts/slow_selected.mp3",
+    "lang": "en",
+    "text": "Slow.",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/tr/concepts/slow_which.mp3",
+    "lang": "tr",
+    "text": "Hangisi yavaş?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/concepts/slow_which.mp3",
+    "lang": "en",
+    "text": "Which one is slow?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/concepts/soft_selected.mp3",
+    "lang": "tr",
+    "text": "Yumuşak!",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/en/concepts/soft_selected.mp3",
+    "lang": "en",
+    "text": "Soft.",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/tr/concepts/soft_which.mp3",
+    "lang": "tr",
+    "text": "Hangisi yumuşak?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/concepts/soft_which.mp3",
+    "lang": "en",
+    "text": "Which one is soft?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/concepts/hard_selected.mp3",
+    "lang": "tr",
+    "text": "Sert!",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/en/concepts/hard_selected.mp3",
+    "lang": "en",
+    "text": "Hard.",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/tr/concepts/hard_which.mp3",
+    "lang": "tr",
+    "text": "Hangisi sert?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/concepts/hard_which.mp3",
+    "lang": "en",
+    "text": "Which one is hard?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/concepts/many_selected.mp3",
+    "lang": "tr",
+    "text": "Çok!",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/en/concepts/many_selected.mp3",
+    "lang": "en",
+    "text": "Many.",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/tr/concepts/many_which.mp3",
+    "lang": "tr",
+    "text": "Hangisinde çok elma var?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/concepts/many_which.mp3",
+    "lang": "en",
+    "text": "Which one has many apples?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/concepts/few_selected.mp3",
+    "lang": "tr",
+    "text": "Az!",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/en/concepts/few_selected.mp3",
+    "lang": "en",
+    "text": "Few.",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/tr/concepts/few_which.mp3",
+    "lang": "tr",
+    "text": "Hangisinde az elma var?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/concepts/few_which.mp3",
+    "lang": "en",
+    "text": "Which one has few apples?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G92_hot.mp3",
+    "lang": "tr",
+    "text": "Sıcağın tersi hangisi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G92_hot.mp3",
+    "lang": "en",
+    "text": "What is the opposite of hot?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G92_hot_done.mp3",
+    "lang": "tr",
+    "text": "Evet, sıcağın tersi soğuk.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G92_hot_done.mp3",
+    "lang": "en",
+    "text": "Yes, the opposite of hot is cold.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G92_cold.mp3",
+    "lang": "tr",
+    "text": "Soğuğun tersi hangisi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G92_cold.mp3",
+    "lang": "en",
+    "text": "What is the opposite of cold?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G92_cold_done.mp3",
+    "lang": "tr",
+    "text": "Evet, soğuğun tersi sıcak.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G92_cold_done.mp3",
+    "lang": "en",
+    "text": "Yes, the opposite of cold is hot.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G92_full.mp3",
+    "lang": "tr",
+    "text": "Dolunun tersi hangisi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G92_full.mp3",
+    "lang": "en",
+    "text": "What is the opposite of full?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G92_full_done.mp3",
+    "lang": "tr",
+    "text": "Evet, dolunun tersi boş.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G92_full_done.mp3",
+    "lang": "en",
+    "text": "Yes, the opposite of full is empty.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G92_empty.mp3",
+    "lang": "tr",
+    "text": "Boşun tersi hangisi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G92_empty.mp3",
+    "lang": "en",
+    "text": "What is the opposite of empty?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G92_empty_done.mp3",
+    "lang": "tr",
+    "text": "Evet, boşun tersi dolu.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G92_empty_done.mp3",
+    "lang": "en",
+    "text": "Yes, the opposite of empty is full.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G92_open.mp3",
+    "lang": "tr",
+    "text": "Açığın tersi hangisi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G92_open.mp3",
+    "lang": "en",
+    "text": "What is the opposite of open?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G92_open_done.mp3",
+    "lang": "tr",
+    "text": "Evet, açığın tersi kapalı.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G92_open_done.mp3",
+    "lang": "en",
+    "text": "Yes, the opposite of open is closed.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G92_closed.mp3",
+    "lang": "tr",
+    "text": "Kapalının tersi hangisi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G92_closed.mp3",
+    "lang": "en",
+    "text": "What is the opposite of closed?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G92_closed_done.mp3",
+    "lang": "tr",
+    "text": "Evet, kapalının tersi açık.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G92_closed_done.mp3",
+    "lang": "en",
+    "text": "Yes, the opposite of closed is open.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G92_big.mp3",
+    "lang": "tr",
+    "text": "Büyüğün tersi hangisi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G92_big.mp3",
+    "lang": "en",
+    "text": "What is the opposite of big?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G92_big_done.mp3",
+    "lang": "tr",
+    "text": "Evet, büyüğün tersi küçük.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G92_big_done.mp3",
+    "lang": "en",
+    "text": "Yes, the opposite of big is small.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G92_small.mp3",
+    "lang": "tr",
+    "text": "Küçüğün tersi hangisi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G92_small.mp3",
+    "lang": "en",
+    "text": "What is the opposite of small?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G92_small_done.mp3",
+    "lang": "tr",
+    "text": "Evet, küçüğün tersi büyük.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G92_small_done.mp3",
+    "lang": "en",
+    "text": "Yes, the opposite of small is big.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G92_long.mp3",
+    "lang": "tr",
+    "text": "Uzunun tersi hangisi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G92_long.mp3",
+    "lang": "en",
+    "text": "What is the opposite of long?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G92_long_done.mp3",
+    "lang": "tr",
+    "text": "Evet, uzunun tersi kısa.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G92_long_done.mp3",
+    "lang": "en",
+    "text": "Yes, the opposite of long is short.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G92_short.mp3",
+    "lang": "tr",
+    "text": "Kısanın tersi hangisi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G92_short.mp3",
+    "lang": "en",
+    "text": "What is the opposite of short?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G92_short_done.mp3",
+    "lang": "tr",
+    "text": "Evet, kısanın tersi uzun.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G92_short_done.mp3",
+    "lang": "en",
+    "text": "Yes, the opposite of short is long.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G92_fast.mp3",
+    "lang": "tr",
+    "text": "Hızlının tersi hangisi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G92_fast.mp3",
+    "lang": "en",
+    "text": "What is the opposite of fast?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G92_fast_done.mp3",
+    "lang": "tr",
+    "text": "Evet, hızlının tersi yavaş.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G92_fast_done.mp3",
+    "lang": "en",
+    "text": "Yes, the opposite of fast is slow.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G92_slow.mp3",
+    "lang": "tr",
+    "text": "Yavaşın tersi hangisi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G92_slow.mp3",
+    "lang": "en",
+    "text": "What is the opposite of slow?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G92_slow_done.mp3",
+    "lang": "tr",
+    "text": "Evet, yavaşın tersi hızlı.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G92_slow_done.mp3",
+    "lang": "en",
+    "text": "Yes, the opposite of slow is fast.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G92_soft.mp3",
+    "lang": "tr",
+    "text": "Yumuşağın tersi hangisi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G92_soft.mp3",
+    "lang": "en",
+    "text": "What is the opposite of soft?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G92_soft_done.mp3",
+    "lang": "tr",
+    "text": "Evet, yumuşağın tersi sert.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G92_soft_done.mp3",
+    "lang": "en",
+    "text": "Yes, the opposite of soft is hard.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G92_hard.mp3",
+    "lang": "tr",
+    "text": "Sertin tersi hangisi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G92_hard.mp3",
+    "lang": "en",
+    "text": "What is the opposite of hard?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G92_hard_done.mp3",
+    "lang": "tr",
+    "text": "Evet, sertin tersi yumuşak.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G92_hard_done.mp3",
+    "lang": "en",
+    "text": "Yes, the opposite of hard is soft.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G93_1.mp3",
+    "lang": "tr",
+    "text": "Dondurma sıcak mı, soğuk mu?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G93_1.mp3",
+    "lang": "en",
+    "text": "Is ice cream hot or cold?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G93_1_done.mp3",
+    "lang": "tr",
+    "text": "Evet, dondurma soğuk.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G93_1_done.mp3",
+    "lang": "en",
+    "text": "Yes, ice cream is cold.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G93_2.mp3",
+    "lang": "tr",
+    "text": "Çorba sıcak mı, soğuk mu?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G93_2.mp3",
+    "lang": "en",
+    "text": "Is soup hot or cold?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G93_2_done.mp3",
+    "lang": "tr",
+    "text": "Evet, çorba sıcak.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G93_2_done.mp3",
+    "lang": "en",
+    "text": "Yes, soup is hot.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G93_3.mp3",
+    "lang": "tr",
+    "text": "Kar sıcak mı, soğuk mu?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G93_3.mp3",
+    "lang": "en",
+    "text": "Is snow hot or cold?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G93_3_done.mp3",
+    "lang": "tr",
+    "text": "Evet, kar soğuk.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G93_3_done.mp3",
+    "lang": "en",
+    "text": "Yes, snow is cold.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G93_4.mp3",
+    "lang": "tr",
+    "text": "Güneş sıcak mı, soğuk mu?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G93_4.mp3",
+    "lang": "en",
+    "text": "Is the sun hot or cold?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G93_4_done.mp3",
+    "lang": "tr",
+    "text": "Evet, güneş sıcak.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G93_4_done.mp3",
+    "lang": "en",
+    "text": "Yes, the sun is hot.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G93_5.mp3",
+    "lang": "tr",
+    "text": "Fil büyük mü, küçük mü?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G93_5.mp3",
+    "lang": "en",
+    "text": "Is an elephant big or small?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G93_5_done.mp3",
+    "lang": "tr",
+    "text": "Evet, fil büyük.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G93_5_done.mp3",
+    "lang": "en",
+    "text": "Yes, an elephant is big.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G93_6.mp3",
+    "lang": "tr",
+    "text": "Fare büyük mü, küçük mü?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G93_6.mp3",
+    "lang": "en",
+    "text": "Is a mouse big or small?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G93_6_done.mp3",
+    "lang": "tr",
+    "text": "Evet, fare küçük.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G93_6_done.mp3",
+    "lang": "en",
+    "text": "Yes, a mouse is small.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G93_7.mp3",
+    "lang": "tr",
+    "text": "Tavşan hızlı mı, yavaş mı?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G93_7.mp3",
+    "lang": "en",
+    "text": "Is a rabbit fast or slow?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G93_7_done.mp3",
+    "lang": "tr",
+    "text": "Evet, tavşan hızlı.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G93_7_done.mp3",
+    "lang": "en",
+    "text": "Yes, a rabbit is fast.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G93_8.mp3",
+    "lang": "tr",
+    "text": "Kaplumbağa hızlı mı, yavaş mı?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G93_8.mp3",
+    "lang": "en",
+    "text": "Is a turtle fast or slow?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G93_8_done.mp3",
+    "lang": "tr",
+    "text": "Evet, kaplumbağa yavaş.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G93_8_done.mp3",
+    "lang": "en",
+    "text": "Yes, a turtle is slow.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G93_9.mp3",
+    "lang": "tr",
+    "text": "Yastık yumuşak mı, sert mi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G93_9.mp3",
+    "lang": "en",
+    "text": "Is a pillow soft or hard?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G93_9_done.mp3",
+    "lang": "tr",
+    "text": "Evet, yastık yumuşak.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G93_9_done.mp3",
+    "lang": "en",
+    "text": "Yes, a pillow is soft.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G93_10.mp3",
+    "lang": "tr",
+    "text": "Zürafanın boynu uzun mu, kısa mı?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G93_10.mp3",
+    "lang": "en",
+    "text": "Is a giraffe's neck long or short?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G93_10_done.mp3",
+    "lang": "tr",
+    "text": "Evet, zürafanın boynu uzun.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G93_10_done.mp3",
+    "lang": "en",
+    "text": "Yes, a giraffe's neck is long.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/concepts/box_in_selected.mp3",
+    "lang": "tr",
+    "text": "İçinde!",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/en/concepts/box_in_selected.mp3",
+    "lang": "en",
+    "text": "In.",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G83_in.mp3",
+    "lang": "tr",
+    "text": "Hangisinde top kutunun içinde?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G83_in.mp3",
+    "lang": "en",
+    "text": "Which one shows the ball in the box?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G83_in_done.mp3",
+    "lang": "tr",
+    "text": "Evet, top kutunun içinde.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G83_in_done.mp3",
+    "lang": "en",
+    "text": "Yes, the ball is in the box.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/concepts/box_on_selected.mp3",
+    "lang": "tr",
+    "text": "Üstünde!",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/en/concepts/box_on_selected.mp3",
+    "lang": "en",
+    "text": "On.",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G83_on.mp3",
+    "lang": "tr",
+    "text": "Hangisinde top kutunun üstünde?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G83_on.mp3",
+    "lang": "en",
+    "text": "Which one shows the ball on the box?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G83_on_done.mp3",
+    "lang": "tr",
+    "text": "Evet, top kutunun üstünde.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G83_on_done.mp3",
+    "lang": "en",
+    "text": "Yes, the ball is on the box.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/concepts/box_under_selected.mp3",
+    "lang": "tr",
+    "text": "Altında!",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/en/concepts/box_under_selected.mp3",
+    "lang": "en",
+    "text": "Under.",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G83_under.mp3",
+    "lang": "tr",
+    "text": "Hangisinde top kutunun altında?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G83_under.mp3",
+    "lang": "en",
+    "text": "Which one shows the ball under the box?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G83_under_done.mp3",
+    "lang": "tr",
+    "text": "Evet, top kutunun altında.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G83_under_done.mp3",
+    "lang": "en",
+    "text": "Yes, the ball is under the box.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/concepts/box_next_selected.mp3",
+    "lang": "tr",
+    "text": "Yanında!",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/en/concepts/box_next_selected.mp3",
+    "lang": "en",
+    "text": "Next to.",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G83_next.mp3",
+    "lang": "tr",
+    "text": "Hangisinde top kutunun yanında?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G83_next.mp3",
+    "lang": "en",
+    "text": "Which one shows the ball next to the box?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G83_next_done.mp3",
+    "lang": "tr",
+    "text": "Evet, top kutunun yanında.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G83_next_done.mp3",
+    "lang": "en",
+    "text": "Yes, the ball is next to the box.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/answer/yes.mp3",
+    "lang": "tr",
+    "text": "Evet!",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/en/answer/yes.mp3",
+    "lang": "en",
+    "text": "Yes.",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/tr/answer/no.mp3",
+    "lang": "tr",
+    "text": "Hayır!",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/en/answer/no.mp3",
+    "lang": "en",
+    "text": "No.",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_animals_cat.mp3",
+    "lang": "tr",
+    "text": "Bu bir kedi mi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_animals_cat.mp3",
+    "lang": "en",
+    "text": "Is this a cat?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_animals_cat_is.mp3",
+    "lang": "tr",
+    "text": "Bu bir kedi.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_animals_cat_is.mp3",
+    "lang": "en",
+    "text": "This is a cat.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_animals_dog.mp3",
+    "lang": "tr",
+    "text": "Bu bir köpek mi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_animals_dog.mp3",
+    "lang": "en",
+    "text": "Is this a dog?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_animals_dog_is.mp3",
+    "lang": "tr",
+    "text": "Bu bir köpek.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_animals_dog_is.mp3",
+    "lang": "en",
+    "text": "This is a dog.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_animals_bird.mp3",
+    "lang": "tr",
+    "text": "Bu bir kuş mu?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_animals_bird.mp3",
+    "lang": "en",
+    "text": "Is this a bird?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_animals_bird_is.mp3",
+    "lang": "tr",
+    "text": "Bu bir kuş.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_animals_bird_is.mp3",
+    "lang": "en",
+    "text": "This is a bird.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_animals_fish.mp3",
+    "lang": "tr",
+    "text": "Bu bir balık mı?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_animals_fish.mp3",
+    "lang": "en",
+    "text": "Is this a fish?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_animals_fish_is.mp3",
+    "lang": "tr",
+    "text": "Bu bir balık.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_animals_fish_is.mp3",
+    "lang": "en",
+    "text": "This is a fish.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_animals_rabbit.mp3",
+    "lang": "tr",
+    "text": "Bu bir tavşan mı?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_animals_rabbit.mp3",
+    "lang": "en",
+    "text": "Is this a rabbit?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_animals_rabbit_is.mp3",
+    "lang": "tr",
+    "text": "Bu bir tavşan.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_animals_rabbit_is.mp3",
+    "lang": "en",
+    "text": "This is a rabbit.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_animals_cow.mp3",
+    "lang": "tr",
+    "text": "Bu bir inek mi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_animals_cow.mp3",
+    "lang": "en",
+    "text": "Is this a cow?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_animals_cow_is.mp3",
+    "lang": "tr",
+    "text": "Bu bir inek.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_animals_cow_is.mp3",
+    "lang": "en",
+    "text": "This is a cow.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_animals_horse.mp3",
+    "lang": "tr",
+    "text": "Bu bir at mı?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_animals_horse.mp3",
+    "lang": "en",
+    "text": "Is this a horse?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_animals_horse_is.mp3",
+    "lang": "tr",
+    "text": "Bu bir at.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_animals_horse_is.mp3",
+    "lang": "en",
+    "text": "This is a horse.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_animals_sheep.mp3",
+    "lang": "tr",
+    "text": "Bu bir koyun mu?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_animals_sheep.mp3",
+    "lang": "en",
+    "text": "Is this a sheep?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_animals_sheep_is.mp3",
+    "lang": "tr",
+    "text": "Bu bir koyun.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_animals_sheep_is.mp3",
+    "lang": "en",
+    "text": "This is a sheep.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_animals_elephant.mp3",
+    "lang": "tr",
+    "text": "Bu bir fil mi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_animals_elephant.mp3",
+    "lang": "en",
+    "text": "Is this an elephant?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_animals_elephant_is.mp3",
+    "lang": "tr",
+    "text": "Bu bir fil.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_animals_elephant_is.mp3",
+    "lang": "en",
+    "text": "This is an elephant.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_animals_lion.mp3",
+    "lang": "tr",
+    "text": "Bu bir aslan mı?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_animals_lion.mp3",
+    "lang": "en",
+    "text": "Is this a lion?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_animals_lion_is.mp3",
+    "lang": "tr",
+    "text": "Bu bir aslan.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_animals_lion_is.mp3",
+    "lang": "en",
+    "text": "This is a lion.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_animals_duck.mp3",
+    "lang": "tr",
+    "text": "Bu bir ördek mi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_animals_duck.mp3",
+    "lang": "en",
+    "text": "Is this a duck?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_animals_duck_is.mp3",
+    "lang": "tr",
+    "text": "Bu bir ördek.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_animals_duck_is.mp3",
+    "lang": "en",
+    "text": "This is a duck.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_animals_monkey.mp3",
+    "lang": "tr",
+    "text": "Bu bir maymun mu?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_animals_monkey.mp3",
+    "lang": "en",
+    "text": "Is this a monkey?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_animals_monkey_is.mp3",
+    "lang": "tr",
+    "text": "Bu bir maymun.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_animals_monkey_is.mp3",
+    "lang": "en",
+    "text": "This is a monkey.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_produce_apple.mp3",
+    "lang": "tr",
+    "text": "Bu bir elma mı?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_produce_apple.mp3",
+    "lang": "en",
+    "text": "Is this an apple?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_produce_apple_is.mp3",
+    "lang": "tr",
+    "text": "Bu bir elma.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_produce_apple_is.mp3",
+    "lang": "en",
+    "text": "This is an apple.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_produce_banana.mp3",
+    "lang": "tr",
+    "text": "Bu bir muz mu?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_produce_banana.mp3",
+    "lang": "en",
+    "text": "Is this a banana?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_produce_banana_is.mp3",
+    "lang": "tr",
+    "text": "Bu bir muz.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_produce_banana_is.mp3",
+    "lang": "en",
+    "text": "This is a banana.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_produce_strawberry.mp3",
+    "lang": "tr",
+    "text": "Bu bir çilek mi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_produce_strawberry.mp3",
+    "lang": "en",
+    "text": "Is this a strawberry?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_produce_strawberry_is.mp3",
+    "lang": "tr",
+    "text": "Bu bir çilek.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_produce_strawberry_is.mp3",
+    "lang": "en",
+    "text": "This is a strawberry.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_produce_grape.mp3",
+    "lang": "tr",
+    "text": "Bu bir üzüm mü?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_produce_grape.mp3",
+    "lang": "en",
+    "text": "Is this a grape?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_produce_grape_is.mp3",
+    "lang": "tr",
+    "text": "Bu bir üzüm.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_produce_grape_is.mp3",
+    "lang": "en",
+    "text": "This is a grape.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_produce_watermelon.mp3",
+    "lang": "tr",
+    "text": "Bu bir karpuz mu?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_produce_watermelon.mp3",
+    "lang": "en",
+    "text": "Is this a watermelon?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_produce_watermelon_is.mp3",
+    "lang": "tr",
+    "text": "Bu bir karpuz.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_produce_watermelon_is.mp3",
+    "lang": "en",
+    "text": "This is a watermelon.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_produce_pear.mp3",
+    "lang": "tr",
+    "text": "Bu bir armut mu?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_produce_pear.mp3",
+    "lang": "en",
+    "text": "Is this a pear?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_produce_pear_is.mp3",
+    "lang": "tr",
+    "text": "Bu bir armut.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_produce_pear_is.mp3",
+    "lang": "en",
+    "text": "This is a pear.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_produce_carrot.mp3",
+    "lang": "tr",
+    "text": "Bu bir havuç mu?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_produce_carrot.mp3",
+    "lang": "en",
+    "text": "Is this a carrot?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_produce_carrot_is.mp3",
+    "lang": "tr",
+    "text": "Bu bir havuç.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_produce_carrot_is.mp3",
+    "lang": "en",
+    "text": "This is a carrot.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_produce_tomato.mp3",
+    "lang": "tr",
+    "text": "Bu bir domates mi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_produce_tomato.mp3",
+    "lang": "en",
+    "text": "Is this a tomato?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_produce_tomato_is.mp3",
+    "lang": "tr",
+    "text": "Bu bir domates.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_produce_tomato_is.mp3",
+    "lang": "en",
+    "text": "This is a tomato.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_produce_potato.mp3",
+    "lang": "tr",
+    "text": "Bu bir patates mi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_produce_potato.mp3",
+    "lang": "en",
+    "text": "Is this a potato?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_produce_potato_is.mp3",
+    "lang": "tr",
+    "text": "Bu bir patates.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_produce_potato_is.mp3",
+    "lang": "en",
+    "text": "This is a potato.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_produce_cucumber.mp3",
+    "lang": "tr",
+    "text": "Bu bir salatalık mı?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_produce_cucumber.mp3",
+    "lang": "en",
+    "text": "Is this a cucumber?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_produce_cucumber_is.mp3",
+    "lang": "tr",
+    "text": "Bu bir salatalık.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_produce_cucumber_is.mp3",
+    "lang": "en",
+    "text": "This is a cucumber.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_produce_lemon.mp3",
+    "lang": "tr",
+    "text": "Bu bir limon mu?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_produce_lemon.mp3",
+    "lang": "en",
+    "text": "Is this a lemon?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_produce_lemon_is.mp3",
+    "lang": "tr",
+    "text": "Bu bir limon.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_produce_lemon_is.mp3",
+    "lang": "en",
+    "text": "This is a lemon.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_produce_cherry.mp3",
+    "lang": "tr",
+    "text": "Bu bir kiraz mı?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_produce_cherry.mp3",
+    "lang": "en",
+    "text": "Is this a cherry?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_produce_cherry_is.mp3",
+    "lang": "tr",
+    "text": "Bu bir kiraz.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_produce_cherry_is.mp3",
+    "lang": "en",
+    "text": "This is a cherry.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_vehicles_car.mp3",
+    "lang": "tr",
+    "text": "Bu bir araba mı?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_vehicles_car.mp3",
+    "lang": "en",
+    "text": "Is this a car?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_vehicles_car_is.mp3",
+    "lang": "tr",
+    "text": "Bu bir araba.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_vehicles_car_is.mp3",
+    "lang": "en",
+    "text": "This is a car.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_vehicles_bus.mp3",
+    "lang": "tr",
+    "text": "Bu bir otobüs mü?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_vehicles_bus.mp3",
+    "lang": "en",
+    "text": "Is this a bus?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_vehicles_bus_is.mp3",
+    "lang": "tr",
+    "text": "Bu bir otobüs.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_vehicles_bus_is.mp3",
+    "lang": "en",
+    "text": "This is a bus.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_vehicles_truck.mp3",
+    "lang": "tr",
+    "text": "Bu bir kamyon mu?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_vehicles_truck.mp3",
+    "lang": "en",
+    "text": "Is this a truck?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_vehicles_truck_is.mp3",
+    "lang": "tr",
+    "text": "Bu bir kamyon.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_vehicles_truck_is.mp3",
+    "lang": "en",
+    "text": "This is a truck.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_vehicles_train.mp3",
+    "lang": "tr",
+    "text": "Bu bir tren mi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_vehicles_train.mp3",
+    "lang": "en",
+    "text": "Is this a train?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_vehicles_train_is.mp3",
+    "lang": "tr",
+    "text": "Bu bir tren.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_vehicles_train_is.mp3",
+    "lang": "en",
+    "text": "This is a train.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_vehicles_airplane.mp3",
+    "lang": "tr",
+    "text": "Bu bir uçak mı?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_vehicles_airplane.mp3",
+    "lang": "en",
+    "text": "Is this an airplane?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_vehicles_airplane_is.mp3",
+    "lang": "tr",
+    "text": "Bu bir uçak.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_vehicles_airplane_is.mp3",
+    "lang": "en",
+    "text": "This is an airplane.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_vehicles_ship.mp3",
+    "lang": "tr",
+    "text": "Bu bir gemi mi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_vehicles_ship.mp3",
+    "lang": "en",
+    "text": "Is this a ship?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_vehicles_ship_is.mp3",
+    "lang": "tr",
+    "text": "Bu bir gemi.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_vehicles_ship_is.mp3",
+    "lang": "en",
+    "text": "This is a ship.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_vehicles_bicycle.mp3",
+    "lang": "tr",
+    "text": "Bu bir bisiklet mi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_vehicles_bicycle.mp3",
+    "lang": "en",
+    "text": "Is this a bicycle?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_vehicles_bicycle_is.mp3",
+    "lang": "tr",
+    "text": "Bu bir bisiklet.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_vehicles_bicycle_is.mp3",
+    "lang": "en",
+    "text": "This is a bicycle.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_vehicles_motorcycle.mp3",
+    "lang": "tr",
+    "text": "Bu bir motosiklet mi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_vehicles_motorcycle.mp3",
+    "lang": "en",
+    "text": "Is this a motorcycle?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_vehicles_motorcycle_is.mp3",
+    "lang": "tr",
+    "text": "Bu bir motosiklet.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_vehicles_motorcycle_is.mp3",
+    "lang": "en",
+    "text": "This is a motorcycle.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_vehicles_ambulance.mp3",
+    "lang": "tr",
+    "text": "Bu bir ambulans mı?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_vehicles_ambulance.mp3",
+    "lang": "en",
+    "text": "Is this an ambulance?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_vehicles_ambulance_is.mp3",
+    "lang": "tr",
+    "text": "Bu bir ambulans.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_vehicles_ambulance_is.mp3",
+    "lang": "en",
+    "text": "This is an ambulance.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_vehicles_helicopter.mp3",
+    "lang": "tr",
+    "text": "Bu bir helikopter mi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_vehicles_helicopter.mp3",
+    "lang": "en",
+    "text": "Is this a helicopter?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_vehicles_helicopter_is.mp3",
+    "lang": "tr",
+    "text": "Bu bir helikopter.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_vehicles_helicopter_is.mp3",
+    "lang": "en",
+    "text": "This is a helicopter.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_vehicles_tractor.mp3",
+    "lang": "tr",
+    "text": "Bu bir traktör mü?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_vehicles_tractor.mp3",
+    "lang": "en",
+    "text": "Is this a tractor?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_vehicles_tractor_is.mp3",
+    "lang": "tr",
+    "text": "Bu bir traktör.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_vehicles_tractor_is.mp3",
+    "lang": "en",
+    "text": "This is a tractor.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_vehicles_fire_truck.mp3",
+    "lang": "tr",
+    "text": "Bu bir itfaiye aracı mı?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_vehicles_fire_truck.mp3",
+    "lang": "en",
+    "text": "Is this a fire truck?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_vehicles_fire_truck_is.mp3",
+    "lang": "tr",
+    "text": "Bu bir itfaiye aracı.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_vehicles_fire_truck_is.mp3",
+    "lang": "en",
+    "text": "This is a fire truck.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_colors_red.mp3",
+    "lang": "tr",
+    "text": "Bu kırmızı mı?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_colors_red.mp3",
+    "lang": "en",
+    "text": "Is this red?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_colors_red_is.mp3",
+    "lang": "tr",
+    "text": "Bu kırmızı.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_colors_red_is.mp3",
+    "lang": "en",
+    "text": "This is red.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_colors_blue.mp3",
+    "lang": "tr",
+    "text": "Bu mavi mi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_colors_blue.mp3",
+    "lang": "en",
+    "text": "Is this blue?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_colors_blue_is.mp3",
+    "lang": "tr",
+    "text": "Bu mavi.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_colors_blue_is.mp3",
+    "lang": "en",
+    "text": "This is blue.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_colors_yellow.mp3",
+    "lang": "tr",
+    "text": "Bu sarı mı?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_colors_yellow.mp3",
+    "lang": "en",
+    "text": "Is this yellow?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_colors_yellow_is.mp3",
+    "lang": "tr",
+    "text": "Bu sarı.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_colors_yellow_is.mp3",
+    "lang": "en",
+    "text": "This is yellow.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_colors_green.mp3",
+    "lang": "tr",
+    "text": "Bu yeşil mi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_colors_green.mp3",
+    "lang": "en",
+    "text": "Is this green?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_colors_green_is.mp3",
+    "lang": "tr",
+    "text": "Bu yeşil.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_colors_green_is.mp3",
+    "lang": "en",
+    "text": "This is green.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_colors_purple.mp3",
+    "lang": "tr",
+    "text": "Bu mor mu?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_colors_purple.mp3",
+    "lang": "en",
+    "text": "Is this purple?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_colors_purple_is.mp3",
+    "lang": "tr",
+    "text": "Bu mor.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_colors_purple_is.mp3",
+    "lang": "en",
+    "text": "This is purple.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_colors_orange.mp3",
+    "lang": "tr",
+    "text": "Bu turuncu mu?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_colors_orange.mp3",
+    "lang": "en",
+    "text": "Is this orange?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_colors_orange_is.mp3",
+    "lang": "tr",
+    "text": "Bu turuncu.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_colors_orange_is.mp3",
+    "lang": "en",
+    "text": "This is orange.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_colors_pink.mp3",
+    "lang": "tr",
+    "text": "Bu pembe mi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_colors_pink.mp3",
+    "lang": "en",
+    "text": "Is this pink?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_colors_pink_is.mp3",
+    "lang": "tr",
+    "text": "Bu pembe.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_colors_pink_is.mp3",
+    "lang": "en",
+    "text": "This is pink.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_colors_brown.mp3",
+    "lang": "tr",
+    "text": "Bu kahverengi mi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_colors_brown.mp3",
+    "lang": "en",
+    "text": "Is this brown?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G81_colors_brown_is.mp3",
+    "lang": "tr",
+    "text": "Bu kahverengi.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G81_colors_brown_is.mp3",
+    "lang": "en",
+    "text": "This is brown.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G82_first.mp3",
+    "lang": "tr",
+    "text": "Önce hangisi olur?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G82_first.mp3",
+    "lang": "en",
+    "text": "Which one comes first?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G82_1_done.mp3",
+    "lang": "tr",
+    "text": "Evet, önce pantolonu giyeriz, sonra montu.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G82_1_done.mp3",
+    "lang": "en",
+    "text": "Yes, first the trousers, then the coat.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G82_3_done.mp3",
+    "lang": "tr",
+    "text": "Evet, önce çorabı giyeriz, sonra ayakkabıyı.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G82_3_done.mp3",
+    "lang": "en",
+    "text": "Yes, first the socks, then the shoes.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G82_5_done.mp3",
+    "lang": "tr",
+    "text": "Evet, önce eşofmanı giyeriz, sonra ayakkabıyı.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G82_5_done.mp3",
+    "lang": "en",
+    "text": "Yes, first the tracksuit, then the shoes.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G82_6_done.mp3",
+    "lang": "tr",
+    "text": "Evet, önce tişörtü giyeriz, sonra yağmurluğu.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G82_6_done.mp3",
+    "lang": "en",
+    "text": "Yes, first the T-shirt, then the raincoat.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G82_8_done.mp3",
+    "lang": "tr",
+    "text": "Evet, önce pijamayı giyeriz, sonra terlikleri.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G82_8_done.mp3",
+    "lang": "en",
+    "text": "Yes, first the pyjamas, then the slippers.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G82_10_done.mp3",
+    "lang": "tr",
+    "text": "Evet, önce malzemeleri hazırlarız. Sonra fırında pişiririz, kek olur.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G82_10_done.mp3",
+    "lang": "en",
+    "text": "Yes, first we get everything ready. Then we bake it, and we have a cake.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G82_11_done.mp3",
+    "lang": "tr",
+    "text": "Evet, önce ekmek. Sonra üstüne domates koyarız, en son kapatırız.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G82_11_done.mp3",
+    "lang": "en",
+    "text": "Yes, first the bread. Then tomato on top, and last we close it.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G82_12_done.mp3",
+    "lang": "tr",
+    "text": "Evet, önce tabak kirli. Sonra yıkarız, tertemiz olur.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G82_12_done.mp3",
+    "lang": "en",
+    "text": "Yes, first the plate is dirty. Then we wash it, and it is clean.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G82_13_done.mp3",
+    "lang": "tr",
+    "text": "Evet, önce yumurta. Sonra civciv çıkar, büyüyünce tavuk olur.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G82_13_done.mp3",
+    "lang": "en",
+    "text": "Yes, first the egg. Then a chick comes out and grows into a hen.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G82_14_done.mp3",
+    "lang": "tr",
+    "text": "Evet, önce tırtıl. Sonra koza olur, en son kelebek.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G82_14_done.mp3",
+    "lang": "en",
+    "text": "Yes, first the caterpillar. Then a cocoon, and at last a butterfly.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G82_15_done.mp3",
+    "lang": "tr",
+    "text": "Evet, önce tohumu ekeriz, sonra filiz çıkar.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G82_15_done.mp3",
+    "lang": "en",
+    "text": "Yes, first we plant the seed, then a little shoot comes up.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/home/room_kitchen_selected.mp3",
+    "lang": "tr",
+    "text": "Mutfak!",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/en/home/room_kitchen_selected.mp3",
+    "lang": "en",
+    "text": "Kitchen.",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/tr/home/room_bathroom_selected.mp3",
+    "lang": "tr",
+    "text": "Banyo!",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/en/home/room_bathroom_selected.mp3",
+    "lang": "en",
+    "text": "Bathroom.",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/tr/home/room_bedroom_selected.mp3",
+    "lang": "tr",
+    "text": "Yatak odası!",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/en/home/room_bedroom_selected.mp3",
+    "lang": "en",
+    "text": "Bedroom.",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/tr/home/room_living_selected.mp3",
+    "lang": "tr",
+    "text": "Salon!",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/en/home/room_living_selected.mp3",
+    "lang": "en",
+    "text": "Living room.",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G86_bed.mp3",
+    "lang": "tr",
+    "text": "Yatak hangi odada olur?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G86_bed.mp3",
+    "lang": "en",
+    "text": "Which room does the bed go in?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G86_bed_done.mp3",
+    "lang": "tr",
+    "text": "Evet, yatak, yatak odasında olur.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G86_bed_done.mp3",
+    "lang": "en",
+    "text": "Yes, the bed goes in the bedroom.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G86_pillow.mp3",
+    "lang": "tr",
+    "text": "Yastık hangi odada olur?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G86_pillow.mp3",
+    "lang": "en",
+    "text": "Which room does the pillow go in?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G86_pillow_done.mp3",
+    "lang": "tr",
+    "text": "Evet, yastık yatak odasında olur.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G86_pillow_done.mp3",
+    "lang": "en",
+    "text": "Yes, the pillow goes in the bedroom.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G86_blanket.mp3",
+    "lang": "tr",
+    "text": "Battaniye hangi odada olur?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G86_blanket.mp3",
+    "lang": "en",
+    "text": "Which room does the blanket go in?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G86_blanket_done.mp3",
+    "lang": "tr",
+    "text": "Evet, battaniye yatak odasında olur.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G86_blanket_done.mp3",
+    "lang": "en",
+    "text": "Yes, the blanket goes in the bedroom.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G86_wardrobe.mp3",
+    "lang": "tr",
+    "text": "Gardırop hangi odada olur?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G86_wardrobe.mp3",
+    "lang": "en",
+    "text": "Which room does the wardrobe go in?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G86_wardrobe_done.mp3",
+    "lang": "tr",
+    "text": "Evet, gardırop yatak odasında olur.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G86_wardrobe_done.mp3",
+    "lang": "en",
+    "text": "Yes, the wardrobe goes in the bedroom.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G86_sofa.mp3",
+    "lang": "tr",
+    "text": "Koltuk hangi odada olur?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G86_sofa.mp3",
+    "lang": "en",
+    "text": "Which room does the sofa go in?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G86_sofa_done.mp3",
+    "lang": "tr",
+    "text": "Evet, koltuk salonda olur.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G86_sofa_done.mp3",
+    "lang": "en",
+    "text": "Yes, the sofa goes in the living room.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G86_television.mp3",
+    "lang": "tr",
+    "text": "Televizyon hangi odada olur?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G86_television.mp3",
+    "lang": "en",
+    "text": "Which room does the television go in?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G86_television_done.mp3",
+    "lang": "tr",
+    "text": "Evet, televizyon salonda olur.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G86_television_done.mp3",
+    "lang": "en",
+    "text": "Yes, the television goes in the living room.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G86_fridge.mp3",
+    "lang": "tr",
+    "text": "Buzdolabı hangi odada olur?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G86_fridge.mp3",
+    "lang": "en",
+    "text": "Which room does the fridge go in?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G86_fridge_done.mp3",
+    "lang": "tr",
+    "text": "Evet, buzdolabı mutfakta olur.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G86_fridge_done.mp3",
+    "lang": "en",
+    "text": "Yes, the fridge goes in the kitchen.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G86_oven.mp3",
+    "lang": "tr",
+    "text": "Fırın hangi odada olur?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G86_oven.mp3",
+    "lang": "en",
+    "text": "Which room does the oven go in?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G86_oven_done.mp3",
+    "lang": "tr",
+    "text": "Evet, fırın mutfakta olur.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G86_oven_done.mp3",
+    "lang": "en",
+    "text": "Yes, the oven goes in the kitchen.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G86_stove.mp3",
+    "lang": "tr",
+    "text": "Ocak hangi odada olur?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G86_stove.mp3",
+    "lang": "en",
+    "text": "Which room does the stove go in?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G86_stove_done.mp3",
+    "lang": "tr",
+    "text": "Evet, ocak mutfakta olur.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G86_stove_done.mp3",
+    "lang": "en",
+    "text": "Yes, the stove goes in the kitchen.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G86_pot.mp3",
+    "lang": "tr",
+    "text": "Tencere hangi odada olur?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G86_pot.mp3",
+    "lang": "en",
+    "text": "Which room does the pot go in?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G86_pot_done.mp3",
+    "lang": "tr",
+    "text": "Evet, tencere mutfakta olur.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G86_pot_done.mp3",
+    "lang": "en",
+    "text": "Yes, the pot goes in the kitchen.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G86_teapot.mp3",
+    "lang": "tr",
+    "text": "Çaydanlık hangi odada olur?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G86_teapot.mp3",
+    "lang": "en",
+    "text": "Which room does the teapot go in?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G86_teapot_done.mp3",
+    "lang": "tr",
+    "text": "Evet, çaydanlık mutfakta olur.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G86_teapot_done.mp3",
+    "lang": "en",
+    "text": "Yes, the teapot goes in the kitchen.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G86_toothbrush.mp3",
+    "lang": "tr",
+    "text": "Diş fırçası hangi odada olur?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G86_toothbrush.mp3",
+    "lang": "en",
+    "text": "Which room does the toothbrush go in?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G86_toothbrush_done.mp3",
+    "lang": "tr",
+    "text": "Evet, diş fırçası banyoda olur.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G86_toothbrush_done.mp3",
+    "lang": "en",
+    "text": "Yes, the toothbrush goes in the bathroom.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G86_towel.mp3",
+    "lang": "tr",
+    "text": "Havlu hangi odada olur?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G86_towel.mp3",
+    "lang": "en",
+    "text": "Which room does the towel go in?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G86_towel_done.mp3",
+    "lang": "tr",
+    "text": "Evet, havlu banyoda olur.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G86_towel_done.mp3",
+    "lang": "en",
+    "text": "Yes, the towel goes in the bathroom.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G86_bathtub.mp3",
+    "lang": "tr",
+    "text": "Küvet hangi odada olur?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G86_bathtub.mp3",
+    "lang": "en",
+    "text": "Which room does the bathtub go in?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G86_bathtub_done.mp3",
+    "lang": "tr",
+    "text": "Evet, küvet banyoda olur.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G86_bathtub_done.mp3",
+    "lang": "en",
+    "text": "Yes, the bathtub goes in the bathroom.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G86_toilet.mp3",
+    "lang": "tr",
+    "text": "Tuvalet hangi odada olur?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G86_toilet.mp3",
+    "lang": "en",
+    "text": "Which room does the toilet go in?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G86_toilet_done.mp3",
+    "lang": "tr",
+    "text": "Evet, tuvalet banyoda olur.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G86_toilet_done.mp3",
+    "lang": "en",
+    "text": "Yes, the toilet goes in the bathroom.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G86_washing_machine.mp3",
+    "lang": "tr",
+    "text": "Çamaşır makinesi hangi odada olur?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G86_washing_machine.mp3",
+    "lang": "en",
+    "text": "Which room does the washing machine go in?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G86_washing_machine_done.mp3",
+    "lang": "tr",
+    "text": "Evet, çamaşır makinesi banyoda olur.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G86_washing_machine_done.mp3",
+    "lang": "en",
+    "text": "Yes, the washing machine goes in the bathroom.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G87_ask.mp3",
+    "lang": "tr",
+    "text": "Buna dokunabilir miyiz?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G87_ask.mp3",
+    "lang": "en",
+    "text": "Can we touch this?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G87_socket_done.mp3",
+    "lang": "tr",
+    "text": "Hayır! Prize asla dokunmayız.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G87_socket_done.mp3",
+    "lang": "en",
+    "text": "No! We never touch a socket.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G87_stove_done.mp3",
+    "lang": "tr",
+    "text": "Hayır! Ocak sıcaktır, eli yakar.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G87_stove_done.mp3",
+    "lang": "en",
+    "text": "No! The stove is hot. It can burn us.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G87_medicine_done.mp3",
+    "lang": "tr",
+    "text": "Hayır! İlacı sadece büyükler verir.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G87_medicine_done.mp3",
+    "lang": "en",
+    "text": "No! Only a grown-up gives us medicine.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G87_matches_done.mp3",
+    "lang": "tr",
+    "text": "Hayır! Kibritle oynamayız.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G87_matches_done.mp3",
+    "lang": "en",
+    "text": "No! We never play with matches.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G87_iron_done.mp3",
+    "lang": "tr",
+    "text": "Hayır! Ütü sıcaktır, eli yakar.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G87_iron_done.mp3",
+    "lang": "en",
+    "text": "No! The iron is hot. It can burn us.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G87_knife_done.mp3",
+    "lang": "tr",
+    "text": "Hayır! Bıçak keskindir, eli keser.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G87_knife_done.mp3",
+    "lang": "en",
+    "text": "No! A knife is sharp. It can cut us.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G87_animals_cat_done.mp3",
+    "lang": "tr",
+    "text": "Evet, kediyi yavaşça sevebiliriz.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G87_animals_cat_done.mp3",
+    "lang": "en",
+    "text": "Yes, we can gently pet the cat.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G87_home_pillow_done.mp3",
+    "lang": "tr",
+    "text": "Evet, yastıkla oynayabiliriz.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G87_home_pillow_done.mp3",
+    "lang": "en",
+    "text": "Yes, we can play with a pillow.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G87_produce_apple_done.mp3",
+    "lang": "tr",
+    "text": "Evet, elmayı yiyebiliriz.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G87_produce_apple_done.mp3",
+    "lang": "en",
+    "text": "Yes, we can eat an apple.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G90_ask.mp3",
+    "lang": "tr",
+    "text": "Bu küp mü, küre mi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G90_ask.mp3",
+    "lang": "en",
+    "text": "Is it a cube or a sphere?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G90_shape3d_block_done.mp3",
+    "lang": "tr",
+    "text": "Evet, oyun bloğu bir küp.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G90_shape3d_block_done.mp3",
+    "lang": "en",
+    "text": "Yes, the toy block is a cube.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G90_shape3d_ice_done.mp3",
+    "lang": "tr",
+    "text": "Evet, buz küpü de bir küp.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G90_shape3d_ice_done.mp3",
+    "lang": "en",
+    "text": "Yes, an ice cube is a cube too.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G90_shape3d_globe_done.mp3",
+    "lang": "tr",
+    "text": "Evet, dünya küresi bir küre.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G90_shape3d_globe_done.mp3",
+    "lang": "en",
+    "text": "Yes, a globe is a sphere.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G90_shape3d_marble_done.mp3",
+    "lang": "tr",
+    "text": "Evet, bilye bir küre.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G90_shape3d_marble_done.mp3",
+    "lang": "en",
+    "text": "Yes, a marble is a sphere.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G90_produce_orange_done.mp3",
+    "lang": "tr",
+    "text": "Evet, portakal küre gibi yuvarlak.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G90_produce_orange_done.mp3",
+    "lang": "en",
+    "text": "Yes, an orange is round like a sphere.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/actions/eat_selected.mp3",
+    "lang": "tr",
+    "text": "Yemek yiyor.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/actions/eat_selected.mp3",
+    "lang": "en",
+    "text": "Eating.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/actions/eat_which.mp3",
+    "lang": "tr",
+    "text": "Hangisi yemek yiyor?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/actions/eat_which.mp3",
+    "lang": "en",
+    "text": "Who is eating?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/actions/drink_selected.mp3",
+    "lang": "tr",
+    "text": "Su içiyor.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/actions/drink_selected.mp3",
+    "lang": "en",
+    "text": "Drinking.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/actions/drink_which.mp3",
+    "lang": "tr",
+    "text": "Hangisi su içiyor?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/actions/drink_which.mp3",
+    "lang": "en",
+    "text": "Who is drinking?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/actions/sleep_selected.mp3",
+    "lang": "tr",
+    "text": "Uyuyor!",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/en/actions/sleep_selected.mp3",
+    "lang": "en",
+    "text": "Sleeping.",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/tr/actions/sleep_which.mp3",
+    "lang": "tr",
+    "text": "Hangisi uyuyor?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/actions/sleep_which.mp3",
+    "lang": "en",
+    "text": "Who is sleeping?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/actions/run_selected.mp3",
+    "lang": "tr",
+    "text": "Koşuyor!",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/en/actions/run_selected.mp3",
+    "lang": "en",
+    "text": "Running.",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/tr/actions/run_which.mp3",
+    "lang": "tr",
+    "text": "Hangisi koşuyor?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/actions/run_which.mp3",
+    "lang": "en",
+    "text": "Who is running?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/actions/wash_selected.mp3",
+    "lang": "tr",
+    "text": "Elini yıkıyor.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/actions/wash_selected.mp3",
+    "lang": "en",
+    "text": "Washing hands.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/actions/wash_which.mp3",
+    "lang": "tr",
+    "text": "Hangisi elini yıkıyor?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/actions/wash_which.mp3",
+    "lang": "en",
+    "text": "Who is washing hands?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/actions/brush_selected.mp3",
+    "lang": "tr",
+    "text": "Dişini fırçalıyor.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/actions/brush_selected.mp3",
+    "lang": "en",
+    "text": "Brushing teeth.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/actions/brush_which.mp3",
+    "lang": "tr",
+    "text": "Hangisi dişini fırçalıyor?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/actions/brush_which.mp3",
+    "lang": "en",
+    "text": "Who is brushing teeth?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/actions/jump_selected.mp3",
+    "lang": "tr",
+    "text": "Zıplıyor!",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/en/actions/jump_selected.mp3",
+    "lang": "en",
+    "text": "Jumping.",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/tr/actions/jump_which.mp3",
+    "lang": "tr",
+    "text": "Hangisi zıplıyor?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/actions/jump_which.mp3",
+    "lang": "en",
+    "text": "Who is jumping?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/actions/sit_selected.mp3",
+    "lang": "tr",
+    "text": "Oturuyor!",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/en/actions/sit_selected.mp3",
+    "lang": "en",
+    "text": "Sitting.",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/tr/actions/sit_which.mp3",
+    "lang": "tr",
+    "text": "Hangisi oturuyor?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/actions/sit_which.mp3",
+    "lang": "en",
+    "text": "Who is sitting?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/actions/wave_selected.mp3",
+    "lang": "tr",
+    "text": "El sallıyor.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/actions/wave_selected.mp3",
+    "lang": "en",
+    "text": "Waving.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/actions/wave_which.mp3",
+    "lang": "tr",
+    "text": "Hangisi el sallıyor?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/actions/wave_which.mp3",
+    "lang": "en",
+    "text": "Who is waving?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/actions/clap_selected.mp3",
+    "lang": "tr",
+    "text": "El çırpıyor.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/actions/clap_selected.mp3",
+    "lang": "en",
+    "text": "Clapping.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/actions/clap_which.mp3",
+    "lang": "tr",
+    "text": "Hangisi el çırpıyor?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/actions/clap_which.mp3",
+    "lang": "en",
+    "text": "Who is clapping?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/actions/read_selected.mp3",
+    "lang": "tr",
+    "text": "Kitap okuyor.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/actions/read_selected.mp3",
+    "lang": "en",
+    "text": "Reading.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/actions/read_which.mp3",
+    "lang": "tr",
+    "text": "Hangisi kitap okuyor?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/actions/read_which.mp3",
+    "lang": "en",
+    "text": "Who is reading?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/actions/draw_selected.mp3",
+    "lang": "tr",
+    "text": "Resim yapıyor.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/actions/draw_selected.mp3",
+    "lang": "en",
+    "text": "Drawing.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/actions/draw_which.mp3",
+    "lang": "tr",
+    "text": "Hangisi resim yapıyor?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/actions/draw_which.mp3",
+    "lang": "en",
+    "text": "Who is drawing?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/actions/swim_selected.mp3",
+    "lang": "tr",
+    "text": "Yüzüyor!",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/en/actions/swim_selected.mp3",
+    "lang": "en",
+    "text": "Swimming.",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/tr/actions/swim_which.mp3",
+    "lang": "tr",
+    "text": "Hangisi yüzüyor?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/actions/swim_which.mp3",
+    "lang": "en",
+    "text": "Who is swimming?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/actions/ride_selected.mp3",
+    "lang": "tr",
+    "text": "Bisiklet sürüyor.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/actions/ride_selected.mp3",
+    "lang": "en",
+    "text": "Riding a bike.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/actions/ride_which.mp3",
+    "lang": "tr",
+    "text": "Hangisi bisiklet sürüyor?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/actions/ride_which.mp3",
+    "lang": "en",
+    "text": "Who is riding a bike?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/actions/sing_selected.mp3",
+    "lang": "tr",
+    "text": "Şarkı söylüyor.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/actions/sing_selected.mp3",
+    "lang": "en",
+    "text": "Singing.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/actions/sing_which.mp3",
+    "lang": "tr",
+    "text": "Hangisi şarkı söylüyor?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/actions/sing_which.mp3",
+    "lang": "en",
+    "text": "Who is singing?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/actions/arms_up_selected.mp3",
+    "lang": "tr",
+    "text": "Kollarını kaldırıyor.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/actions/arms_up_selected.mp3",
+    "lang": "en",
+    "text": "Arms up.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/actions/hands_head_selected.mp3",
+    "lang": "tr",
+    "text": "Ellerini başına koyuyor.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/actions/hands_head_selected.mp3",
+    "lang": "en",
+    "text": "Hands on head.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/actions/touch_nose_selected.mp3",
+    "lang": "tr",
+    "text": "Burnuna dokunuyor.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/actions/touch_nose_selected.mp3",
+    "lang": "en",
+    "text": "Touching nose.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/actions/stomp_selected.mp3",
+    "lang": "tr",
+    "text": "Ayağını yere vuruyor.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/actions/stomp_selected.mp3",
+    "lang": "en",
+    "text": "Stamping.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/actions/wave_imitate.mp3",
+    "lang": "tr",
+    "text": "El salla! Hadi, sen de yap.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/actions/wave_imitate.mp3",
+    "lang": "en",
+    "text": "Wave hello! Now you do it.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/actions/clap_imitate.mp3",
+    "lang": "tr",
+    "text": "Ellerini çırp! Hadi, sen de yap.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/actions/clap_imitate.mp3",
+    "lang": "en",
+    "text": "Clap your hands! Now you do it.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/actions/arms_up_imitate.mp3",
+    "lang": "tr",
+    "text": "Kollarını kaldır! Hadi, sen de yap.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/actions/arms_up_imitate.mp3",
+    "lang": "en",
+    "text": "Arms up high! Now you do it.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/actions/hands_head_imitate.mp3",
+    "lang": "tr",
+    "text": "Ellerini başına koy! Hadi, sen de yap.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/actions/hands_head_imitate.mp3",
+    "lang": "en",
+    "text": "Hands on your head! Now you do it.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/actions/touch_nose_imitate.mp3",
+    "lang": "tr",
+    "text": "Burnuna dokun! Hadi, sen de yap.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/actions/touch_nose_imitate.mp3",
+    "lang": "en",
+    "text": "Touch your nose! Now you do it.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/actions/stomp_imitate.mp3",
+    "lang": "tr",
+    "text": "Ayağını yere vur! Hadi, sen de yap.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/actions/stomp_imitate.mp3",
+    "lang": "en",
+    "text": "Stamp your foot! Now you do it.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/actions/jump_imitate.mp3",
+    "lang": "tr",
+    "text": "Zıpla! Hadi, sen de yap.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/actions/jump_imitate.mp3",
+    "lang": "en",
+    "text": "Jump! Now you do it.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G94_eat.mp3",
+    "lang": "tr",
+    "text": "Ali yemeğini neyle yiyor?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G94_eat.mp3",
+    "lang": "en",
+    "text": "What is Leo eating with?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G94_eat_girl.mp3",
+    "lang": "tr",
+    "text": "Ayşe yemeğini neyle yiyor?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G94_eat_girl.mp3",
+    "lang": "en",
+    "text": "What is Mia eating with?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G94_eat_done.mp3",
+    "lang": "tr",
+    "text": "Evet, kaşıkla yiyor.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G94_eat_done.mp3",
+    "lang": "en",
+    "text": "Yes, with a spoon.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G94_drink.mp3",
+    "lang": "tr",
+    "text": "Ali suyunu neyle içiyor?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G94_drink.mp3",
+    "lang": "en",
+    "text": "What is Leo drinking from?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G94_drink_girl.mp3",
+    "lang": "tr",
+    "text": "Ayşe suyunu neyle içiyor?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G94_drink_girl.mp3",
+    "lang": "en",
+    "text": "What is Mia drinking from?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G94_drink_done.mp3",
+    "lang": "tr",
+    "text": "Evet, bardakla içiyor.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G94_drink_done.mp3",
+    "lang": "en",
+    "text": "Yes, from a glass.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G94_brush.mp3",
+    "lang": "tr",
+    "text": "Ali dişlerini neyle fırçalıyor?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G94_brush.mp3",
+    "lang": "en",
+    "text": "What is Leo brushing his teeth with?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G94_brush_girl.mp3",
+    "lang": "tr",
+    "text": "Ayşe dişlerini neyle fırçalıyor?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G94_brush_girl.mp3",
+    "lang": "en",
+    "text": "What is Mia brushing her teeth with?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G94_brush_done.mp3",
+    "lang": "tr",
+    "text": "Evet, diş fırçasıyla fırçalıyor.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G94_brush_done.mp3",
+    "lang": "en",
+    "text": "Yes, with a toothbrush.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G94_wash.mp3",
+    "lang": "tr",
+    "text": "Ali ellerini neyle yıkıyor?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G94_wash.mp3",
+    "lang": "en",
+    "text": "What is Leo washing his hands with?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G94_wash_girl.mp3",
+    "lang": "tr",
+    "text": "Ayşe ellerini neyle yıkıyor?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G94_wash_girl.mp3",
+    "lang": "en",
+    "text": "What is Mia washing her hands with?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G94_wash_done.mp3",
+    "lang": "tr",
+    "text": "Evet, sabunla yıkıyor.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G94_wash_done.mp3",
+    "lang": "en",
+    "text": "Yes, with soap.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G94_ride.mp3",
+    "lang": "tr",
+    "text": "Ali neye biniyor?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G94_ride.mp3",
+    "lang": "en",
+    "text": "What is Leo riding?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G94_ride_girl.mp3",
+    "lang": "tr",
+    "text": "Ayşe neye biniyor?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G94_ride_girl.mp3",
+    "lang": "en",
+    "text": "What is Mia riding?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G94_ride_done.mp3",
+    "lang": "tr",
+    "text": "Evet, bisiklete biniyor.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G94_ride_done.mp3",
+    "lang": "en",
+    "text": "Yes, a bike.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G94_sleep.mp3",
+    "lang": "tr",
+    "text": "Ali nerede uyuyor?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G94_sleep.mp3",
+    "lang": "en",
+    "text": "Where is Leo sleeping?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G94_sleep_girl.mp3",
+    "lang": "tr",
+    "text": "Ayşe nerede uyuyor?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G94_sleep_girl.mp3",
+    "lang": "en",
+    "text": "Where is Mia sleeping?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G94_sleep_done.mp3",
+    "lang": "tr",
+    "text": "Evet, yatağında uyuyor.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G94_sleep_done.mp3",
+    "lang": "en",
+    "text": "Yes, in bed.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/prompts/gaze_boy.mp3",
+    "lang": "tr",
+    "text": "Ali neye bakıyor?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/prompts/gaze_boy.mp3",
+    "lang": "en",
+    "text": "What is Leo looking at?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/prompts/gaze_girl.mp3",
+    "lang": "tr",
+    "text": "Ayşe neye bakıyor?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/prompts/gaze_girl.mp3",
+    "lang": "en",
+    "text": "What is Mia looking at?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/prompts/memory.mp3",
+    "lang": "tr",
+    "text": "Eşini bul!",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/prompts/memory.mp3",
+    "lang": "en",
+    "text": "Find the pairs!",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/prompts/halves.mp3",
+    "lang": "tr",
+    "text": "Diğer yarısı hangisi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/prompts/halves.mp3",
+    "lang": "en",
+    "text": "Where is the other half?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/prompts/trace_line.mp3",
+    "lang": "tr",
+    "text": "Parmağınla çizginin üstünden geç.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/prompts/trace_line.mp3",
+    "lang": "en",
+    "text": "Trace the line with your finger.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/prompts/trace_digit.mp3",
+    "lang": "tr",
+    "text": "Parmağınla rakamın üstünden geç.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/prompts/trace_digit.mp3",
+    "lang": "en",
+    "text": "Trace the number with your finger.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/prompts/size_order.mp3",
+    "lang": "tr",
+    "text": "Büyükten küçüğe sırala.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/prompts/size_order.mp3",
+    "lang": "en",
+    "text": "Put them in order, biggest to smallest.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/money/coin_1tl_selected.mp3",
+    "lang": "tr",
+    "text": "1 lira.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/money/coin_1tl_selected.mp3",
+    "lang": "en",
+    "text": "1 lira.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/money/coin_1tl_which.mp3",
+    "lang": "tr",
+    "text": "1 lira hangisi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/money/coin_1tl_which.mp3",
+    "lang": "en",
+    "text": "Find 1 lira.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/money/coin_50kr_selected.mp3",
+    "lang": "tr",
+    "text": "50 kuruş.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/money/coin_50kr_selected.mp3",
+    "lang": "en",
+    "text": "50 kuruş.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/money/coin_50kr_which.mp3",
+    "lang": "tr",
+    "text": "50 kuruş hangisi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/money/coin_50kr_which.mp3",
+    "lang": "en",
+    "text": "Find 50 kuruş.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/money/coin_25kr_selected.mp3",
+    "lang": "tr",
+    "text": "25 kuruş.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/money/coin_25kr_selected.mp3",
+    "lang": "en",
+    "text": "25 kuruş.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/money/coin_25kr_which.mp3",
+    "lang": "tr",
+    "text": "25 kuruş hangisi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/money/coin_25kr_which.mp3",
+    "lang": "en",
+    "text": "Find 25 kuruş.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/money/coin_10kr_selected.mp3",
+    "lang": "tr",
+    "text": "10 kuruş.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/money/coin_10kr_selected.mp3",
+    "lang": "en",
+    "text": "10 kuruş.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/money/coin_10kr_which.mp3",
+    "lang": "tr",
+    "text": "10 kuruş hangisi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/money/coin_10kr_which.mp3",
+    "lang": "en",
+    "text": "Find 10 kuruş.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/money/coin_5kr_selected.mp3",
+    "lang": "tr",
+    "text": "5 kuruş.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/money/coin_5kr_selected.mp3",
+    "lang": "en",
+    "text": "5 kuruş.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/money/coin_5kr_which.mp3",
+    "lang": "tr",
+    "text": "5 kuruş hangisi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/money/coin_5kr_which.mp3",
+    "lang": "en",
+    "text": "Find 5 kuruş.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/money/coin_1kr_selected.mp3",
+    "lang": "tr",
+    "text": "1 kuruş.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/money/coin_1kr_selected.mp3",
+    "lang": "en",
+    "text": "1 kuruş.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/money/coin_1kr_which.mp3",
+    "lang": "tr",
+    "text": "1 kuruş hangisi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/money/coin_1kr_which.mp3",
+    "lang": "en",
+    "text": "Find 1 kuruş.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/money/note_5_selected.mp3",
+    "lang": "tr",
+    "text": "5 lira.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/money/note_5_selected.mp3",
+    "lang": "en",
+    "text": "5 lira.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/money/note_5_which.mp3",
+    "lang": "tr",
+    "text": "5 lira hangisi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/money/note_5_which.mp3",
+    "lang": "en",
+    "text": "Find 5 lira.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/money/note_10_selected.mp3",
+    "lang": "tr",
+    "text": "10 lira.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/money/note_10_selected.mp3",
+    "lang": "en",
+    "text": "10 lira.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/money/note_10_which.mp3",
+    "lang": "tr",
+    "text": "10 lira hangisi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/money/note_10_which.mp3",
+    "lang": "en",
+    "text": "Find 10 lira.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/money/note_20_selected.mp3",
+    "lang": "tr",
+    "text": "20 lira.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/money/note_20_selected.mp3",
+    "lang": "en",
+    "text": "20 lira.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/money/note_20_which.mp3",
+    "lang": "tr",
+    "text": "20 lira hangisi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/money/note_20_which.mp3",
+    "lang": "en",
+    "text": "Find 20 lira.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/money/note_50_selected.mp3",
+    "lang": "tr",
+    "text": "50 lira.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/money/note_50_selected.mp3",
+    "lang": "en",
+    "text": "50 lira.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/money/note_50_which.mp3",
+    "lang": "tr",
+    "text": "50 lira hangisi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/money/note_50_which.mp3",
+    "lang": "en",
+    "text": "Find 50 lira.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/money/note_100_selected.mp3",
+    "lang": "tr",
+    "text": "100 lira.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/money/note_100_selected.mp3",
+    "lang": "en",
+    "text": "100 lira.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/money/note_100_which.mp3",
+    "lang": "tr",
+    "text": "100 lira hangisi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/money/note_100_which.mp3",
+    "lang": "en",
+    "text": "Find 100 lira.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/money/note_200_selected.mp3",
+    "lang": "tr",
+    "text": "200 lira.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/money/note_200_selected.mp3",
+    "lang": "en",
+    "text": "200 lira.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/money/note_200_which.mp3",
+    "lang": "tr",
+    "text": "200 lira hangisi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/money/note_200_which.mp3",
+    "lang": "en",
+    "text": "Find 200 lira.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G97_ask.mp3",
+    "lang": "tr",
+    "text": "Hangisi daha çok para?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G97_ask.mp3",
+    "lang": "en",
+    "text": "Which one is more money?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G97_note_20_note_10.mp3",
+    "lang": "tr",
+    "text": "Evet, 20 lira, 10 liradan daha çok.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G97_note_20_note_10.mp3",
+    "lang": "en",
+    "text": "Yes, 20 lira is more than 10 lira.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G97_note_50_note_5.mp3",
+    "lang": "tr",
+    "text": "Evet, 50 lira, 5 liradan daha çok.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G97_note_50_note_5.mp3",
+    "lang": "en",
+    "text": "Yes, 50 lira is more than 5 lira.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G97_note_100_note_20.mp3",
+    "lang": "tr",
+    "text": "Evet, 100 lira, 20 liradan daha çok.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G97_note_100_note_20.mp3",
+    "lang": "en",
+    "text": "Yes, 100 lira is more than 20 lira.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G97_note_200_note_50.mp3",
+    "lang": "tr",
+    "text": "Evet, 200 lira, 50 liradan daha çok.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G97_note_200_note_50.mp3",
+    "lang": "en",
+    "text": "Yes, 200 lira is more than 50 lira.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G97_note_10_note_5.mp3",
+    "lang": "tr",
+    "text": "Evet, 10 lira, 5 liradan daha çok.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G97_note_10_note_5.mp3",
+    "lang": "en",
+    "text": "Yes, 10 lira is more than 5 lira.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G97_coin_1tl_coin_25kr.mp3",
+    "lang": "tr",
+    "text": "Evet, 1 lira, 25 kuruştan daha çok.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G97_coin_1tl_coin_25kr.mp3",
+    "lang": "en",
+    "text": "Yes, 1 lira is more than 25 kuruş.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G97_coin_50kr_coin_10kr.mp3",
+    "lang": "tr",
+    "text": "Evet, 50 kuruş, 10 kuruştan daha çok.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G97_coin_50kr_coin_10kr.mp3",
+    "lang": "en",
+    "text": "Yes, 50 kuruş is more than 10 kuruş.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G97_note_5_coin_1tl.mp3",
+    "lang": "tr",
+    "text": "Evet, 5 lira, 1 liradan daha çok.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G97_note_5_coin_1tl.mp3",
+    "lang": "en",
+    "text": "Yes, 5 lira is more than 1 lira.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/prompts/clock_1.mp3",
+    "lang": "tr",
+    "text": "Saati bire kur.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/prompts/clock_1.mp3",
+    "lang": "en",
+    "text": "Set the clock to one o'clock.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/prompts/clock_2.mp3",
+    "lang": "tr",
+    "text": "Saati ikiye kur.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/prompts/clock_2.mp3",
+    "lang": "en",
+    "text": "Set the clock to two o'clock.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/prompts/clock_3.mp3",
+    "lang": "tr",
+    "text": "Saati üçe kur.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/prompts/clock_3.mp3",
+    "lang": "en",
+    "text": "Set the clock to three o'clock.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/prompts/clock_4.mp3",
+    "lang": "tr",
+    "text": "Saati dörde kur.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/prompts/clock_4.mp3",
+    "lang": "en",
+    "text": "Set the clock to four o'clock.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/prompts/clock_5.mp3",
+    "lang": "tr",
+    "text": "Saati beşe kur.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/prompts/clock_5.mp3",
+    "lang": "en",
+    "text": "Set the clock to five o'clock.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/prompts/clock_6.mp3",
+    "lang": "tr",
+    "text": "Saati altıya kur.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/prompts/clock_6.mp3",
+    "lang": "en",
+    "text": "Set the clock to six o'clock.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/prompts/clock_7.mp3",
+    "lang": "tr",
+    "text": "Saati yediye kur.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/prompts/clock_7.mp3",
+    "lang": "en",
+    "text": "Set the clock to seven o'clock.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/prompts/clock_8.mp3",
+    "lang": "tr",
+    "text": "Saati sekize kur.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/prompts/clock_8.mp3",
+    "lang": "en",
+    "text": "Set the clock to eight o'clock.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/prompts/clock_9.mp3",
+    "lang": "tr",
+    "text": "Saati dokuza kur.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/prompts/clock_9.mp3",
+    "lang": "en",
+    "text": "Set the clock to nine o'clock.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/prompts/clock_10.mp3",
+    "lang": "tr",
+    "text": "Saati ona kur.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/prompts/clock_10.mp3",
+    "lang": "en",
+    "text": "Set the clock to ten o'clock.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/prompts/clock_11.mp3",
+    "lang": "tr",
+    "text": "Saati on bire kur.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/prompts/clock_11.mp3",
+    "lang": "en",
+    "text": "Set the clock to eleven o'clock.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/prompts/clock_12.mp3",
+    "lang": "tr",
+    "text": "Saati on ikiye kur.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/prompts/clock_12.mp3",
+    "lang": "en",
+    "text": "Set the clock to twelve o'clock.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/letters/a_selected.mp3",
+    "lang": "tr",
+    "text": "A!",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/tr/letters/a_which.mp3",
+    "lang": "tr",
+    "text": "A harfi hangisi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/letters/a_selected.mp3",
+    "lang": "en",
+    "text": "A!",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/letters/a_which.mp3",
+    "lang": "en",
+    "text": "Which one is the letter A?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/letters/b_selected.mp3",
+    "lang": "tr",
+    "text": "Be!",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/tr/letters/b_which.mp3",
+    "lang": "tr",
+    "text": "Be harfi hangisi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/letters/b_selected.mp3",
+    "lang": "en",
+    "text": "B!",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/letters/b_which.mp3",
+    "lang": "en",
+    "text": "Which one is the letter B?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/letters/c_selected.mp3",
+    "lang": "tr",
+    "text": "Ce!",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/tr/letters/c_which.mp3",
+    "lang": "tr",
+    "text": "Ce harfi hangisi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/letters/c_selected.mp3",
+    "lang": "en",
+    "text": "C!",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/letters/c_which.mp3",
+    "lang": "en",
+    "text": "Which one is the letter C?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/letters/cc_selected.mp3",
+    "lang": "tr",
+    "text": "Çe!",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/tr/letters/cc_which.mp3",
+    "lang": "tr",
+    "text": "Çe harfi hangisi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/letters/d_selected.mp3",
+    "lang": "tr",
+    "text": "De!",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/tr/letters/d_which.mp3",
+    "lang": "tr",
+    "text": "De harfi hangisi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/letters/d_selected.mp3",
+    "lang": "en",
+    "text": "D!",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/letters/d_which.mp3",
+    "lang": "en",
+    "text": "Which one is the letter D?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/letters/e_selected.mp3",
+    "lang": "tr",
+    "text": "E!",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/tr/letters/e_which.mp3",
+    "lang": "tr",
+    "text": "E harfi hangisi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/letters/e_selected.mp3",
+    "lang": "en",
+    "text": "E!",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/letters/e_which.mp3",
+    "lang": "en",
+    "text": "Which one is the letter E?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/letters/f_selected.mp3",
+    "lang": "tr",
+    "text": "Fe!",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/tr/letters/f_which.mp3",
+    "lang": "tr",
+    "text": "Fe harfi hangisi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/letters/f_selected.mp3",
+    "lang": "en",
+    "text": "F!",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/letters/f_which.mp3",
+    "lang": "en",
+    "text": "Which one is the letter F?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/letters/g_selected.mp3",
+    "lang": "tr",
+    "text": "Ge!",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/tr/letters/g_which.mp3",
+    "lang": "tr",
+    "text": "Ge harfi hangisi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/letters/g_selected.mp3",
+    "lang": "en",
+    "text": "G!",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/letters/g_which.mp3",
+    "lang": "en",
+    "text": "Which one is the letter G?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/letters/gg_selected.mp3",
+    "lang": "tr",
+    "text": "Yumuşak ge!",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/tr/letters/gg_which.mp3",
+    "lang": "tr",
+    "text": "Yumuşak ge harfi hangisi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/letters/h_selected.mp3",
+    "lang": "tr",
+    "text": "He!",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/tr/letters/h_which.mp3",
+    "lang": "tr",
+    "text": "He harfi hangisi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/letters/h_selected.mp3",
+    "lang": "en",
+    "text": "H!",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/letters/h_which.mp3",
+    "lang": "en",
+    "text": "Which one is the letter H?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/letters/ii_selected.mp3",
+    "lang": "tr",
+    "text": "I!",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/tr/letters/ii_which.mp3",
+    "lang": "tr",
+    "text": "I harfi hangisi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/letters/i_selected.mp3",
+    "lang": "tr",
+    "text": "İ!",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/tr/letters/i_which.mp3",
+    "lang": "tr",
+    "text": "İ harfi hangisi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/letters/i_selected.mp3",
+    "lang": "en",
+    "text": "I!",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/letters/i_which.mp3",
+    "lang": "en",
+    "text": "Which one is the letter I?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/letters/j_selected.mp3",
+    "lang": "tr",
+    "text": "Je!",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/tr/letters/j_which.mp3",
+    "lang": "tr",
+    "text": "Je harfi hangisi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/letters/j_selected.mp3",
+    "lang": "en",
+    "text": "J!",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/letters/j_which.mp3",
+    "lang": "en",
+    "text": "Which one is the letter J?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/letters/k_selected.mp3",
+    "lang": "tr",
+    "text": "Ke!",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/tr/letters/k_which.mp3",
+    "lang": "tr",
+    "text": "Ke harfi hangisi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/letters/k_selected.mp3",
+    "lang": "en",
+    "text": "K!",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/letters/k_which.mp3",
+    "lang": "en",
+    "text": "Which one is the letter K?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/letters/l_selected.mp3",
+    "lang": "tr",
+    "text": "Le!",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/tr/letters/l_which.mp3",
+    "lang": "tr",
+    "text": "Le harfi hangisi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/letters/l_selected.mp3",
+    "lang": "en",
+    "text": "L!",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/letters/l_which.mp3",
+    "lang": "en",
+    "text": "Which one is the letter L?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/letters/m_selected.mp3",
+    "lang": "tr",
+    "text": "Me!",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/tr/letters/m_which.mp3",
+    "lang": "tr",
+    "text": "Me harfi hangisi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/letters/m_selected.mp3",
+    "lang": "en",
+    "text": "M!",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/letters/m_which.mp3",
+    "lang": "en",
+    "text": "Which one is the letter M?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/letters/n_selected.mp3",
+    "lang": "tr",
+    "text": "Ne!",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/tr/letters/n_which.mp3",
+    "lang": "tr",
+    "text": "Ne harfi hangisi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/letters/n_selected.mp3",
+    "lang": "en",
+    "text": "N!",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/letters/n_which.mp3",
+    "lang": "en",
+    "text": "Which one is the letter N?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/letters/o_selected.mp3",
+    "lang": "tr",
+    "text": "O!",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/tr/letters/o_which.mp3",
+    "lang": "tr",
+    "text": "O harfi hangisi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/letters/o_selected.mp3",
+    "lang": "en",
+    "text": "O!",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/letters/o_which.mp3",
+    "lang": "en",
+    "text": "Which one is the letter O?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/letters/oo_selected.mp3",
+    "lang": "tr",
+    "text": "Ö!",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/tr/letters/oo_which.mp3",
+    "lang": "tr",
+    "text": "Ö harfi hangisi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/letters/p_selected.mp3",
+    "lang": "tr",
+    "text": "Pe!",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/tr/letters/p_which.mp3",
+    "lang": "tr",
+    "text": "Pe harfi hangisi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/letters/p_selected.mp3",
+    "lang": "en",
+    "text": "P!",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/letters/p_which.mp3",
+    "lang": "en",
+    "text": "Which one is the letter P?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/letters/r_selected.mp3",
+    "lang": "tr",
+    "text": "Re!",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/tr/letters/r_which.mp3",
+    "lang": "tr",
+    "text": "Re harfi hangisi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/letters/r_selected.mp3",
+    "lang": "en",
+    "text": "R!",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/letters/r_which.mp3",
+    "lang": "en",
+    "text": "Which one is the letter R?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/letters/s_selected.mp3",
+    "lang": "tr",
+    "text": "Se!",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/tr/letters/s_which.mp3",
+    "lang": "tr",
+    "text": "Se harfi hangisi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/letters/s_selected.mp3",
+    "lang": "en",
+    "text": "S!",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/letters/s_which.mp3",
+    "lang": "en",
+    "text": "Which one is the letter S?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/letters/ss_selected.mp3",
+    "lang": "tr",
+    "text": "Şe!",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/tr/letters/ss_which.mp3",
+    "lang": "tr",
+    "text": "Şe harfi hangisi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/letters/t_selected.mp3",
+    "lang": "tr",
+    "text": "Te!",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/tr/letters/t_which.mp3",
+    "lang": "tr",
+    "text": "Te harfi hangisi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/letters/t_selected.mp3",
+    "lang": "en",
+    "text": "T!",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/letters/t_which.mp3",
+    "lang": "en",
+    "text": "Which one is the letter T?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/letters/u_selected.mp3",
+    "lang": "tr",
+    "text": "U!",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/tr/letters/u_which.mp3",
+    "lang": "tr",
+    "text": "U harfi hangisi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/letters/u_selected.mp3",
+    "lang": "en",
+    "text": "U!",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/letters/u_which.mp3",
+    "lang": "en",
+    "text": "Which one is the letter U?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/letters/uu_selected.mp3",
+    "lang": "tr",
+    "text": "Ü!",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/tr/letters/uu_which.mp3",
+    "lang": "tr",
+    "text": "Ü harfi hangisi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/letters/v_selected.mp3",
+    "lang": "tr",
+    "text": "Ve!",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/tr/letters/v_which.mp3",
+    "lang": "tr",
+    "text": "Ve harfi hangisi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/letters/v_selected.mp3",
+    "lang": "en",
+    "text": "V!",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/letters/v_which.mp3",
+    "lang": "en",
+    "text": "Which one is the letter V?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/letters/y_selected.mp3",
+    "lang": "tr",
+    "text": "Ye!",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/tr/letters/y_which.mp3",
+    "lang": "tr",
+    "text": "Ye harfi hangisi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/letters/y_selected.mp3",
+    "lang": "en",
+    "text": "Y!",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/letters/y_which.mp3",
+    "lang": "en",
+    "text": "Which one is the letter Y?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/letters/z_selected.mp3",
+    "lang": "tr",
+    "text": "Ze!",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/tr/letters/z_which.mp3",
+    "lang": "tr",
+    "text": "Ze harfi hangisi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/letters/z_selected.mp3",
+    "lang": "en",
+    "text": "Z!",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/letters/z_which.mp3",
+    "lang": "en",
+    "text": "Which one is the letter Z?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/letters/q_selected.mp3",
+    "lang": "en",
+    "text": "Q!",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/letters/q_which.mp3",
+    "lang": "en",
+    "text": "Which one is the letter Q?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/letters/w_selected.mp3",
+    "lang": "en",
+    "text": "W!",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/letters/w_which.mp3",
+    "lang": "en",
+    "text": "Which one is the letter W?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/letters/x_selected.mp3",
+    "lang": "en",
+    "text": "X!",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/letters/x_which.mp3",
+    "lang": "en",
+    "text": "Which one is the letter X?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/prompts/trace_letter.mp3",
+    "lang": "tr",
+    "text": "Parmağınla harfin üstünden geç.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/prompts/trace_letter.mp3",
+    "lang": "en",
+    "text": "Trace the letter with your finger.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/prompts/word_build.mp3",
+    "lang": "tr",
+    "text": "Harfleri sırayla diz.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/prompts/word_build.mp3",
+    "lang": "en",
+    "text": "Put the letters in order.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/prompts/breathe_in.mp3",
+    "lang": "tr",
+    "text": "Derin bir nefes al.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/prompts/breathe_in.mp3",
+    "lang": "en",
+    "text": "Breathe in slowly.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/prompts/breathe_out.mp3",
+    "lang": "tr",
+    "text": "Şimdi yavaşça ver.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/prompts/breathe_out.mp3",
+    "lang": "en",
+    "text": "Now breathe out slowly.",
+    "kind": "sentence"
   }
 ]

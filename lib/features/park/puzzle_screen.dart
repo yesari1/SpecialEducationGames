@@ -1,8 +1,11 @@
 import 'dart:async';
+import 'dart:io';
 import 'dart:math' as math;
 import 'package:flutter/gestures.dart' show DragStartBehavior;
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
+import 'package:image_picker/image_picker.dart';
+import 'package:path_provider/path_provider.dart';
 import '../../app/app_state.dart';
 import '../../app/theme/tokens.dart';
 import '../../app/ui/components.dart';
@@ -15,9 +18,14 @@ import 'park_scaffold.dart';
 /// it comes cut into real jigsaw pieces, with tabs that lock into their
 /// neighbours. A piece let go near its place slides in;
 /// let go anywhere else it slides back. The finished picture says its name.
+///
+/// Kendi Yapbozun ([ownPhoto]): the same puzzle from a photo of the family's
+/// own, chosen with the phone's photo picker. The photo is kept only in the
+/// app's own folder on this phone; it is never sent anywhere.
 class PuzzleScreen extends StatefulWidget {
   final AppState state;
-  const PuzzleScreen({super.key, required this.state});
+  final bool ownPhoto;
+  const PuzzleScreen({super.key, required this.state, this.ownPhoto = false});
   @override
   State<PuzzleScreen> createState() => _PuzzleScreenState();
 }
@@ -150,6 +158,16 @@ class _PuzzleScreenState extends State<PuzzleScreen> {
   /// The picture being put together; null while the child is choosing.
   ContentItem? _chosen;
   ContentItem get _item => _chosen!;
+
+  /// Kendi Yapbozun: the photo on this phone, once one was chosen.
+  File? _photo;
+  static final _photoItem = ContentItem.fromJson({
+    'id': 'park.my_photo',
+    'theme': 'extra',
+    'tier': 'easy',
+    'name': {'tr': '', 'en': ''},
+    'images': <String>[],
+  });
   late PuzzleCut _cut;
 
   /// Where each piece waits: the tray's places in order, fixed for the round.
@@ -194,6 +212,34 @@ class _PuzzleScreenState extends State<PuzzleScreen> {
         ...?byTheme[theme]?.take(3),
     ];
     _level = s.pickedDifficulty ?? Difficulty.easy;
+    if (widget.ownPhoto) unawaited(_loadPhoto());
+  }
+
+  Future<File> _photoFile() async =>
+      File('${(await getApplicationDocumentsDirectory()).path}/my_puzzle.jpg');
+
+  Future<void> _loadPhoto() async {
+    final file = await _photoFile();
+    if (mounted && file.existsSync()) setState(() => _photo = file);
+  }
+
+  /// The phone's own photo picker; the photo is copied into the app's
+  /// folder so the same puzzle is there next time.
+  Future<void> _pickPhoto() async {
+    final picked = await ImagePicker().pickImage(
+      source: ImageSource.gallery,
+      maxWidth: 1600,
+      maxHeight: 1600,
+    );
+    if (picked == null || !mounted) return;
+    final file = await _photoFile();
+    await File(picked.path).copy(file.path);
+    imageCache.evict(FileImage(file));
+    if (!mounted) return;
+    setState(() {
+      _photo = file;
+      _start(_photoItem);
+    });
   }
 
   void _start(ContentItem item) {
@@ -238,7 +284,7 @@ class _PuzzleScreenState extends State<PuzzleScreen> {
     final (cols, rows) = _grid;
     final choosing = _chosen == null;
     return ParkScaffold(
-      title: l10n.parkPuzzle,
+      title: widget.ownPhoto ? l10n.parkMyPuzzle : l10n.parkPuzzle,
       background: 'assets/illustrations/home/bg_park.jpg',
       onBack: () {
         if (choosing) return context.go('/');
@@ -264,7 +310,7 @@ class _PuzzleScreenState extends State<PuzzleScreen> {
               ),
             ),
       child: choosing
-          ? _shelf()
+          ? (widget.ownPhoto ? _photoShelf(l10n.parkPickPhoto) : _shelf())
           : Padding(
               padding: const EdgeInsets.fromLTRB(
                 SegSpace.s4,
@@ -299,6 +345,50 @@ class _PuzzleScreenState extends State<PuzzleScreen> {
             ),
     );
   }
+
+  /// Kendi Yapbozun: the last photo (a tap starts it) and the button that
+  /// opens the photo picker.
+  Widget _photoShelf(String pick) => LayoutBuilder(
+    builder: (context, box) {
+      final side = (box.maxHeight - SegSpace.s5).clamp(120.0, 280.0);
+      final photo = _photo;
+      return Center(
+        child: Row(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            if (photo != null) ...[
+              GestureDetector(
+                key: const ValueKey('puzzle-my-photo'),
+                onTap: () {
+                  UiSound.tap();
+                  setState(() => _start(_photoItem));
+                },
+                child: ClipRRect(
+                  borderRadius: BorderRadius.circular(SegRadius.lg),
+                  child: Image.file(
+                    photo,
+                    width: side,
+                    height: side,
+                    fit: BoxFit.cover,
+                  ),
+                ),
+              ),
+              const SizedBox(width: SegSpace.s5),
+            ],
+            FilledButton.icon(
+              key: const ValueKey('puzzle-pick-photo'),
+              onPressed: () {
+                UiSound.tap();
+                unawaited(_pickPhoto());
+              },
+              icon: const Icon(Icons.photo_library_rounded),
+              label: Text(pick),
+            ),
+          ],
+        ),
+      );
+    },
+  );
 
   /// The pictures to choose from, side by side.
   Widget _shelf() => LayoutBuilder(
@@ -543,10 +633,12 @@ class _PuzzleScreenState extends State<PuzzleScreen> {
           colors: [Color(0xFFD9F0FF), Color(0xFFFFF6EA)],
         ),
       ),
-      child: Padding(
-        padding: EdgeInsets.all(h * .05),
-        child: ItemVisual(_item),
-      ),
+      child: _photo != null && _item.id == _photoItem.id
+          ? Image.file(_photo!, fit: BoxFit.cover)
+          : Padding(
+              padding: EdgeInsets.all(h * .05),
+              child: ItemVisual(_item),
+            ),
     ),
   );
 }

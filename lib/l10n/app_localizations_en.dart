@@ -1709,4 +1709,25 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get gameDidIt => 'Did it!';
+
+  @override
+  String get parkDraw => 'Free Drawing';
+
+  @override
+  String get parkBusy => 'Busy Board';
+
+  @override
+  String get parkCalm => 'Calm Corner';
+
+  @override
+  String get parkMyPuzzle => 'My Own Puzzle';
+
+  @override
+  String get parkPickPhoto => 'Choose a photo';
+
+  @override
+  String get parkBreatheIn => 'Breathe in';
+
+  @override
+  String get parkBreatheOut => 'Breathe out';
 }
