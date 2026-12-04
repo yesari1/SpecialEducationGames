@@ -12,6 +12,30 @@
     "kind": "sentence"
   },
   {
+    "path": "assets/audio/tr/explain/food_milk_icecek.mp3",
+    "lang": "tr",
+    "text": "Evet, sütü içeriz.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/explain/food_milk_icecek.mp3",
+    "lang": "en",
+    "text": "Yes, we drink milk.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/explain/food_water_icecek.mp3",
+    "lang": "tr",
+    "text": "Evet, suyu içeriz.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/explain/food_water_icecek.mp3",
+    "lang": "en",
+    "text": "Yes, we drink water.",
+    "kind": "sentence"
+  },
+  {
     "path": "assets/audio/tr/explain/food_egg_yiyecek.mp3",
     "lang": "tr",
     "text": "Evet, yumurtayı yeriz.",
@@ -33,6 +57,18 @@
     "path": "assets/audio/en/explain/food_cheese_yiyecek.mp3",
     "lang": "en",
     "text": "Yes, we eat cheese.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/explain/food_juice_icecek.mp3",
+    "lang": "tr",
+    "text": "Evet, meyve suyunu içeriz.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/explain/food_juice_icecek.mp3",
+    "lang": "en",
+    "text": "Yes, we drink juice.",
     "kind": "sentence"
   },
   {
@@ -117,6 +153,66 @@
     "path": "assets/audio/en/explain/food_pizza_yiyecek.mp3",
     "lang": "en",
     "text": "Yes, we eat pizza.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/explain/food_meatball_yiyecek.mp3",
+    "lang": "tr",
+    "text": "Evet, köfteyi yeriz.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/explain/food_meatball_yiyecek.mp3",
+    "lang": "en",
+    "text": "Yes, we eat meatballs.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/explain/food_salad_yiyecek.mp3",
+    "lang": "tr",
+    "text": "Evet, salatayı yeriz.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/explain/food_salad_yiyecek.mp3",
+    "lang": "en",
+    "text": "Yes, we eat salad.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/explain/food_chocolate_yiyecek.mp3",
+    "lang": "tr",
+    "text": "Evet, çikolatayı yeriz.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/explain/food_chocolate_yiyecek.mp3",
+    "lang": "en",
+    "text": "Yes, we eat chocolate.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/explain/food_ayran_icecek.mp3",
+    "lang": "tr",
+    "text": "Evet, ayranı içeriz.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/explain/food_ayran_icecek.mp3",
+    "lang": "en",
+    "text": "Yes, we drink ayran.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/explain/food_lemonade_icecek.mp3",
+    "lang": "tr",
+    "text": "Evet, limonatayı içeriz.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/explain/food_lemonade_icecek.mp3",
+    "lang": "en",
+    "text": "Yes, we drink lemonade.",
     "kind": "sentence"
   },
   {
@@ -3024,6 +3120,42 @@
     "kind": "sentence"
   },
   {
+    "path": "assets/audio/tr/pairs/G87_school_ball_done.mp3",
+    "lang": "tr",
+    "text": "Evet, topla oynayabiliriz.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G87_school_ball_done.mp3",
+    "lang": "en",
+    "text": "Yes, we can play with a ball.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G87_school_teddy_bear_done.mp3",
+    "lang": "tr",
+    "text": "Evet, ayıcıkla oynayabiliriz.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G87_school_teddy_bear_done.mp3",
+    "lang": "en",
+    "text": "Yes, we can play with a teddy bear.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G87_school_blocks_done.mp3",
+    "lang": "tr",
+    "text": "Evet, bloklarla oynayabiliriz.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G87_school_blocks_done.mp3",
+    "lang": "en",
+    "text": "Yes, we can play with blocks.",
+    "kind": "sentence"
+  },
+  {
     "path": "assets/audio/tr/pairs/G90_ask.mp3",
     "lang": "tr",
     "text": "Bu küp mü, küre mi?",
@@ -3081,6 +3213,18 @@
     "path": "assets/audio/en/pairs/G90_shape3d_marble_done.mp3",
     "lang": "en",
     "text": "Yes, a marble is a sphere.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G90_school_ball_done.mp3",
+    "lang": "tr",
+    "text": "Evet, top bir küre.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G90_school_ball_done.mp3",
+    "lang": "en",
+    "text": "Yes, a ball is a sphere.",
     "kind": "sentence"
   },
   {
@@ -3801,6 +3945,42 @@
     "path": "assets/audio/en/pairs/G94_sleep_done.mp3",
     "lang": "en",
     "text": "Yes, in bed.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G94_read.mp3",
+    "lang": "tr",
+    "text": "Ali ne okuyor?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G94_read.mp3",
+    "lang": "en",
+    "text": "What is Leo reading?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G94_read_girl.mp3",
+    "lang": "tr",
+    "text": "Ayşe ne okuyor?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G94_read_girl.mp3",
+    "lang": "en",
+    "text": "What is Mia reading?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G94_read_done.mp3",
+    "lang": "tr",
+    "text": "Evet, kitap okuyor.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G94_read_done.mp3",
+    "lang": "en",
+    "text": "Yes, a book.",
     "kind": "sentence"
   },
   {

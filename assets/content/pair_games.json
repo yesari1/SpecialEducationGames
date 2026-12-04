@@ -6596,6 +6596,54 @@
           "tr": "assets/audio/tr/pairs/G87_produce_apple_done.mp3",
           "en": "assets/audio/en/pairs/G87_produce_apple_done.mp3"
         }
+      },
+      {
+        "stimulus": "school.ball",
+        "target": "answer.yes",
+        "text": {
+          "tr": "Buna dokunabilir miyiz?",
+          "en": "Can we touch this?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G87_ask.mp3",
+          "en": "assets/audio/en/pairs/G87_ask.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G87_school_ball_done.mp3",
+          "en": "assets/audio/en/pairs/G87_school_ball_done.mp3"
+        }
+      },
+      {
+        "stimulus": "school.teddy_bear",
+        "target": "answer.yes",
+        "text": {
+          "tr": "Buna dokunabilir miyiz?",
+          "en": "Can we touch this?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G87_ask.mp3",
+          "en": "assets/audio/en/pairs/G87_ask.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G87_school_teddy_bear_done.mp3",
+          "en": "assets/audio/en/pairs/G87_school_teddy_bear_done.mp3"
+        }
+      },
+      {
+        "stimulus": "school.blocks",
+        "target": "answer.yes",
+        "text": {
+          "tr": "Buna dokunabilir miyiz?",
+          "en": "Can we touch this?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G87_ask.mp3",
+          "en": "assets/audio/en/pairs/G87_ask.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G87_school_blocks_done.mp3",
+          "en": "assets/audio/en/pairs/G87_school_blocks_done.mp3"
+        }
       }
     ]
   },
@@ -6672,6 +6720,22 @@
         }
       },
       {
+        "stimulus": "school.ball",
+        "target": "shapes.sphere",
+        "text": {
+          "tr": "Bu küp mü, küre mi?",
+          "en": "Is it a cube or a sphere?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G90_ask.mp3",
+          "en": "assets/audio/en/pairs/G90_ask.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G90_school_ball_done.mp3",
+          "en": "assets/audio/en/pairs/G90_school_ball_done.mp3"
+        }
+      },
+      {
         "stimulus": "produce.orange",
         "target": "shapes.sphere",
         "text": {
@@ -6697,7 +6761,8 @@
       "cleaning.toothbrush",
       "cleaning.soap",
       "vehicles.bicycle",
-      "home.bed"
+      "home.bed",
+      "school.book"
     ],
     "rounds": [
       {
@@ -6794,6 +6859,22 @@
         "resultAudio": {
           "tr": "assets/audio/tr/pairs/G94_sleep_done.mp3",
           "en": "assets/audio/en/pairs/G94_sleep_done.mp3"
+        }
+      },
+      {
+        "stimulus": "actions.read",
+        "target": "school.book",
+        "text": {
+          "tr": "Ali ne okuyor?",
+          "en": "What is Leo reading?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G94_read.mp3",
+          "en": "assets/audio/en/pairs/G94_read.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G94_read_done.mp3",
+          "en": "assets/audio/en/pairs/G94_read_done.mp3"
         }
       }
     ]
