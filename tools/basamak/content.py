@@ -162,6 +162,15 @@ add_cards('jobs', 'G01', 'G14')
 add_cards('nature', 'G01', 'G14', 'G17')
 add_cards('music', 'G14')
 
+# Okul ve Oyuncaklar: on now that the clean photos are in.
+t = theme('school')
+t['active'] = True
+t['games'] = ['G02', 'G01', 'G14', 'G15', 'G17', 'G33'] + [g for g in t['games'] if g not in
+                                                          ('G02', 'G01', 'G14', 'G15', 'G17', 'G33')]
+for key in ('school_G02', 'school_G01', 'school_G14'):
+    if key not in config['freeGames']:
+        config['freeGames'].append(key)
+
 # Yiyecek mi, içecek mi? (G04 / G23 in food): every food without the drink
 # tag is something we eat; the explanation after a right answer.
 food_path = C / 'items/food.json'

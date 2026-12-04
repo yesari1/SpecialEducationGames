@@ -1704,5 +1704,74 @@
   "parkBreatheOut": "Breathe out",
   "@parkBreatheOut": {
     "description": "Calm corner: while the balloon empties."
+  },
+  "familyPeriodWeek": "Week",
+  "@familyPeriodWeek": {
+    "description": "Family progress report."
+  },
+  "familyPeriodMonth": "Month",
+  "@familyPeriodMonth": {
+    "description": "Family progress report."
+  },
+  "familyLast6Months": "Last 6 months",
+  "@familyLast6Months": {
+    "description": "Family progress report."
+  },
+  "familyTotalMinutes": "{minutes} minutes in total",
+  "@familyTotalMinutes": {
+    "description": "Family progress report.",
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "familyHintUse": "Hint use",
+  "@familyHintUse": {
+    "description": "Family progress report."
+  },
+  "familyHintShare": "Answers given with a hint (%)",
+  "@familyHintShare": {
+    "description": "Family progress report."
+  },
+  "familyHintDownWeek": "Needed hints {points} points less often than last week.",
+  "@familyHintDownWeek": {
+    "description": "Family progress report.",
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "familyHintUpWeek": "Needed hints {points} points more often than last week.",
+  "@familyHintUpWeek": {
+    "description": "Family progress report.",
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "familyHintDownMonth": "Needed hints {points} points less often than last month.",
+  "@familyHintDownMonth": {
+    "description": "Family progress report.",
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "familyHintUpMonth": "Needed hints {points} points more often than last month.",
+  "@familyHintUpMonth": {
+    "description": "Family progress report.",
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "familyBasamakHistory": "Step history",
+  "@familyBasamakHistory": {
+    "description": "Family progress report."
   }
 }

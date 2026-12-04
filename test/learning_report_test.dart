@@ -110,4 +110,35 @@ void main() {
       expect(report.forSkill('fine_motor'), isEmpty);
     },
   );
+  test('Monthly report has six calendar months and compares this month', () {
+    final now = DateTime(2026, 12, 4, 12);
+    final report = LearningReport(
+      [
+        trial(1, DateTime(2026, 7, 2)),
+        trial(2, DateTime(2026, 6, 30)),
+        for (var i = 0; i < 3; i++)
+          trial(10 + i, DateTime(2026, 11, 10), hint: 2),
+        for (var i = 0; i < 3; i++) trial(20 + i, DateTime(2026, 12, 2)),
+        trial(30, DateTime(2026, 12, 5)),
+      ],
+      [],
+      now,
+      monthly: true,
+    );
+    expect(report.days.length, 6);
+    expect(report.days.first.date, DateTime(2026, 7));
+    expect(report.days.last.date, DateTime(2026, 12));
+    expect(report.trials.length, 7);
+    expect(report.days[4].hintShare, 1.0);
+    expect(report.hintTrend, closeTo(-1.0, .0001));
+    expect(report.skillTrend('receptive_language'), closeTo(1.0, .0001));
+  });
+  test('Feelings games count as social and emotional', () {
+    final t = trial(1, DateTime(2026, 10, 1)).copyWith(themeId: 'emotions');
+    expect(LearningReport.skillOf(t), 'social_emotional');
+    expect(
+      LearningReport.skillOf(trial(2, DateTime(2026, 10, 1))),
+      'receptive_language',
+    );
+  });
 }

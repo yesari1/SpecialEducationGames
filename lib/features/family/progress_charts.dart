@@ -7,9 +7,16 @@ import '../../app/ui/components.dart';
 import '../../core/learning/learning_report.dart';
 import '../../l10n/scoped_localizations.dart';
 
-/// "15–21 Oct": the week shown by the charts.
+/// "15–21 Oct": the week shown by the charts; "Jul – Dec 2026" for months.
 String _range(LearningReport report, String locale) {
   final first = report.days.first.date, last = report.days.last.date;
+  if (report.monthly) {
+    return first.year == last.year
+        ? '${DateFormat.MMM(locale).format(first)} – '
+              '${DateFormat.yMMM(locale).format(last)}'
+        : '${DateFormat.yMMM(locale).format(first)} – '
+              '${DateFormat.yMMM(locale).format(last)}';
+  }
   final day = DateFormat.d(locale), month = DateFormat.MMM(locale);
   return first.month == last.month
       ? '${day.format(first)}–${day.format(last)} ${month.format(last)}'
@@ -64,7 +71,8 @@ class _Legend extends StatelessWidget {
   );
 }
 
-/// Short weekday under each column ("Wed").
+/// Short weekday under each column ("Wed"); the month name ("Dec") when
+/// the columns are months.
 class _DayLabels extends StatelessWidget {
   final LearningReport report;
   final String locale;
@@ -75,7 +83,8 @@ class _DayLabels extends StatelessWidget {
       for (final day in report.days)
         Expanded(
           child: Text(
-            DateFormat.E(locale).format(day.date),
+            (report.monthly ? DateFormat.MMM(locale) : DateFormat.E(locale))
+                .format(day.date),
             textAlign: TextAlign.center,
             style: SegText.caption.copyWith(color: SegColors.inkSoft),
           ),
@@ -101,9 +110,18 @@ class WeeklyCharts extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          _ChartTitle(l10n.familyLast7Days, _range(report, state.locale)),
+          _ChartTitle(
+            report.monthly ? l10n.familyLast6Months : l10n.familyLast7Days,
+            _range(report, state.locale),
+          ),
           const SizedBox(height: SegSpace.s4),
           _Legend(SegColors.primary, l10n.familyPlayTimeMinutes),
+          const SizedBox(height: SegSpace.s1),
+          Text(
+            l10n.familyTotalMinutes(report.minutes.round()),
+            key: const ValueKey('report-total-minutes'),
+            style: SegText.caption.copyWith(color: SegColors.inkSoft),
+          ),
           const SizedBox(height: SegSpace.s3),
           SizedBox(
             height: 150,
@@ -114,7 +132,7 @@ class WeeklyCharts extends StatelessWidget {
                   Expanded(
                     child: Semantics(
                       label:
-                          '${DateFormat.MMMd(state.locale).format(day.date)}: '
+                          '${(report.monthly ? DateFormat.yMMMM(state.locale) : DateFormat.MMMd(state.locale)).format(day.date)}: '
                           '${day.minutes.round()} ${l10n.familyMinutes}',
                       child: Column(
                         mainAxisAlignment: MainAxisAlignment.end,
@@ -260,6 +278,128 @@ class AttentionChart extends StatelessWidget {
           ),
           const SizedBox(height: SegSpace.s2),
           _DayLabels(report, state.locale),
+        ],
+      ),
+    );
+  }
+}
+
+/// How often an answer needed a hint, per day or per month, and whether
+/// that went down (good) or up since the period before.
+class HintChart extends StatelessWidget {
+  final AppState state;
+  final LearningReport report;
+  const HintChart({super.key, required this.state, required this.report});
+  @override
+  Widget build(BuildContext context) {
+    final l10n = scopedLocalizations(context, state.locale);
+    final values = report.days
+        .map((x) => x.hintShare == null ? null : x.hintShare! * 100)
+        .toList();
+    final trend = report.hintTrend;
+    final points = ((trend ?? 0) * 100).round();
+    return SegCard(
+      key: const ValueKey('report-hints'),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          _ChartTitle(l10n.familyHintUse, _range(report, state.locale)),
+          const SizedBox(height: SegSpace.s3),
+          _Legend(SegColors.accent, l10n.familyHintShare),
+          const SizedBox(height: SegSpace.s3),
+          Semantics(
+            label:
+                '${l10n.familyHintShare}: '
+                '${values.map((x) => x?.round().toString() ?? '–').join(', ')}',
+            child: SizedBox(
+              height: 110,
+              width: double.infinity,
+              child: CustomPaint(
+                painter: _LinePainter([(values, SegColors.accent)], 100),
+              ),
+            ),
+          ),
+          const SizedBox(height: SegSpace.s2),
+          _DayLabels(report, state.locale),
+          if (trend != null && points != 0) ...[
+            const SizedBox(height: SegSpace.s3),
+            Text(
+              switch ((report.monthly, points < 0)) {
+                (false, true) => l10n.familyHintDownWeek(points.abs()),
+                (false, false) => l10n.familyHintUpWeek(points),
+                (true, true) => l10n.familyHintDownMonth(points.abs()),
+                (true, false) => l10n.familyHintUpMonth(points),
+              },
+              style: SegText.caption.copyWith(
+                color: points < 0
+                    ? SegColors.turquoiseDeep
+                    : SegColors.accentDeep,
+                fontWeight: FontWeight.w800,
+              ),
+            ),
+          ],
+        ],
+      ),
+    );
+  }
+}
+
+/// The steps the child has been on, newest first, with the day each began.
+class BasamakHistoryCard extends StatelessWidget {
+  final AppState state;
+  final String Function(int step) name;
+  const BasamakHistoryCard({
+    super.key,
+    required this.state,
+    required this.name,
+  });
+  @override
+  Widget build(BuildContext context) {
+    final l10n = scopedLocalizations(context, state.locale);
+    final history = state.basamakHistory.reversed.toList();
+    return SegCard(
+      key: const ValueKey('report-basamak-history'),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Text(l10n.familyBasamakHistory, style: SegText.heading),
+          for (final (i, entry) in history.indexed)
+            Padding(
+              padding: const EdgeInsets.only(top: SegSpace.s3),
+              child: Row(
+                children: [
+                  Container(
+                    width: 30,
+                    height: 30,
+                    alignment: Alignment.center,
+                    decoration: BoxDecoration(
+                      shape: BoxShape.circle,
+                      color: i == 0 ? SegColors.primary : SegColors.line,
+                    ),
+                    child: Text(
+                      '${entry.step}',
+                      style: SegText.caption.copyWith(
+                        color: i == 0 ? Colors.white : SegColors.ink,
+                        fontWeight: FontWeight.w800,
+                      ),
+                    ),
+                  ),
+                  const SizedBox(width: SegSpace.s3),
+                  Expanded(
+                    child: Text(
+                      name(entry.step),
+                      style: SegText.label.copyWith(color: SegColors.ink),
+                    ),
+                  ),
+                  Text(switch (DateTime.tryParse(entry.day)) {
+                    final DateTime d => DateFormat.yMMMd(
+                      state.locale,
+                    ).format(d),
+                    null => entry.day,
+                  }, style: SegText.caption.copyWith(color: SegColors.inkSoft)),
+                ],
+              ),
+            ),
         ],
       ),
     );

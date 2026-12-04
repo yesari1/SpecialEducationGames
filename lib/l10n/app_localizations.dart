@@ -3048,6 +3048,72 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Breathe out'**
   String get parkBreatheOut;
+
+  /// Family progress report.
+  ///
+  /// In en, this message translates to:
+  /// **'Week'**
+  String get familyPeriodWeek;
+
+  /// Family progress report.
+  ///
+  /// In en, this message translates to:
+  /// **'Month'**
+  String get familyPeriodMonth;
+
+  /// Family progress report.
+  ///
+  /// In en, this message translates to:
+  /// **'Last 6 months'**
+  String get familyLast6Months;
+
+  /// Family progress report.
+  ///
+  /// In en, this message translates to:
+  /// **'{minutes} minutes in total'**
+  String familyTotalMinutes(int minutes);
+
+  /// Family progress report.
+  ///
+  /// In en, this message translates to:
+  /// **'Hint use'**
+  String get familyHintUse;
+
+  /// Family progress report.
+  ///
+  /// In en, this message translates to:
+  /// **'Answers given with a hint (%)'**
+  String get familyHintShare;
+
+  /// Family progress report.
+  ///
+  /// In en, this message translates to:
+  /// **'Needed hints {points} points less often than last week.'**
+  String familyHintDownWeek(int points);
+
+  /// Family progress report.
+  ///
+  /// In en, this message translates to:
+  /// **'Needed hints {points} points more often than last week.'**
+  String familyHintUpWeek(int points);
+
+  /// Family progress report.
+  ///
+  /// In en, this message translates to:
+  /// **'Needed hints {points} points less often than last month.'**
+  String familyHintDownMonth(int points);
+
+  /// Family progress report.
+  ///
+  /// In en, this message translates to:
+  /// **'Needed hints {points} points more often than last month.'**
+  String familyHintUpMonth(int points);
+
+  /// Family progress report.
+  ///
+  /// In en, this message translates to:
+  /// **'Step history'**
+  String get familyBasamakHistory;
 }
 
 class _AppLocalizationsDelegate

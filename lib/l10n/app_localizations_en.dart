@@ -1730,4 +1730,47 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get parkBreatheOut => 'Breathe out';
+
+  @override
+  String get familyPeriodWeek => 'Week';
+
+  @override
+  String get familyPeriodMonth => 'Month';
+
+  @override
+  String get familyLast6Months => 'Last 6 months';
+
+  @override
+  String familyTotalMinutes(int minutes) {
+    return '$minutes minutes in total';
+  }
+
+  @override
+  String get familyHintUse => 'Hint use';
+
+  @override
+  String get familyHintShare => 'Answers given with a hint (%)';
+
+  @override
+  String familyHintDownWeek(int points) {
+    return 'Needed hints $points points less often than last week.';
+  }
+
+  @override
+  String familyHintUpWeek(int points) {
+    return 'Needed hints $points points more often than last week.';
+  }
+
+  @override
+  String familyHintDownMonth(int points) {
+    return 'Needed hints $points points less often than last month.';
+  }
+
+  @override
+  String familyHintUpMonth(int points) {
+    return 'Needed hints $points points more often than last month.';
+  }
+
+  @override
+  String get familyBasamakHistory => 'Step history';
 }

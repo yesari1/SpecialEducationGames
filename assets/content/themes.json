@@ -173,8 +173,14 @@
       "deep": "#2F8585"
     },
     "hero": "school.ball",
-    "active": false,
+    "active": true,
     "games": [
+      "G02",
+      "G01",
+      "G14",
+      "G15",
+      "G17",
+      "G33",
       "G79"
     ]
   },

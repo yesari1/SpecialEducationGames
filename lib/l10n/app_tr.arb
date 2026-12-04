@@ -1066,5 +1066,56 @@
   "parkMyPuzzle": "Kendi Yapbozun",
   "parkPickPhoto": "Fotoğraf seç",
   "parkBreatheIn": "Nefes al",
-  "parkBreatheOut": "Nefes ver"
+  "parkBreatheOut": "Nefes ver",
+  "familyPeriodWeek": "Hafta",
+  "familyPeriodMonth": "Ay",
+  "familyLast6Months": "Son 6 ay",
+  "familyTotalMinutes": "Toplam {minutes} dakika",
+  "@familyTotalMinutes": {
+    "description": "Family progress report.",
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "familyHintUse": "İpucu kullanımı",
+  "familyHintShare": "İpucuyla verdiği cevaplar (%)",
+  "familyHintDownWeek": "Geçen haftaya göre {points} puan daha az ipucuna ihtiyaç duydu.",
+  "@familyHintDownWeek": {
+    "description": "Family progress report.",
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "familyHintUpWeek": "Geçen haftaya göre {points} puan daha çok ipucuna ihtiyaç duydu.",
+  "@familyHintUpWeek": {
+    "description": "Family progress report.",
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "familyHintDownMonth": "Geçen aya göre {points} puan daha az ipucuna ihtiyaç duydu.",
+  "@familyHintDownMonth": {
+    "description": "Family progress report.",
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "familyHintUpMonth": "Geçen aya göre {points} puan daha çok ipucuna ihtiyaç duydu.",
+  "@familyHintUpMonth": {
+    "description": "Family progress report.",
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "familyBasamakHistory": "Basamak geçmişi"
 }

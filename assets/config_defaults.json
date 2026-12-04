@@ -59,7 +59,10 @@
     "money_G96",
     "letters_G02",
     "letters_G99",
-    "letters_G100"
+    "letters_G100",
+    "school_G02",
+    "school_G01",
+    "school_G14"
   ],
   "disabledGames": [],
   "hiddenThemes": [],

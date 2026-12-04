@@ -1690,4 +1690,47 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get parkBreatheOut => 'Nefes ver';
+
+  @override
+  String get familyPeriodWeek => 'Hafta';
+
+  @override
+  String get familyPeriodMonth => 'Ay';
+
+  @override
+  String get familyLast6Months => 'Son 6 ay';
+
+  @override
+  String familyTotalMinutes(int minutes) {
+    return 'Toplam $minutes dakika';
+  }
+
+  @override
+  String get familyHintUse => 'İpucu kullanımı';
+
+  @override
+  String get familyHintShare => 'İpucuyla verdiği cevaplar (%)';
+
+  @override
+  String familyHintDownWeek(int points) {
+    return 'Geçen haftaya göre $points puan daha az ipucuna ihtiyaç duydu.';
+  }
+
+  @override
+  String familyHintUpWeek(int points) {
+    return 'Geçen haftaya göre $points puan daha çok ipucuna ihtiyaç duydu.';
+  }
+
+  @override
+  String familyHintDownMonth(int points) {
+    return 'Geçen aya göre $points puan daha az ipucuna ihtiyaç duydu.';
+  }
+
+  @override
+  String familyHintUpMonth(int points) {
+    return 'Geçen aya göre $points puan daha çok ipucuna ihtiyaç duydu.';
+  }
+
+  @override
+  String get familyBasamakHistory => 'Basamak geçmişi';
 }

@@ -215,6 +215,9 @@ class FamilyScreen extends StatefulWidget {
 class _FamilyScreenState extends State<FamilyScreen> {
   int tab = 0;
   int sectionPage = 0;
+
+  /// The report charts show the last 7 days, or with this the last 6 months.
+  bool _monthly = false;
   final PageController _sectionController = PageController();
   AppState get s => widget.state;
   AppLocalizations get l10n => scopedLocalizations(context, s.locale);
@@ -1448,19 +1451,50 @@ class _FamilyScreenState extends State<FamilyScreen> {
       ),
       _recentCard(),
       _premiumOnly(
-        Column(
-          crossAxisAlignment: CrossAxisAlignment.stretch,
-          children: [
-            WeeklyCharts(state: s, report: report),
-            const SizedBox(height: SegSpace.s5),
-            AttentionChart(state: s, report: report),
-            const SizedBox(height: SegSpace.s5),
-            SkillsCard(state: s, report: report),
-            const SizedBox(height: SegSpace.s5),
-            ItemInsights(state: s),
-            const SizedBox(height: SegSpace.s5),
-            _themeProgress(week),
-          ],
+        Builder(
+          builder: (context) {
+            final period = _monthly
+                ? LearningReport(s.trials, s.sessions, now, monthly: true)
+                : report;
+            return Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                SegmentedButton<bool>(
+                  key: const ValueKey('report-period'),
+                  showSelectedIcon: false,
+                  segments: [
+                    ButtonSegment(
+                      value: false,
+                      label: Text(l10n.familyPeriodWeek),
+                    ),
+                    ButtonSegment(
+                      value: true,
+                      label: Text(l10n.familyPeriodMonth),
+                    ),
+                  ],
+                  selected: {_monthly},
+                  onSelectionChanged: (value) =>
+                      setState(() => _monthly = value.first),
+                ),
+                const SizedBox(height: SegSpace.s4),
+                WeeklyCharts(state: s, report: period),
+                const SizedBox(height: SegSpace.s5),
+                HintChart(state: s, report: period),
+                const SizedBox(height: SegSpace.s5),
+                AttentionChart(state: s, report: period),
+                const SizedBox(height: SegSpace.s5),
+                SkillsCard(state: s, report: period),
+                const SizedBox(height: SegSpace.s5),
+                ItemInsights(state: s),
+                if (s.basamakHistory.isNotEmpty) ...[
+                  const SizedBox(height: SegSpace.s5),
+                  BasamakHistoryCard(state: s, name: _basamakName),
+                ],
+                const SizedBox(height: SegSpace.s5),
+                _themeProgress(period.trials),
+              ],
+            );
+          },
         ),
       ),
     ];

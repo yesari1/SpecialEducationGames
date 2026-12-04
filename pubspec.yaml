@@ -95,6 +95,29 @@ flutter:
     - assets/firebase/
     - assets/content/
     - assets/content/items/
+    - assets/audio/en/actions/
+    - assets/audio/en/answer/
+    - assets/audio/en/concepts/
+    - assets/audio/en/school/
+    - assets/audio/en/letters/
+    - assets/audio/en/money/
+    - assets/audio/tr/actions/
+    - assets/audio/tr/answer/
+    - assets/audio/tr/concepts/
+    - assets/audio/tr/school/
+    - assets/audio/tr/letters/
+    - assets/audio/tr/money/
+    - assets/images/actions/
+    - assets/images/answer/
+    - assets/images/concepts/
+    - assets/images/danger/
+    - assets/images/emoji/
+    - assets/images/gaze/
+    - assets/images/money/
+    - assets/images/room/
+    - assets/images/school/
+    - assets/images/seq/
+    - assets/images/shape3d/
     - assets/sfx/music/
     - assets/sfx/piano/
     - assets/coloring/
