@@ -130,8 +130,9 @@ void main() {
         // plus the Nov 2026 games: Colors +3, Shapes +2, Feelings +3,
         // Our Body +3; the Nov 2026 themes: Keeping Clean, Clothes, Kitchen,
         // Jobs, Nature (4 cards each), one card moved from Our Body to Clothes;
-        // Music (4 cards).
-        99,
+        // Music (4 cards); the Basamak update (Dec 2026): 64 new cards in old
+        // and new themes.
+        163,
       );
       for (var i = 0; i < 30; i++) {
         for (final theme in ['animals', 'produce', 'vehicles', 'numbers']) {
@@ -244,7 +245,12 @@ void main() {
         'kitchen_G02', 'kitchen_G65', 'kitchen_G66', //
         'jobs_G02', 'jobs_G68', 'jobs_G69', //
         'nature_G02', 'nature_G71', 'nature_G72', //
-        'music_G02', 'music_G74', 'music_G75',
+        'music_G02', 'music_G74', 'music_G75', //
+        'school_G02', 'school_G01', 'school_G14', //
+        'concepts_G02', 'concepts_G92', 'concepts_G93', //
+        'actions_G02', 'actions_G01', 'actions_G85', //
+        'money_G02', 'money_G95', 'money_G96', //
+        'letters_G02', 'letters_G99', 'letters_G100',
       });
       expect(repo.items.map((i) => i.id).toSet().length, repo.items.length);
       for (final theme in repo.themes) {

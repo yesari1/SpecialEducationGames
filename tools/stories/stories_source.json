@@ -360,5 +360,573 @@
       "tr": "Aferin sana! Ali'ye çok güzel yardım ettin.",
       "en": "Well done! You were a great help to Ali."
     }
+  },
+  {
+    "id": "toilet",
+    "title": {
+      "tr": "Tuvaleti kullanıyorum",
+      "en": "I use the toilet"
+    },
+    "pages": [
+      {
+        "tr": "Çişim geldi. Hemen tuvalete gidiyorum.",
+        "en": "I need to pee. I go to the toilet right away."
+      },
+      {
+        "tr": "Klozetin kapağını açıyorum ve oturuyorum.",
+        "en": "I lift the lid and sit on the toilet."
+      },
+      {
+        "tr": "İşim bitti. Şimdi ne yapıyorum?",
+        "en": "I'm done. What do I do now?",
+        "choices": [
+          {
+            "key": "flush",
+            "correct": true,
+            "result": {
+              "tr": "Evet, sifonu çekiyorum.",
+              "en": "Yes, I flush the toilet."
+            }
+          },
+          {
+            "key": "paper",
+            "result": {
+              "tr": "Tuvalet kâğıdıyla oynamayız. Sifonu çekeriz.",
+              "en": "We don't play with the toilet paper. We flush."
+            }
+          }
+        ]
+      },
+      {
+        "tr": "Şimdi lavaboya gidiyorum.",
+        "en": "Now I go to the sink."
+      },
+      {
+        "tr": "Ellerimi nasıl temizlerim?",
+        "en": "How do I clean my hands?",
+        "choices": [
+          {
+            "key": "soap",
+            "correct": true,
+            "result": {
+              "tr": "Evet, ellerimi sabunla yıkıyorum.",
+              "en": "Yes, I wash my hands with soap."
+            }
+          },
+          {
+            "key": "wipe",
+            "result": {
+              "tr": "Ellerimizi pantolona silmeyiz. Sabunla yıkarız.",
+              "en": "We don't wipe our hands on our trousers. We wash them with soap."
+            }
+          }
+        ]
+      },
+      {
+        "tr": "Ellerimi havluyla kuruladım. Ellerim tertemiz oldu!",
+        "en": "I dry my hands with the towel. They are nice and clean!"
+      }
+    ],
+    "praise": {
+      "tr": "Aferin sana! Tuvaleti kendin kullandın.",
+      "en": "Well done! You used the toilet all by yourself."
+    }
+  },
+  {
+    "id": "share",
+    "title": {
+      "tr": "Oyuncağımı paylaşıyorum",
+      "en": "I share my toy"
+    },
+    "pages": [
+      {
+        "tr": "Bloklarla oynuyorum. Çok eğlenceli!",
+        "en": "I'm playing with my blocks. It's so much fun!"
+      },
+      {
+        "tr": "Elif yanıma geldi. O da oynamak istiyor.",
+        "en": "Elif comes over. She wants to play too."
+      },
+      {
+        "tr": "Ne yapayım?",
+        "en": "What should I do?",
+        "choices": [
+          {
+            "key": "give",
+            "correct": true,
+            "result": {
+              "tr": "Evet, Elif’e de blok veriyorum.",
+              "en": "Yes, I give Elif some blocks too."
+            }
+          },
+          {
+            "key": "grab",
+            "result": {
+              "tr": "Hepsini kapmayız. Paylaşırsak ikimiz de oynarız.",
+              "en": "We don't grab them all. If we share, we can both play."
+            }
+          }
+        ]
+      },
+      {
+        "tr": "Birlikte kocaman bir kule yaptık.",
+        "en": "We built a big tower together."
+      },
+      {
+        "tr": "Eyvah, kule yıkıldı! Şimdi ne yapalım?",
+        "en": "Oh no, the tower fell down! What do we do now?",
+        "choices": [
+          {
+            "key": "build",
+            "correct": true,
+            "result": {
+              "tr": "Evet, gülüyoruz ve yeniden yapıyoruz.",
+              "en": "Yes, we laugh and build it again."
+            }
+          },
+          {
+            "key": "throw",
+            "result": {
+              "tr": "Blokları fırlatmayız. Yeniden yaparız.",
+              "en": "We don't throw the blocks. We build it again."
+            }
+          }
+        ]
+      },
+      {
+        "tr": "Paylaşınca oyun daha eğlenceli oluyor.",
+        "en": "Playing is more fun when we share."
+      }
+    ],
+    "praise": {
+      "tr": "Aferin sana! Paylaşmayı öğrendin.",
+      "en": "Well done! You learned to share."
+    }
+  },
+  {
+    "id": "newfood",
+    "title": {
+      "tr": "Yeni bir yemek deniyorum",
+      "en": "I try a new food"
+    },
+    "pages": [
+      {
+        "tr": "Akşam yemeği vakti. Masaya oturdum.",
+        "en": "It's dinner time. I sit down at the table."
+      },
+      {
+        "tr": "Tabağımda yeni bir yemek var: brokoli.",
+        "en": "There's a new food on my plate: broccoli."
+      },
+      {
+        "tr": "Ne yapayım?",
+        "en": "What should I do?",
+        "choices": [
+          {
+            "key": "bite",
+            "correct": true,
+            "result": {
+              "tr": "Evet, küçük bir parça alıp tadına bakıyorum.",
+              "en": "Yes, I take a tiny piece and taste it."
+            }
+          },
+          {
+            "key": "throw",
+            "result": {
+              "tr": "Yemeği yere atmayız. Küçük bir parça deneriz.",
+              "en": "We don't throw food on the floor. We try a tiny piece."
+            }
+          }
+        ]
+      },
+      {
+        "tr": "Önce kokladım, sonra tadına baktım.",
+        "en": "First I smell it, then I taste it."
+      },
+      {
+        "tr": "Pek sevmedim. Ne derim?",
+        "en": "I don't really like it. What do I say?",
+        "choices": [
+          {
+            "key": "polite",
+            "correct": true,
+            "result": {
+              "tr": "Evet, \"Hayır, teşekkür ederim.\" diyorum.",
+              "en": "Yes, I say, \"No, thank you.\""
+            }
+          },
+          {
+            "key": "scream",
+            "result": {
+              "tr": "Bağırmayız. \"Hayır, teşekkür ederim.\" deriz.",
+              "en": "We don't scream. We say, \"No, thank you.\""
+            }
+          }
+        ]
+      },
+      {
+        "tr": "Yeni bir şey denedim. Belki bir dahakine severim!",
+        "en": "I tried something new. Maybe I will like it next time!"
+      }
+    ],
+    "praise": {
+      "tr": "Aferin sana! Yeni bir tat denedin.",
+      "en": "Well done! You tried a new taste."
+    }
+  },
+  {
+    "id": "barber",
+    "title": {
+      "tr": "Berbere gidiyorum",
+      "en": "I get a haircut"
+    },
+    "pages": [
+      {
+        "tr": "Saçlarım uzadı. Annemle saçımı kestirmeye gidiyoruz.",
+        "en": "My hair has grown long. Mum and I go to get a haircut."
+      },
+      {
+        "tr": "Büyük koltuğa oturdum. Üstüme bir önlük taktılar.",
+        "en": "I sit in the big chair. They put a cape on me."
+      },
+      {
+        "tr": "Makas çıt çıt ses çıkarıyor. Ne yaparım?",
+        "en": "The scissors go snip, snip. What do I do?",
+        "choices": [
+          {
+            "key": "still",
+            "correct": true,
+            "result": {
+              "tr": "Evet, kıpırdamadan oturuyorum.",
+              "en": "Yes, I sit nice and still."
+            }
+          },
+          {
+            "key": "run",
+            "result": {
+              "tr": "Koltuktan inip koşmayız. Kıpırdamadan otururuz.",
+              "en": "We don't jump down and run. We sit still."
+            }
+          }
+        ]
+      },
+      {
+        "tr": "Makine vızz diye ses çıkarıyor. Biraz gıdıklıyor ama acıtmıyor.",
+        "en": "The clippers go buzz. It tickles a little, but it doesn't hurt."
+      },
+      {
+        "tr": "Saçım kesildi. Aynaya bakıyorum. Nasıl hissediyorum?",
+        "en": "My haircut is done. I look in the mirror. How do I feel?",
+        "choices": [
+          {
+            "key": "happy",
+            "correct": true,
+            "result": {
+              "tr": "Evet, çok mutluyum. Saçım ne güzel oldu!",
+              "en": "Yes, I feel very happy. My hair looks great!"
+            }
+          },
+          {
+            "key": "sad",
+            "result": {
+              "tr": "Bak, gülümsüyorum. Saçım ne güzel oldu!",
+              "en": "Look, I'm smiling. My hair looks great!"
+            }
+          }
+        ]
+      },
+      {
+        "tr": "\"Teşekkür ederim!\" dedim ve eve döndük.",
+        "en": "I said, \"Thank you!\" and we went home."
+      }
+    ],
+    "praise": {
+      "tr": "Aferin sana! Çok sakin oturdun.",
+      "en": "Well done! You sat so calmly."
+    }
+  },
+  {
+    "id": "school",
+    "title": {
+      "tr": "Okula gidiyorum",
+      "en": "I go to school"
+    },
+    "pages": [
+      {
+        "tr": "Günaydın! Bugün okula gidiyorum.",
+        "en": "Good morning! Today I'm going to school."
+      },
+      {
+        "tr": "Çantamı sırtıma taktım. Annemle okula yürüyoruz.",
+        "en": "I put on my backpack. Mum and I walk to school."
+      },
+      {
+        "tr": "Okulun kapısına geldik. Ne yaparım?",
+        "en": "We're at the school door. What do I do?",
+        "choices": [
+          {
+            "key": "wave",
+            "correct": true,
+            "result": {
+              "tr": "Evet, anneme sarılıp el sallıyorum. Annem beni sonra alacak.",
+              "en": "Yes, I hug Mum and wave goodbye. She will pick me up later."
+            }
+          },
+          {
+            "key": "cry",
+            "result": {
+              "tr": "Yere yatıp ağlamayız. Annem beni sonra alacak.",
+              "en": "We don't lie on the floor and cry. Mum will pick me up later."
+            }
+          }
+        ]
+      },
+      {
+        "tr": "Öğretmenim beni gülümseyerek karşıladı.",
+        "en": "My teacher welcomes me with a big smile."
+      },
+      {
+        "tr": "Arkadaşlarım oyun oynuyor. Ne yaparım?",
+        "en": "My friends are playing. What do I do?",
+        "choices": [
+          {
+            "key": "join",
+            "correct": true,
+            "result": {
+              "tr": "Evet, \"Ben de oynayabilir miyim?\" diyorum.",
+              "en": "Yes, I ask, \"Can I play too?\""
+            }
+          },
+          {
+            "key": "knock",
+            "result": {
+              "tr": "Oyunlarını bozmayız. \"Ben de oynayabilir miyim?\" deriz.",
+              "en": "We don't knock over their game. We ask, \"Can I play too?\""
+            }
+          }
+        ]
+      },
+      {
+        "tr": "Okulda çok eğlendim. Annem beni almaya geldi!",
+        "en": "I had lots of fun at school. Mum came to pick me up!"
+      }
+    ],
+    "praise": {
+      "tr": "Aferin sana! Okul gününü çok güzel geçirdin.",
+      "en": "Well done! You had a great day at school."
+    }
+  },
+  {
+    "id": "hand",
+    "title": {
+      "tr": "Konuşmak için elimi kaldırırım",
+      "en": "I raise my hand to talk"
+    },
+    "pages": [
+      {
+        "tr": "Sınıftayız. Öğretmenim bize hikâye okuyor.",
+        "en": "We're in class. My teacher is reading us a story."
+      },
+      {
+        "tr": "Benim de söylemek istediğim bir şey var.",
+        "en": "I have something I want to say too."
+      },
+      {
+        "tr": "Ne yaparım?",
+        "en": "What do I do?",
+        "choices": [
+          {
+            "key": "raise",
+            "correct": true,
+            "result": {
+              "tr": "Evet, sessizce elimi kaldırıyorum.",
+              "en": "Yes, I quietly raise my hand."
+            }
+          },
+          {
+            "key": "shout",
+            "result": {
+              "tr": "Bağırmayız. Elimizi kaldırırız.",
+              "en": "We don't shout. We raise our hand."
+            }
+          }
+        ]
+      },
+      {
+        "tr": "Öğretmenim beni gördü. \"Söyle bakalım.\" dedi.",
+        "en": "My teacher sees me. She says, \"Go ahead.\""
+      },
+      {
+        "tr": "Şimdi arkadaşım konuşuyor. Ne yaparım?",
+        "en": "Now my friend is talking. What do I do?",
+        "choices": [
+          {
+            "key": "listen",
+            "correct": true,
+            "result": {
+              "tr": "Evet, sessizce dinliyorum.",
+              "en": "Yes, I listen quietly."
+            }
+          },
+          {
+            "key": "interrupt",
+            "result": {
+              "tr": "Arkadaşımızın sözünü kesmeyiz. Sessizce dinleriz.",
+              "en": "We don't talk over our friend. We listen quietly."
+            }
+          }
+        ]
+      },
+      {
+        "tr": "Sıramı bekledim. Herkes beni dinledi.",
+        "en": "I waited my turn, and everyone listened to me."
+      }
+    ],
+    "praise": {
+      "tr": "Aferin sana! Sıranı güzelce bekledin.",
+      "en": "Well done! You waited for your turn so nicely."
+    }
+  },
+  {
+    "id": "seatbelt",
+    "title": {
+      "tr": "Arabada kemerimi takarım",
+      "en": "I wear my seat belt in the car"
+    },
+    "pages": [
+      {
+        "tr": "Annemle arabayla gezmeye gidiyoruz.",
+        "en": "Mum and I are going for a ride in the car."
+      },
+      {
+        "tr": "Arkadaki çocuk koltuğuma oturdum.",
+        "en": "I sit in my car seat in the back."
+      },
+      {
+        "tr": "Araba yola çıkmadan ne yaparım?",
+        "en": "Before the car goes, what do I do?",
+        "choices": [
+          {
+            "key": "buckle",
+            "correct": true,
+            "result": {
+              "tr": "Evet, kemerimi takıyorum. Klik!",
+              "en": "Yes, I buckle my seat belt. Click!"
+            }
+          },
+          {
+            "key": "stand",
+            "result": {
+              "tr": "Arabada ayağa kalkmayız. Kemerimizi takarız.",
+              "en": "We don't stand up in the car. We buckle our seat belt."
+            }
+          }
+        ]
+      },
+      {
+        "tr": "Annem de kemerini taktı. Hadi yola çıkalım!",
+        "en": "Mum buckles her seat belt too. Off we go!"
+      },
+      {
+        "tr": "Yol uzun sürüyor, biraz sıkıldım. Ne yaparım?",
+        "en": "The ride is long and I feel a bit bored. What do I do?",
+        "choices": [
+          {
+            "key": "book",
+            "correct": true,
+            "result": {
+              "tr": "Evet, kitabıma bakıyorum.",
+              "en": "Yes, I look at my book."
+            }
+          },
+          {
+            "key": "unbuckle",
+            "result": {
+              "tr": "Kemerimizi asla çıkarmayız. Kitaba bakabiliriz.",
+              "en": "We never take off our seat belt. We can look at a book."
+            }
+          }
+        ]
+      },
+      {
+        "tr": "Geldik! Araba durunca kemerimi çıkardım.",
+        "en": "We're here! The car stops, and I take off my seat belt."
+      }
+    ],
+    "praise": {
+      "tr": "Aferin sana! Yolda hep kemerin takılıydı.",
+      "en": "Well done! You kept your seat belt on the whole way."
+    }
+  },
+  {
+    "id": "market",
+    "title": {
+      "tr": "Markette sakin kalırım",
+      "en": "I stay calm at the supermarket"
+    },
+    "pages": [
+      {
+        "tr": "Annemle markete gidiyoruz.",
+        "en": "Mum and I go to the supermarket."
+      },
+      {
+        "tr": "Arabayı birlikte itiyoruz. Annem listeye bakıyor.",
+        "en": "We push the trolley together. Mum looks at her list."
+      },
+      {
+        "tr": "Rafta şeker gördüm. Çok istiyorum! Ne yaparım?",
+        "en": "I see sweets on the shelf. I really want some! What do I do?",
+        "choices": [
+          {
+            "key": "ask",
+            "correct": true,
+            "result": {
+              "tr": "Evet, anneme sakince soruyorum.",
+              "en": "Yes, I ask Mum calmly."
+            }
+          },
+          {
+            "key": "tantrum",
+            "result": {
+              "tr": "Yere yatıp bağırmayız. Anneme sakince sorarız.",
+              "en": "We don't lie on the floor and scream. We ask Mum calmly."
+            }
+          }
+        ]
+      },
+      {
+        "tr": "Annem \"Bugün değil.\" dedi. Derin bir nefes aldım.",
+        "en": "Mum says, \"Not today.\" I take a deep breath."
+      },
+      {
+        "tr": "Anneme nasıl yardım ederim?",
+        "en": "How can I help Mum?",
+        "choices": [
+          {
+            "key": "help",
+            "correct": true,
+            "result": {
+              "tr": "Evet, elmaları arabaya koyuyorum.",
+              "en": "Yes, I put the apples in the trolley."
+            }
+          },
+          {
+            "key": "runaway",
+            "result": {
+              "tr": "Annemizden uzaklaşmayız. Ona yardım ederiz.",
+              "en": "We don't run away from Mum. We help her."
+            }
+          }
+        ]
+      },
+      {
+        "tr": "Kasada sıramızı bekledik ve eve döndük.",
+        "en": "We waited our turn at the checkout and went home."
+      }
+    ],
+    "praise": {
+      "tr": "Aferin sana! Markette çok sakin kaldın.",
+      "en": "Well done! You stayed so calm at the supermarket."
+    }
   }
 ]

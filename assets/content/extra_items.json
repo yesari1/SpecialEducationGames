@@ -3730,8 +3730,8 @@
     "theme": "extra",
     "tier": "easy",
     "name": {
-      "tr": "",
-      "en": ""
+      "tr": "Mutlu",
+      "en": "Happy"
     },
     "images": [
       "assets/images/emoji/happy.webp"
@@ -3747,8 +3747,8 @@
     "theme": "extra",
     "tier": "easy",
     "name": {
-      "tr": "",
-      "en": ""
+      "tr": "Üzgün",
+      "en": "Sad"
     },
     "images": [
       "assets/images/emoji/sad.webp"
@@ -3764,8 +3764,8 @@
     "theme": "extra",
     "tier": "easy",
     "name": {
-      "tr": "",
-      "en": ""
+      "tr": "Kızgın",
+      "en": "Angry"
     },
     "images": [
       "assets/images/emoji/angry.webp"
@@ -3781,8 +3781,8 @@
     "theme": "extra",
     "tier": "easy",
     "name": {
-      "tr": "",
-      "en": ""
+      "tr": "Korkmuş",
+      "en": "Scared"
     },
     "images": [
       "assets/images/emoji/scared.webp"
@@ -3798,8 +3798,8 @@
     "theme": "extra",
     "tier": "easy",
     "name": {
-      "tr": "",
-      "en": ""
+      "tr": "Şaşkın",
+      "en": "Surprised"
     },
     "images": [
       "assets/images/emoji/surprised.webp"
@@ -3815,8 +3815,8 @@
     "theme": "extra",
     "tier": "easy",
     "name": {
-      "tr": "",
-      "en": ""
+      "tr": "Uykulu",
+      "en": "Sleepy"
     },
     "images": [
       "assets/images/emoji/sleepy.webp"
@@ -3832,8 +3832,8 @@
     "theme": "extra",
     "tier": "easy",
     "name": {
-      "tr": "",
-      "en": ""
+      "tr": "Gülen",
+      "en": "Laughing"
     },
     "images": [
       "assets/images/emoji/laughing.webp"
@@ -3849,8 +3849,8 @@
     "theme": "extra",
     "tier": "easy",
     "name": {
-      "tr": "",
-      "en": ""
+      "tr": "Sakin",
+      "en": "Calm"
     },
     "images": [
       "assets/images/emoji/calm.webp"
@@ -3968,8 +3968,8 @@
     "theme": "extra",
     "tier": "easy",
     "name": {
-      "tr": "",
-      "en": ""
+      "tr": "Kek malzemeleri",
+      "en": "Cake ingredients"
     },
     "images": [
       "assets/images/seq/cake_1.webp"
@@ -3982,8 +3982,8 @@
     "theme": "extra",
     "tier": "easy",
     "name": {
-      "tr": "",
-      "en": ""
+      "tr": "Fırındaki kek",
+      "en": "Cake in the oven"
     },
     "images": [
       "assets/images/seq/cake_3.webp"
@@ -3996,8 +3996,8 @@
     "theme": "extra",
     "tier": "easy",
     "name": {
-      "tr": "",
-      "en": ""
+      "tr": "Kek",
+      "en": "Cake"
     },
     "images": [
       "assets/images/seq/cake_4.webp"
@@ -4010,8 +4010,8 @@
     "theme": "extra",
     "tier": "easy",
     "name": {
-      "tr": "",
-      "en": ""
+      "tr": "Tabağı yıkıyoruz",
+      "en": "Washing the plate"
     },
     "images": [
       "assets/images/seq/plate_2.webp"
@@ -4024,8 +4024,8 @@
     "theme": "extra",
     "tier": "easy",
     "name": {
-      "tr": "",
-      "en": ""
+      "tr": "Ekmek",
+      "en": "Bread"
     },
     "images": [
       "assets/images/seq/sandwich_1.webp"
@@ -4038,8 +4038,8 @@
     "theme": "extra",
     "tier": "easy",
     "name": {
-      "tr": "",
-      "en": ""
+      "tr": "Domatesli ekmek",
+      "en": "Bread with tomato"
     },
     "images": [
       "assets/images/seq/sandwich_2.webp"
@@ -4052,8 +4052,8 @@
     "theme": "extra",
     "tier": "easy",
     "name": {
-      "tr": "",
-      "en": ""
+      "tr": "Sandviç",
+      "en": "Sandwich"
     },
     "images": [
       "assets/images/seq/sandwich_3.webp"
@@ -4066,8 +4066,8 @@
     "theme": "extra",
     "tier": "easy",
     "name": {
-      "tr": "",
-      "en": ""
+      "tr": "Yumurta",
+      "en": "Egg"
     },
     "images": [
       "assets/images/seq/egg_1.webp"
@@ -4080,8 +4080,8 @@
     "theme": "extra",
     "tier": "easy",
     "name": {
-      "tr": "",
-      "en": ""
+      "tr": "Civciv",
+      "en": "Chick"
     },
     "images": [
       "assets/images/seq/egg_2.webp"
@@ -4094,8 +4094,8 @@
     "theme": "extra",
     "tier": "easy",
     "name": {
-      "tr": "",
-      "en": ""
+      "tr": "Tavuk",
+      "en": "Hen"
     },
     "images": [
       "assets/images/seq/egg_3.webp"
@@ -4108,8 +4108,8 @@
     "theme": "extra",
     "tier": "easy",
     "name": {
-      "tr": "",
-      "en": ""
+      "tr": "Tırtıl",
+      "en": "Caterpillar"
     },
     "images": [
       "assets/images/seq/butterfly_1.webp"
@@ -4122,8 +4122,8 @@
     "theme": "extra",
     "tier": "easy",
     "name": {
-      "tr": "",
-      "en": ""
+      "tr": "Koza",
+      "en": "Cocoon"
     },
     "images": [
       "assets/images/seq/butterfly_2.webp"
@@ -4136,8 +4136,8 @@
     "theme": "extra",
     "tier": "easy",
     "name": {
-      "tr": "",
-      "en": ""
+      "tr": "Kelebek",
+      "en": "Butterfly"
     },
     "images": [
       "assets/images/seq/butterfly_3.webp"
@@ -4150,8 +4150,8 @@
     "theme": "extra",
     "tier": "easy",
     "name": {
-      "tr": "",
-      "en": ""
+      "tr": "Tohum",
+      "en": "Seed"
     },
     "images": [
       "assets/images/play/grow_1.webp"
@@ -4164,8 +4164,8 @@
     "theme": "extra",
     "tier": "easy",
     "name": {
-      "tr": "",
-      "en": ""
+      "tr": "Filiz",
+      "en": "Shoot"
     },
     "images": [
       "assets/images/play/grow_2.webp"
@@ -4178,8 +4178,8 @@
     "theme": "extra",
     "tier": "easy",
     "name": {
-      "tr": "",
-      "en": ""
+      "tr": "Pantolon",
+      "en": "Trousers"
     },
     "images": [
       "assets/images/wear/boy_winter_2.webp"
@@ -4192,8 +4192,8 @@
     "theme": "extra",
     "tier": "easy",
     "name": {
-      "tr": "",
-      "en": ""
+      "tr": "Mont",
+      "en": "Coat"
     },
     "images": [
       "assets/images/wear/boy_winter_3.webp"
@@ -4206,8 +4206,8 @@
     "theme": "extra",
     "tier": "easy",
     "name": {
-      "tr": "",
-      "en": ""
+      "tr": "Şort",
+      "en": "Shorts"
     },
     "images": [
       "assets/images/wear/boy_park_2.webp"
@@ -4220,8 +4220,8 @@
     "theme": "extra",
     "tier": "easy",
     "name": {
-      "tr": "",
-      "en": ""
+      "tr": "Çorap",
+      "en": "Socks"
     },
     "images": [
       "assets/images/wear/boy_park_3.webp"
@@ -4234,8 +4234,8 @@
     "theme": "extra",
     "tier": "easy",
     "name": {
-      "tr": "",
-      "en": ""
+      "tr": "Ayakkabı",
+      "en": "Shoes"
     },
     "images": [
       "assets/images/wear/boy_park_4.webp"
@@ -4248,8 +4248,8 @@
     "theme": "extra",
     "tier": "easy",
     "name": {
-      "tr": "",
-      "en": ""
+      "tr": "Tişört",
+      "en": "T-shirt"
     },
     "images": [
       "assets/images/wear/boy_rain_1.webp"
@@ -4262,8 +4262,8 @@
     "theme": "extra",
     "tier": "easy",
     "name": {
-      "tr": "",
-      "en": ""
+      "tr": "Yağmurluk",
+      "en": "Raincoat"
     },
     "images": [
       "assets/images/wear/boy_rain_2.webp"
@@ -4276,8 +4276,8 @@
     "theme": "extra",
     "tier": "easy",
     "name": {
-      "tr": "",
-      "en": ""
+      "tr": "Pijama",
+      "en": "Pyjamas"
     },
     "images": [
       "assets/images/wear/boy_sleep_2.webp"
@@ -4290,8 +4290,8 @@
     "theme": "extra",
     "tier": "easy",
     "name": {
-      "tr": "",
-      "en": ""
+      "tr": "Terlik",
+      "en": "Slippers"
     },
     "images": [
       "assets/images/wear/boy_sleep_3.webp"
@@ -4304,8 +4304,8 @@
     "theme": "extra",
     "tier": "easy",
     "name": {
-      "tr": "",
-      "en": ""
+      "tr": "Eşofman",
+      "en": "Tracksuit"
     },
     "images": [
       "assets/images/wear/boy_sport_2.webp"
@@ -4318,8 +4318,8 @@
     "theme": "extra",
     "tier": "easy",
     "name": {
-      "tr": "",
-      "en": ""
+      "tr": "Ayakkabı",
+      "en": "Shoes"
     },
     "images": [
       "assets/images/wear/boy_sport_3.webp"
@@ -4332,8 +4332,8 @@
     "theme": "extra",
     "tier": "easy",
     "name": {
-      "tr": "",
-      "en": ""
+      "tr": "Pantolon",
+      "en": "Trousers"
     },
     "images": [
       "assets/images/wear/girl_winter_2.webp"
@@ -4346,8 +4346,8 @@
     "theme": "extra",
     "tier": "easy",
     "name": {
-      "tr": "",
-      "en": ""
+      "tr": "Mont",
+      "en": "Coat"
     },
     "images": [
       "assets/images/wear/girl_winter_3.webp"
@@ -4360,8 +4360,8 @@
     "theme": "extra",
     "tier": "easy",
     "name": {
-      "tr": "",
-      "en": ""
+      "tr": "Çorap",
+      "en": "Socks"
     },
     "images": [
       "assets/images/wear/girl_park_2.webp"
@@ -4374,8 +4374,8 @@
     "theme": "extra",
     "tier": "easy",
     "name": {
-      "tr": "",
-      "en": ""
+      "tr": "Ayakkabı",
+      "en": "Shoes"
     },
     "images": [
       "assets/images/wear/girl_park_3.webp"
@@ -4388,8 +4388,8 @@
     "theme": "extra",
     "tier": "easy",
     "name": {
-      "tr": "",
-      "en": ""
+      "tr": "Şapka",
+      "en": "Hat"
     },
     "images": [
       "assets/images/wear/girl_park_4.webp"
@@ -4402,8 +4402,8 @@
     "theme": "extra",
     "tier": "easy",
     "name": {
-      "tr": "",
-      "en": ""
+      "tr": "Tişört",
+      "en": "T-shirt"
     },
     "images": [
       "assets/images/wear/girl_rain_1.webp"
@@ -4416,8 +4416,8 @@
     "theme": "extra",
     "tier": "easy",
     "name": {
-      "tr": "",
-      "en": ""
+      "tr": "Yağmurluk",
+      "en": "Raincoat"
     },
     "images": [
       "assets/images/wear/girl_rain_2.webp"
@@ -4430,8 +4430,8 @@
     "theme": "extra",
     "tier": "easy",
     "name": {
-      "tr": "",
-      "en": ""
+      "tr": "Pijama",
+      "en": "Pyjamas"
     },
     "images": [
       "assets/images/wear/girl_sleep_2.webp"
@@ -4444,8 +4444,8 @@
     "theme": "extra",
     "tier": "easy",
     "name": {
-      "tr": "",
-      "en": ""
+      "tr": "Terlik",
+      "en": "Slippers"
     },
     "images": [
       "assets/images/wear/girl_sleep_3.webp"

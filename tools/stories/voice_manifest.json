@@ -265,6 +265,215 @@
       "use_speaker_boost": true
     }
   },
+  "assets/audio/en/stories/barber/p1.mp3": {
+    "bytes": 25539,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:42:01.048377+00:00",
+    "sha256": "e4c784228afe9d1b15490f7a780843199ba97ea3cd4ca4919dc80ddf5d8dc2f9",
+    "text": "My hair has grown long. Mum and I go to get a haircut.",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/barber/p2.mp3": {
+    "bytes": 22195,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:42:03.572093+00:00",
+    "sha256": "322ac76bea7c716433cf574bb674f834bc76ed50da225c337cf408cd005ed408",
+    "text": "I sit in the big chair. They put a cape on me.",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/barber/p3.mp3": {
+    "bytes": 16553,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:42:07.755024+00:00",
+    "sha256": "b76a02fd16e48e999a46bf525be08868704c3e9272e4a669109a7690c888ff81",
+    "text": "The scissors go snip, snip. What do I do?",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/barber/p3_run.mp3": {
+    "bytes": 19479,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:42:12.780524+00:00",
+    "sha256": "af394684c1b495c634ce13f1f868a28c5aeb2174926db5b4b4fb1d775e0e56b1",
+    "text": "We don't jump down and run. We sit still.",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/barber/p3_still.mp3": {
+    "bytes": 14672,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:42:10.020549+00:00",
+    "sha256": "a23388ecabfdded0ea8892cdba2c5987e246fe2ed1e1bf26bc27a2bdbae3e057",
+    "text": "Yes, I sit nice and still.",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/barber/p4.mp3": {
+    "bytes": 29510,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:42:15.839438+00:00",
+    "sha256": "0d3ae209796904ee242986f0ee8cafba376d64b8feb4eb2d0759298627386257",
+    "text": "The clippers go buzz. It tickles a little, but it doesn't hurt.",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/barber/p5.mp3": {
+    "bytes": 30137,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:42:18.806926+00:00",
+    "sha256": "b7f70ae2a5b4607016d7d5496d38d0d950a21088560331b9d5b3af9538210382",
+    "text": "My haircut is done. I look in the mirror. How do I feel?",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/barber/p5_happy.mp3": {
+    "bytes": 24076,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:42:29.897713+00:00",
+    "sha256": "2b51a8da05dce0349f7cfe73a12080834fa3aaac60b0e6937f5cbc623fd22740",
+    "text": "Yes, I feel very happy. My hair looks great!",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/barber/p5_sad.mp3": {
+    "bytes": 21359,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:42:32.261358+00:00",
+    "sha256": "85068496685347a35fce8aa45c20cf7594a90a72040901731f9f29484f86b3f0",
+    "text": "Look, I'm smiling. My hair looks great!",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/barber/p6.mp3": {
+    "bytes": 21359,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:42:34.654172+00:00",
+    "sha256": "97d34e6d6d7e6b60721035b1f317f159b41deeba8f9eaa06cf8f560c8e8fa3cd",
+    "text": "I said, \"Thank you!\" and we went home.",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/barber/praise.mp3": {
+    "bytes": 18434,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:42:36.917744+00:00",
+    "sha256": "31ea0d54c7f6a25752ceccc6daf1d90d2f914d16dbd4ad615cf534660a150017",
+    "text": "Well done! You sat so calmly.",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
   "assets/audio/en/stories/doctor/p1.mp3": {
     "bytes": 24076,
     "language": "en",
@@ -569,6 +778,1260 @@
       "use_speaker_boost": true
     }
   },
+  "assets/audio/en/stories/hand/p1.mp3": {
+    "bytes": 23449,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:43:05.340925+00:00",
+    "sha256": "e66169dcd5993e066572eb305b2d6c3c3863a5fc46a3695696672831dc42b81b",
+    "text": "We're in class. My teacher is reading us a story.",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/hand/p2.mp3": {
+    "bytes": 18016,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:43:07.467114+00:00",
+    "sha256": "a4a1e10084bb3804edc9ce9c3e668862688f564e7c1e7899a35a938036f1ead7",
+    "text": "I have something I want to say too.",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/hand/p3.mp3": {
+    "bytes": 8194,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:43:09.181436+00:00",
+    "sha256": "22a661db5c0c38bd934dd900a62355ac905edc4c524ed1d40ff9c5e26b2ec4e0",
+    "text": "What do I do?",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/hand/p3_raise.mp3": {
+    "bytes": 16135,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:43:11.346699+00:00",
+    "sha256": "23fa21da8091e01ab56c01a14a7339aa82005275a28bb6a9d10d50392e7d29ad",
+    "text": "Yes, I quietly raise my hand.",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/hand/p3_shout.mp3": {
+    "bytes": 17807,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:43:13.470089+00:00",
+    "sha256": "2ffd2683f05d47038e626ba5df94110e94981497e8e4383b4cf7c3ad44f34d36",
+    "text": "We don't shout. We raise our hand.",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/hand/p4.mp3": {
+    "bytes": 18852,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:43:15.776670+00:00",
+    "sha256": "12cb4e0de6823112c7c6fdfe4fb8e7989e426b275de9ff3353075aef15e6af9b",
+    "text": "My teacher sees me. She says, \"Go ahead.\"",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/hand/p5.mp3": {
+    "bytes": 19479,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:43:18.036748+00:00",
+    "sha256": "a4e192d859bfb32931faeeba1f3e4ff085afafbda91c272013a8da1b9bbe2210",
+    "text": "Now my friend is talking. What do I do?",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/hand/p5_interrupt.mp3": {
+    "bytes": 23240,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:43:22.693971+00:00",
+    "sha256": "67d4db1f3e11248de3cb3edb3d9c9ba9e08579644c3cb6d6736d941b2a8267c9",
+    "text": "We don't talk over our friend. We listen quietly.",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/hand/p5_listen.mp3": {
+    "bytes": 14045,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:43:20.006211+00:00",
+    "sha256": "3f4f0c83628eb55019ff779bc9db93728a028e9e2e08d4b556ce813962b3dc6f",
+    "text": "Yes, I listen quietly.",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/hand/p6.mp3": {
+    "bytes": 22613,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:43:25.011607+00:00",
+    "sha256": "1f52f05d429d48e23851256d34e0228eda63e1089006c27a134b5c9ab930ca59",
+    "text": "I waited my turn, and everyone listened to me.",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/hand/praise.mp3": {
+    "bytes": 22613,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:43:27.271674+00:00",
+    "sha256": "125b7fd329df78eb6bf8b74ffc314c907c692e387eec23f4683995ff1e619550",
+    "text": "Well done! You waited for your turn so nicely.",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/market/p1.mp3": {
+    "bytes": 15090,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:43:55.259061+00:00",
+    "sha256": "f95db5e8d5fd90e6aaf52de4013b15a307f71ef8a198b550bfdad49c79ebc927",
+    "text": "Mum and I go to the supermarket.",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/market/p2.mp3": {
+    "bytes": 24285,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:43:57.513510+00:00",
+    "sha256": "0904af4b030f5fe6b470bc9d9dfe79bfd2598a184c86cf26cdd506b2b24aef91",
+    "text": "We push the trolley together. Mum looks at her list.",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/market/p3.mp3": {
+    "bytes": 30555,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:44:00.222065+00:00",
+    "sha256": "371994491d2a74aa6dfea096bd634968414e34573576456c12a753a675b3c19e",
+    "text": "I see sweets on the shelf. I really want some! What do I do?",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/market/p3_ask.mp3": {
+    "bytes": 15090,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:44:02.262762+00:00",
+    "sha256": "071cb355acf68626748cf56efb7a3d911b694d30fbad876bd25aee000cd29ea2",
+    "text": "Yes, I ask Mum calmly.",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/market/p3_tantrum.mp3": {
+    "bytes": 28465,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:44:04.659594+00:00",
+    "sha256": "319ccfc2cd2424d7a930fa3061fe7b8ebda6570a3511c9fad065a20bae17eaa5",
+    "text": "We don't lie on the floor and scream. We ask Mum calmly.",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/market/p4.mp3": {
+    "bytes": 29928,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:44:07.147398+00:00",
+    "sha256": "7cd5308e572b6eb4129c63fbe48db842c699f67ee9d4fdc128fdc63ed2b1b6c1",
+    "text": "Mum says, \"Not today.\" I take a deep breath.",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/market/p5.mp3": {
+    "bytes": 10701,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:44:08.878562+00:00",
+    "sha256": "4c2f2d0115900c36f578c57448493d41930af1caa5a5522352876066e385323a",
+    "text": "How can I help Mum?",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/market/p5_help.mp3": {
+    "bytes": 19061,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:44:11.026298+00:00",
+    "sha256": "84a217b6eee4761116327324338b5e1e861a0f6aed1c478921d9f4307d3dafb6",
+    "text": "Yes, I put the apples in the trolley.",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/market/p5_runaway.mp3": {
+    "bytes": 19688,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:44:13.203720+00:00",
+    "sha256": "6b6e40a951e492e0cc3b2999e3856a4937424d52ce527c23b0998ae96652f6e5",
+    "text": "We don't run away from Mum. We help her.",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/market/p6.mp3": {
+    "bytes": 22613,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:44:15.422470+00:00",
+    "sha256": "ace943904f01e83912d6b8c248405d84dec34177b311ce4c2a3fe77512217bee",
+    "text": "We waited our turn at the checkout and went home.",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/market/praise.mp3": {
+    "bytes": 25539,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:44:17.514311+00:00",
+    "sha256": "0f6aae6061d904d0e8a7477435dd500031bb1b68acc4e878c0fb59a337545e5b",
+    "text": "Well done! You stayed so calm at the supermarket.",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/newfood/p1.mp3": {
+    "bytes": 19897,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:41:34.837482+00:00",
+    "sha256": "ce678f768a78d1643b4a7630e25129e3ff26c72070d4072f13fcaf9cf28abeaa",
+    "text": "It's dinner time. I sit down at the table.",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/newfood/p2.mp3": {
+    "bytes": 19479,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:41:37.005335+00:00",
+    "sha256": "b886673692e81a140a09602d5580b8ddca49d46c2d0329ac62d219eb04ca454c",
+    "text": "There's a new food on my plate: broccoli.",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/newfood/p3.mp3": {
+    "bytes": 8821,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:41:38.696876+00:00",
+    "sha256": "1663e54bfc26464c53bf7cbc2230e225ec4ae94e762fca9b24085e95a02d994e",
+    "text": "What should I do?",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/newfood/p3_bite.mp3": {
+    "bytes": 18852,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:41:41.042441+00:00",
+    "sha256": "238930050c67819941acc611bac3d9dae638d8fc30f67a65aa28b841717e68c8",
+    "text": "Yes, I take a tiny piece and taste it.",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/newfood/p3_throw.mp3": {
+    "bytes": 25748,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:41:43.738304+00:00",
+    "sha256": "04eb95dc6276c8a2aca71562c5c46f7cd09dfe7cffccc5cd2ff52e10e4f59655",
+    "text": "We don't throw food on the floor. We try a tiny piece.",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/newfood/p4.mp3": {
+    "bytes": 18643,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:41:46.013443+00:00",
+    "sha256": "f4d068538ff3370548750ed2b2974303f422ce7178fbee7a30a83b5f46a208b0",
+    "text": "First I smell it, then I taste it.",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/newfood/p5.mp3": {
+    "bytes": 17389,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:41:48.129775+00:00",
+    "sha256": "d0f0d098e4787c5aaca333d12006ee527c6d2b843f77f310fd8598a87778c7f6",
+    "text": "I don't really like it. What do I say?",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/newfood/p5_polite.mp3": {
+    "bytes": 17598,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:41:50.627006+00:00",
+    "sha256": "c4aa825e16232dfacf7db0d1b0c9f5b6382f29e03cc51a9ef8f0ef94200b2343",
+    "text": "Yes, I say, \"No, thank you.\"",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/newfood/p5_scream.mp3": {
+    "bytes": 19897,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:41:53.181151+00:00",
+    "sha256": "f77474aa06f6be165a66d07f7b7775922dc8dfac984c93cc7f22492a3c4f9666",
+    "text": "We don't scream. We say, \"No, thank you.\"",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/newfood/p6.mp3": {
+    "bytes": 25539,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:41:55.713948+00:00",
+    "sha256": "78d336bf04c7670620d547b18694d1ef4ef34a7b1500a3fd3ba2ffe78cef5eb1",
+    "text": "I tried something new. Maybe I will like it next time!",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/newfood/praise.mp3": {
+    "bytes": 19061,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:41:58.091661+00:00",
+    "sha256": "b91b66ec142702b4fa3b58d79a17829452b925c113f46de4d7edaabe6b62ec90",
+    "text": "Well done! You tried a new taste.",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/school/p1.mp3": {
+    "bytes": 18852,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:42:39.140136+00:00",
+    "sha256": "198fb09d5ce3e52ebfedfd6647df9b43a5d450de5db48c2cf696afaa48f1dee5",
+    "text": "Good morning! Today I'm going to school.",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/school/p2.mp3": {
+    "bytes": 23658,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:42:41.611978+00:00",
+    "sha256": "04ae8ac07705cb1cf1e467cb19e3c9569f250ad697baf8c30c752d16e14aa54d",
+    "text": "I put on my backpack. Mum and I walk to school.",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/school/p3.mp3": {
+    "bytes": 21150,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:42:43.998441+00:00",
+    "sha256": "20bdb66bf64ad2849b14666fb8ca025bc2148414b7c413a7b59265bb034f3ae1",
+    "text": "We're at the school door. What do I do?",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/school/p3_cry.mp3": {
+    "bytes": 25957,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:42:49.159956+00:00",
+    "sha256": "52020eba79ff07a00f9069fe3483fdce0d05741b492c03e811e437be94bbb2db",
+    "text": "We don't lie on the floor and cry. Mum will pick me up later.",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/school/p3_wave.mp3": {
+    "bytes": 27629,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:42:46.706639+00:00",
+    "sha256": "ebc160c6b4c2c72e77aaac4ae67d1b611fe541869f582ac47163e4b192715eee",
+    "text": "Yes, I hug Mum and wave goodbye. She will pick me up later.",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/school/p4.mp3": {
+    "bytes": 18643,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:42:51.282353+00:00",
+    "sha256": "a3078f6a1f80ca70c113997492d37c94ce16d1b793e5e40e5f73127425463368",
+    "text": "My teacher welcomes me with a big smile.",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/school/p5.mp3": {
+    "bytes": 18434,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:42:53.473058+00:00",
+    "sha256": "2fdc493e073addf109fd7e996ba48081fa5e1be5b5e51fb2fe4e85038bf062cc",
+    "text": "My friends are playing. What do I do?",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/school/p5_join.mp3": {
+    "bytes": 16553,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:42:55.778482+00:00",
+    "sha256": "5b3a7c683c7ba58822f3314a11b36b5e5633e196c817a067649d0c7f66c0d412",
+    "text": "Yes, I ask, \"Can I play too?\"",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/school/p5_knock.mp3": {
+    "bytes": 25957,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:42:58.364750+00:00",
+    "sha256": "7492455664501b84e2aae6b01ba4a1d9ff798f2caa2abb2555ef6c07a96ba697",
+    "text": "We don't knock over their game. We ask, \"Can I play too?\"",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/school/p6.mp3": {
+    "bytes": 26166,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:43:00.782775+00:00",
+    "sha256": "91c386692a3ba78450293e86a5a1eb094a5e214f15e6b2c3e083db24bad2ba41",
+    "text": "I had lots of fun at school. Mum came to pick me up!",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/school/praise.mp3": {
+    "bytes": 18852,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:43:03.031944+00:00",
+    "sha256": "4c5565fd845bad0861e5c849081d59c2f62be559b249a6902c10545a0052d8b7",
+    "text": "Well done! You had a great day at school.",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/seatbelt/p1.mp3": {
+    "bytes": 16135,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:43:29.628869+00:00",
+    "sha256": "2fa271fb47c4c4cd9d761accab26bf0e1560fa9a33fdc118c7afd5b29d149359",
+    "text": "Mum and I are going for a ride in the car.",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/seatbelt/p2.mp3": {
+    "bytes": 14881,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:43:31.825393+00:00",
+    "sha256": "5f2ba8832ebe5185e2d9b69f5e824860d32b7cd52ed0b6f3db03e677c5df2b4f",
+    "text": "I sit in my car seat in the back.",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/seatbelt/p3.mp3": {
+    "bytes": 18434,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:43:33.934183+00:00",
+    "sha256": "2e6123d283786b45b192c68e3d49ff5ad0afc71fc841f4dadfdb2c2dd3d74c56",
+    "text": "Before the car goes, what do I do?",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/seatbelt/p3_buckle.mp3": {
+    "bytes": 19479,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:43:36.181755+00:00",
+    "sha256": "42b2d27a19c3205a79e09fb9b0b955b942ed89a8baf0d2c267215ab930e406b2",
+    "text": "Yes, I buckle my seat belt. Click!",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/seatbelt/p3_stand.mp3": {
+    "bytes": 25330,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:43:38.490487+00:00",
+    "sha256": "48b4f046f42f0613d460ce5a44a440c30c52279d51e205817b213d8393907782",
+    "text": "We don't stand up in the car. We buckle our seat belt.",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/seatbelt/p4.mp3": {
+    "bytes": 23031,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:43:40.918474+00:00",
+    "sha256": "9147d5b80cbbca6f62d61a964b304313622522b5ebc8561ec23e1a5cd242ea35",
+    "text": "Mum buckles her seat belt too. Off we go!",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/seatbelt/p5.mp3": {
+    "bytes": 27002,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:43:43.473587+00:00",
+    "sha256": "447955255dab3708ee5493bc2f2c869b08c0be96c623ad93925a9b334550f7a5",
+    "text": "The ride is long and I feel a bit bored. What do I do?",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/seatbelt/p5_book.mp3": {
+    "bytes": 11328,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:43:46.015647+00:00",
+    "sha256": "7752214f2ab843403634ec45a619acbc4e74eb06e8e0e07e1e730fab29fc1018",
+    "text": "Yes, I look at my book.",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/seatbelt/p5_unbuckle.mp3": {
+    "bytes": 27002,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:43:48.575166+00:00",
+    "sha256": "a46baaeeab8661f189e417508d5433b0487d10bdf2f55ce9c7f71dcfa86005d0",
+    "text": "We never take off our seat belt. We can look at a book.",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/seatbelt/p6.mp3": {
+    "bytes": 28465,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:43:51.103296+00:00",
+    "sha256": "cc483a469df5c2534b8758c7918f39068b39b448aced390b43d8fbcee4547b87",
+    "text": "We're here! The car stops, and I take off my seat belt.",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/seatbelt/praise.mp3": {
+    "bytes": 20524,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:43:53.374469+00:00",
+    "sha256": "18d96ae7217bd5eef441dd22907fe383f483eb43e778354f687dc54a6de3fab3",
+    "text": "Well done! You kept your seat belt on the whole way.",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/share/p1.mp3": {
+    "bytes": 23031,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:41:11.058176+00:00",
+    "sha256": "f885cf59b73afd3ae90142f88617a77e614384a1efa07e1b6c80386b32d557b5",
+    "text": "I'm playing with my blocks. It's so much fun!",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/share/p2.mp3": {
+    "bytes": 20941,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:41:13.192975+00:00",
+    "sha256": "ff3daade38cfefcd7a7384b563ddf7caa9f44077c92cd41aff3a81c492ed96f3",
+    "text": "Elif comes over. She wants to play too.",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/share/p3.mp3": {
+    "bytes": 9448,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:41:14.770868+00:00",
+    "sha256": "b8133786221e076c41071f7d18dac3a4ce4a24db9225965eb8dcfe03a6911489",
+    "text": "What should I do?",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/share/p3_give.mp3": {
+    "bytes": 17807,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:41:16.847494+00:00",
+    "sha256": "3825da84ff36b84285fff4ca7fe020630dafc8ca550b2a433b5d3cfe1d4b3c99",
+    "text": "Yes, I give Elif some blocks too.",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/share/p3_grab.mp3": {
+    "bytes": 26793,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:41:19.415949+00:00",
+    "sha256": "5f3e2f4c9fce62942294b5256b8023e1d3902a5dcbbe4095a784b33ee3e78666",
+    "text": "We don't grab them all. If we share, we can both play.",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/share/p4.mp3": {
+    "bytes": 14254,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:41:21.496551+00:00",
+    "sha256": "8a087b6f4373324dc03fa0ba2bcafce15ef11dd4c419ffd5db79298fa90950bf",
+    "text": "We built a big tower together.",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/share/p5.mp3": {
+    "bytes": 22404,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:41:23.887086+00:00",
+    "sha256": "62ec4bf3b450b4b7e87b5bcaac5882c576375219ba6b8f831738580af448d6bb",
+    "text": "Oh no, the tower fell down! What do we do now?",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/share/p5_build.mp3": {
+    "bytes": 17598,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:41:26.053310+00:00",
+    "sha256": "c252f8dcca111f75fa932d40ef17465db16e56c7c01fc9e2a88c5bf93bc7f6ad",
+    "text": "Yes, we laugh and build it again.",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/share/p5_throw.mp3": {
+    "bytes": 17807,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:41:28.305158+00:00",
+    "sha256": "30b20ac4aaaa3a09efc1cd561cfaaf0b2f729e1433eedf5a9e1c164886783666",
+    "text": "We don't throw the blocks. We build it again.",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/share/p6.mp3": {
+    "bytes": 16971,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:41:30.515772+00:00",
+    "sha256": "2d6694149ee5a5811ba13b532ce4ce429d9b89634dd8fe01f55d120100b1756d",
+    "text": "Playing is more fun when we share.",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/share/praise.mp3": {
+    "bytes": 16762,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:41:32.588425+00:00",
+    "sha256": "c9a2e83156ffb90551119c74e9bdfcc19c11984c8f89ee8c08547ce4d63c8992",
+    "text": "Well done! You learned to share.",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
   "assets/audio/en/stories/teeth/p1.mp3": {
     "bytes": 15926,
     "language": "en",
@@ -825,6 +2288,215 @@
     "requested_at": "2026-11-12T16:23:47.123743+00:00",
     "sha256": "042edac5de569dcd9d402544ef91ab30ba9c1a9131c30cf7c7eedd439eaa9f16",
     "text": "Well done! You were a great help to Leo.",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/toilet/p1.mp3": {
+    "bytes": 21150,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:40:47.104857+00:00",
+    "sha256": "b68cc0b4c1e64fff925edc722ba216c25e13f68dd930847bd9173940281c072d",
+    "text": "I need to pee. I go to the toilet right away.",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/toilet/p2.mp3": {
+    "bytes": 17598,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:40:49.211560+00:00",
+    "sha256": "165c4658ff94760814adace039070d5c81797623c19b2e7c2dc588f4b26acd6a",
+    "text": "I lift the lid and sit on the toilet.",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/toilet/p3.mp3": {
+    "bytes": 15717,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:40:51.307700+00:00",
+    "sha256": "32aba3e72e700f99c986fc39ccaaf01144d5322c137a936adbedacd2d166623e",
+    "text": "I'm done. What do I do now?",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/toilet/p3_flush.mp3": {
+    "bytes": 15090,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:40:53.271425+00:00",
+    "sha256": "3e6d981451961f01def29330b11ef6794c11f287b96d8483bb2a4169d541c570",
+    "text": "Yes, I flush the toilet.",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/toilet/p3_paper.mp3": {
+    "bytes": 21568,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:40:56.187764+00:00",
+    "sha256": "3d80f13af63da04e947d98c7c281f15946f8ce9653c6856661327abb636c2e4e",
+    "text": "We don't play with the toilet paper. We flush.",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/toilet/p4.mp3": {
+    "bytes": 11328,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:40:58.017454+00:00",
+    "sha256": "53a9dd06a4be11cbd9bbeb89b9acd81fb23acf09b350296a39bea427543a0bb1",
+    "text": "Now I go to the sink.",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/toilet/p5.mp3": {
+    "bytes": 12791,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:40:59.821812+00:00",
+    "sha256": "43aacffec32c3388e16aa86ec97c7fc786477d589faccc136a8cab4c52f6902b",
+    "text": "How do I clean my hands?",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/toilet/p5_soap.mp3": {
+    "bytes": 18643,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:41:01.883166+00:00",
+    "sha256": "b78266896a66d6fc7fc5f8a33af9f539a0b76b02bf402a6dd50241a4bd81790d",
+    "text": "Yes, I wash my hands with soap.",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/toilet/p5_wipe.mp3": {
+    "bytes": 28883,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:41:04.189993+00:00",
+    "sha256": "606cc37b619d45bffa2530aeeae831aa1290a2c36fea5f19c62bca6ef23c299d",
+    "text": "We don't wipe our hands on our trousers. We wash them with soap.",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/toilet/p6.mp3": {
+    "bytes": 25539,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:41:06.689496+00:00",
+    "sha256": "c077abd41ed6aa1c8a78d59cd12850eac73d3d11b03074a307728608dab36088",
+    "text": "I dry my hands with the towel. They are nice and clean!",
+    "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
+    "voice_name": "Laura",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/en/stories/toilet/praise.mp3": {
+    "bytes": 26584,
+    "language": "en",
+    "language_code": null,
+    "model_id": "eleven_multilingual_v2",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:41:08.993008+00:00",
+    "sha256": "5b44dba1798c272deb676f2ac64624eb2f998291299e7b298791dab1bd8d5af5",
+    "text": "Well done! You used the toilet all by yourself.",
     "voice_id": "GZ4PpFJV8ikEGUtBrjK7",
     "voice_name": "Laura",
     "voice_settings": {
@@ -1348,6 +3020,215 @@
       "use_speaker_boost": true
     }
   },
+  "assets/audio/tr/stories/barber/p1.mp3": {
+    "bytes": 28674,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:42:00.132716+00:00",
+    "sha256": "6eb921a6ee33a96fd0372d09a7a0c8d67e681208d25427097d931f50b6365cb5",
+    "text": "Saçlarım uzadı. Annemle saçımı kestirmeye gidiyoruz.",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/barber/p2.mp3": {
+    "bytes": 27420,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:42:02.715398+00:00",
+    "sha256": "2bb032e6410640f18bfbc529d9278f14a135e0f29c3acb794144d97219bd4711",
+    "text": "Büyük koltuğa oturdum. Üstüme bir önlük taktılar.",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/barber/p3.mp3": {
+    "bytes": 28047,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:42:05.401365+00:00",
+    "sha256": "acf1338c38ac21024c2898205e369b43a4f9396b6df718694175dc1d7721c841",
+    "text": "Makas çıt çıt ses çıkarıyor. Ne yaparım?",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/barber/p3_run.mp3": {
+    "bytes": 27838,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:42:11.919114+00:00",
+    "sha256": "8662955d6c508a50fc0510de701059056d042137ff9b34e92df390d832688861",
+    "text": "Koltuktan inip koşmayız. Kıpırdamadan otururuz.",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/barber/p3_still.mp3": {
+    "bytes": 17807,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:42:09.229887+00:00",
+    "sha256": "c75890785f1a5359c7de3f37e6902fa031c20bd0c2425d4e591aa3e8fe082a8b",
+    "text": "Evet, kıpırdamadan oturuyorum.",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/barber/p4.mp3": {
+    "bytes": 39541,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:42:14.853577+00:00",
+    "sha256": "f4e2dfc0949a59429b2a9287e69a418ce414fd35d3919d29c55f514e37775d38",
+    "text": "Makine vızz diye ses çıkarıyor. Biraz gıdıklıyor ama acıtmıyor.",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/barber/p5.mp3": {
+    "bytes": 32435,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:42:17.769901+00:00",
+    "sha256": "9a4ff3ee64aa7e74f5781c8994d948e0b246d46984ef6e4528c3697d0a651d5a",
+    "text": "Saçım kesildi. Aynaya bakıyorum. Nasıl hissediyorum?",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/barber/p5_happy.mp3": {
+    "bytes": 25539,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:42:20.492304+00:00",
+    "sha256": "97ebd15dff10c1ceb28f4de46680c1d97404521b0ee5613bf7ba60602ac0b2fe",
+    "text": "Evet, çok mutluyum. Saçım ne güzel oldu!",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/barber/p5_sad.mp3": {
+    "bytes": 24285,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:42:31.429849+00:00",
+    "sha256": "0cce8f2762ffc2f2da1ff64b2a9ff9a8266ac156ed40a343d6966d8eb3183715",
+    "text": "Bak, gülümsüyorum. Saçım ne güzel oldu!",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/barber/p6.mp3": {
+    "bytes": 22613,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:42:33.847455+00:00",
+    "sha256": "70a13260b19772c0c4f57278ca9e374bc3149e76f6f06a8ed22ab535ffc0a496",
+    "text": "\"Teşekkür ederim!\" dedim ve eve döndük.",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/barber/praise.mp3": {
+    "bytes": 19688,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:42:36.129121+00:00",
+    "sha256": "8a4b5bb4758e2cf454e88eb5561194de5552a6235ae85550587b11c1b78f6c0e",
+    "text": "Aferin sana! Çok sakin oturdun.",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
   "assets/audio/tr/stories/doctor/p1.mp3": {
     "bytes": 51035,
     "language": "tr",
@@ -1652,6 +3533,1260 @@
       "use_speaker_boost": true
     }
   },
+  "assets/audio/tr/stories/hand/p1.mp3": {
+    "bytes": 25539,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:43:04.570364+00:00",
+    "sha256": "2f91f936764e7b98540f943736ad69bfc559ebbdf3b3b8c6e2e6368652889eb6",
+    "text": "Sınıftayız. Öğretmenim bize hikâye okuyor.",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/hand/p2.mp3": {
+    "bytes": 17180,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:43:06.751342+00:00",
+    "sha256": "a4be8710f3ba090f16f7a90f2b5c5df587a93cc2485be5713f40e03dfb558b7a",
+    "text": "Benim de söylemek istediğim bir şey var.",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/hand/p3.mp3": {
+    "bytes": 7567,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:43:08.538370+00:00",
+    "sha256": "1b9bbfcd43547b5b6fd0b1cbf52afaef901b2fa8b7b88c129796ebb7f870a1c3",
+    "text": "Ne yaparım?",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/hand/p3_raise.mp3": {
+    "bytes": 22404,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:43:10.608825+00:00",
+    "sha256": "38975d24f64142c7b5779e9fd83c4ff9d2e7e07fa8f420afebfc87a0c7188aef",
+    "text": "Evet, sessizce elimi kaldırıyorum.",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/hand/p3_shout.mp3": {
+    "bytes": 19688,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:43:12.764058+00:00",
+    "sha256": "0959c02dc06e8c36b15fe664c877bf57770ce565613aa6497d55fbcdb0869d89",
+    "text": "Bağırmayız. Elimizi kaldırırız.",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/hand/p4.mp3": {
+    "bytes": 27002,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:43:15.063710+00:00",
+    "sha256": "e7cd69eea1faedd5d8ef6554ed0aa6a45244c6eac23ea4bd8609724e140a8af2",
+    "text": "Öğretmenim beni gördü. \"Söyle bakalım.\" dedi.",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/hand/p5.mp3": {
+    "bytes": 22404,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:43:17.327435+00:00",
+    "sha256": "70d4412332be368fe40a8d8160480c6a1ae7690c75c60f51ae45539b093c40b0",
+    "text": "Şimdi arkadaşım konuşuyor. Ne yaparım?",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/hand/p5_interrupt.mp3": {
+    "bytes": 29928,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:43:21.931183+00:00",
+    "sha256": "981a16057f5c75c61d340b68bd0bac072dade5d0784d251f9b689e9c1d2c3462",
+    "text": "Arkadaşımızın sözünü kesmeyiz. Sessizce dinleriz.",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/hand/p5_listen.mp3": {
+    "bytes": 17180,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:43:19.393812+00:00",
+    "sha256": "159d455afbf4288176ff4b73eea2cdb13e01d1c80912d84f8fb6bd0e81b8a5cb",
+    "text": "Evet, sessizce dinliyorum.",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/hand/p6.mp3": {
+    "bytes": 21777,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:43:24.277040+00:00",
+    "sha256": "d7c7ca112f435dbde819b4b4c05165876a02f304d44c54ef265d0eadf21d13b8",
+    "text": "Sıramı bekledim. Herkes beni dinledi.",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/hand/praise.mp3": {
+    "bytes": 23031,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:43:26.501988+00:00",
+    "sha256": "cab0abdd0016eac52dc0a865107c74222120a28f9df84dfbc4e9f5e276500045",
+    "text": "Aferin sana! Sıranı güzelce bekledin.",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/market/p1.mp3": {
+    "bytes": 14672,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:43:54.606783+00:00",
+    "sha256": "fd76ba8373778aca0135ac1ec770a882cc27c967944fe88d51f68c18afa74e09",
+    "text": "Annemle markete gidiyoruz.",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/market/p2.mp3": {
+    "bytes": 26793,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:43:56.778253+00:00",
+    "sha256": "a898420cb9bebd7f28f3cf33fe0ff6514ce710e42294ca0f236829866a38acfc",
+    "text": "Arabayı birlikte itiyoruz. Annem listeye bakıyor.",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/market/p3.mp3": {
+    "bytes": 27420,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:43:59.430330+00:00",
+    "sha256": "d8bbc60fbd82153ba374c70ea51d414d35a3643abb841f98e4bf6062abf48278",
+    "text": "Rafta şeker gördüm. Çok istiyorum! Ne yaparım?",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/market/p3_ask.mp3": {
+    "bytes": 21568,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:44:01.562623+00:00",
+    "sha256": "3086eccbb9231146da3bd027f5aa001aa2455aa4c9d07092189e061149ce3709",
+    "text": "Evet, anneme sakince soruyorum.",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/market/p3_tantrum.mp3": {
+    "bytes": 29928,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:44:03.881707+00:00",
+    "sha256": "a06c3fe07518eb9a50179fe8a8a4d277a0573b76a93230ed1178ad73d875d79d",
+    "text": "Yere yatıp bağırmayız. Anneme sakince sorarız.",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/market/p4.mp3": {
+    "bytes": 33898,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:44:06.334190+00:00",
+    "sha256": "9c8f205257936c45e457001b94768d578c1e4714c74044f8ec77abd5450e159a",
+    "text": "Annem \"Bugün değil.\" dedi. Derin bir nefes aldım.",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/market/p5.mp3": {
+    "bytes": 14672,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:44:08.268452+00:00",
+    "sha256": "fb848e5e42e519f4777522e3c369357157f4ec25796d5792111f90ca6b07a0b3",
+    "text": "Anneme nasıl yardım ederim?",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/market/p5_help.mp3": {
+    "bytes": 19061,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:44:10.351590+00:00",
+    "sha256": "0f553a49309e8f290df0931f05cea3ad8cf20e6bb5280f4d3c664e4ea172d8b0",
+    "text": "Evet, elmaları arabaya koyuyorum.",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/market/p5_runaway.mp3": {
+    "bytes": 26166,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:44:12.467329+00:00",
+    "sha256": "413838e6111d521dbd5ab8e56f0994cadf3447ef9cbd526eecafe8cb3b14c3df",
+    "text": "Annemizden uzaklaşmayız. Ona yardım ederiz.",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/market/p6.mp3": {
+    "bytes": 22195,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:44:14.701641+00:00",
+    "sha256": "bcda1ebc393e50f1621f08a2a0b53a4c12fc2f26016b0bb3f35c8113c39fe4d2",
+    "text": "Kasada sıramızı bekledik ve eve döndük.",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/market/praise.mp3": {
+    "bytes": 24285,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:44:16.759063+00:00",
+    "sha256": "16f98ceb3c859bf41d0ccbf23e341cbe3f84153d86548bb1063bd9dc7a3660cd",
+    "text": "Aferin sana! Markette çok sakin kaldın.",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/newfood/p1.mp3": {
+    "bytes": 20941,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:41:33.968509+00:00",
+    "sha256": "5c3673c5770cc3b9952ef121e00f2efa44e9dca0f2a39683c157aa3e1be1e6f5",
+    "text": "Akşam yemeği vakti. Masaya oturdum.",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/newfood/p2.mp3": {
+    "bytes": 21568,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:41:36.280994+00:00",
+    "sha256": "6b3e6c5c258e3ba18ecc2287501f2a92274817312fb00022912d9b61dc36b9cc",
+    "text": "Tabağımda yeni bir yemek var: brokoli.",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/newfood/p3.mp3": {
+    "bytes": 8612,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:41:38.093294+00:00",
+    "sha256": "6783e8dc2f5e7aab751a6153221fff686ed4191a54aa70951aceeac0b8eaad2b",
+    "text": "Ne yapayım?",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/newfood/p3_bite.mp3": {
+    "bytes": 23031,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:41:40.234565+00:00",
+    "sha256": "ee72f4371561046c82f5e12d3a3669a34b8f0d40324d273b374f131d3c1570c8",
+    "text": "Evet, küçük bir parça alıp tadına bakıyorum.",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/newfood/p3_throw.mp3": {
+    "bytes": 26166,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:41:42.851580+00:00",
+    "sha256": "ca7e4f8f86e83e11e07e7723f61fe716365db62ad02a68346f22ab14f12d2ce3",
+    "text": "Yemeği yere atmayız. Küçük bir parça deneriz.",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/newfood/p4.mp3": {
+    "bytes": 22404,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:41:45.239950+00:00",
+    "sha256": "34b535ee6dca7f4a0e3513d6dda6c315cb4cd3af4e35e1d0390da17fb0d97491",
+    "text": "Önce kokladım, sonra tadına baktım.",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/newfood/p5.mp3": {
+    "bytes": 16553,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:41:47.311242+00:00",
+    "sha256": "b66037a2f8d97ad6f8a1d439e74a55885da601627a78ed65a8ad69d9c73f1c49",
+    "text": "Pek sevmedim. Ne derim?",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/newfood/p5_polite.mp3": {
+    "bytes": 24285,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:41:49.862563+00:00",
+    "sha256": "cb8a994dcf027916495bc9f901848c2fd16b0c56340749620f228c026525d822",
+    "text": "Evet, \"Hayır, teşekkür ederim.\" diyorum.",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/newfood/p5_scream.mp3": {
+    "bytes": 28674,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:41:52.351324+00:00",
+    "sha256": "02c0bc7a2fc134f6b1e36e61f0f5a94b03557156c82c5080eb924cf204d4fdd2",
+    "text": "Bağırmayız. \"Hayır, teşekkür ederim.\" deriz.",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/newfood/p6.mp3": {
+    "bytes": 24285,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:41:54.771550+00:00",
+    "sha256": "ce7560de9711e113657252bfc99f2098dd36def696754f76ad28eb432108b358",
+    "text": "Yeni bir şey denedim. Belki bir dahakine severim!",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/newfood/praise.mp3": {
+    "bytes": 20315,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:41:57.211560+00:00",
+    "sha256": "c62faddfec3844517b398dd5eccbe208dbdd13e1fcd5c05fb40408fe58280622",
+    "text": "Aferin sana! Yeni bir tat denedin.",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/school/p1.mp3": {
+    "bytes": 19688,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:42:38.340980+00:00",
+    "sha256": "7d5b12a70aff88fa03f4d7637fd58696e93dda6ac38457fb7b25382d9675843f",
+    "text": "Günaydın! Bugün okula gidiyorum.",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/school/p2.mp3": {
+    "bytes": 26166,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:42:40.788160+00:00",
+    "sha256": "1163a75b93d338d2b9ce9e9ec02325249eca6eed33bb9a49d3ef06b9ba65dc7d",
+    "text": "Çantamı sırtıma taktım. Annemle okula yürüyoruz.",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/school/p3.mp3": {
+    "bytes": 19270,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:42:43.226779+00:00",
+    "sha256": "7785319931b57a681ec0a74562128706456d0e9094b1ff978304dc3396130ac5",
+    "text": "Okulun kapısına geldik. Ne yaparım?",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/school/p3_cry.mp3": {
+    "bytes": 26793,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:42:48.306126+00:00",
+    "sha256": "3a3285db27eefc17f7adad72ccf6a4759261fdcc4b459a56e3b15584b1c859c5",
+    "text": "Yere yatıp ağlamayız. Annem beni sonra alacak.",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/school/p3_wave.mp3": {
+    "bytes": 33898,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:42:45.814210+00:00",
+    "sha256": "4673db8ee8b8d5a031e21d246d8ad75bbafcf73d1a9ad9c8a56566bda4fd6173",
+    "text": "Evet, anneme sarılıp el sallıyorum. Annem beni sonra alacak.",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/school/p4.mp3": {
+    "bytes": 20106,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:42:50.564286+00:00",
+    "sha256": "b5786b85310a381949e072b1c9833fed5b1337388b5e4860db0fadb14a08aa8f",
+    "text": "Öğretmenim beni gülümseyerek karşıladı.",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/school/p5.mp3": {
+    "bytes": 20941,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:42:52.718003+00:00",
+    "sha256": "bb4e57da96ed7f20fe4cc636156c7be304af13050620075d85a38d867f92b2b3",
+    "text": "Arkadaşlarım oyun oynuyor. Ne yaparım?",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/school/p5_join.mp3": {
+    "bytes": 23449,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:42:54.979006+00:00",
+    "sha256": "2e42c74579c4c1c2c1202e0f9d502a6670a26f4b353707f2290661e91d94a979",
+    "text": "Evet, \"Ben de oynayabilir miyim?\" diyorum.",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/school/p5_knock.mp3": {
+    "bytes": 30555,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:42:57.530688+00:00",
+    "sha256": "185abb2597d7390c0aa1aee09cad27c34b8aeb584b16bca34890925685cbd5a3",
+    "text": "Oyunlarını bozmayız. \"Ben de oynayabilir miyim?\" deriz.",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/school/p6.mp3": {
+    "bytes": 26166,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:43:00.035954+00:00",
+    "sha256": "b5cb10870d364fb9e289c92903994c8062f627201566de57056a552619da69ca",
+    "text": "Okulda çok eğlendim. Annem beni almaya geldi!",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/school/praise.mp3": {
+    "bytes": 25539,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:43:02.309491+00:00",
+    "sha256": "fa1b479129a562cb2a9c4e3efc64ef3f97b2679201cfa4deebb9a083328996f1",
+    "text": "Aferin sana! Okul gününü çok güzel geçirdin.",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/seatbelt/p1.mp3": {
+    "bytes": 19688,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:43:28.808260+00:00",
+    "sha256": "7da71cf9b94e0c6288c9609f2150fe30a76e332f517a44a6a8d9648b4d0cc6be",
+    "text": "Annemle arabayla gezmeye gidiyoruz.",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/seatbelt/p2.mp3": {
+    "bytes": 17180,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:43:31.137185+00:00",
+    "sha256": "085cbc436bd426476c8f870edf58d7aaf146670f255957d0ddff2ce5e12b8625",
+    "text": "Arkadaki çocuk koltuğuma oturdum.",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/seatbelt/p3.mp3": {
+    "bytes": 17180,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:43:33.245950+00:00",
+    "sha256": "1bbc14358e20d22a70b7727d3b0a99d647e850f76b53f1b1fe4279ef99723c78",
+    "text": "Araba yola çıkmadan ne yaparım?",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/seatbelt/p3_buckle.mp3": {
+    "bytes": 20941,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:43:35.428093+00:00",
+    "sha256": "1423fbe8054b18bb1a695e9329f9d433b07ee8ebdb1227ece9fafaa251add68e",
+    "text": "Evet, kemerimi takıyorum. Klik!",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/seatbelt/p3_stand.mp3": {
+    "bytes": 24912,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:43:37.726520+00:00",
+    "sha256": "804890ac2c87889c4557dcc24cfa0a162433ce2a658570d5ae2def7e80919a8c",
+    "text": "Arabada ayağa kalkmayız. Kemerimizi takarız.",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/seatbelt/p4.mp3": {
+    "bytes": 24285,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:43:40.140112+00:00",
+    "sha256": "8b32962767bd639e628328042e110134d8c77912484d268d0d8d5b6ad58dfecc",
+    "text": "Annem de kemerini taktı. Hadi yola çıkalım!",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/seatbelt/p5.mp3": {
+    "bytes": 27420,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:43:42.649324+00:00",
+    "sha256": "3fa5d99fd998ceb7d9f410d9f7239c1a3a682edb5e2a3cc29bb05646c2c960d2",
+    "text": "Yol uzun sürüyor, biraz sıkıldım. Ne yaparım?",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/seatbelt/p5_book.mp3": {
+    "bytes": 16553,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:43:44.804854+00:00",
+    "sha256": "da67e5ecea1fcefcb721af1c83a2c590620e94e23fe22e638d3edac6627dc0fe",
+    "text": "Evet, kitabıma bakıyorum.",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/seatbelt/p5_unbuckle.mp3": {
+    "bytes": 29301,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:43:47.807243+00:00",
+    "sha256": "32e51401768119953422118eded4b0065e819a3c86d43025bfeaa0fee892a296",
+    "text": "Kemerimizi asla çıkarmayız. Kitaba bakabiliriz.",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/seatbelt/p6.mp3": {
+    "bytes": 25539,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:43:50.296519+00:00",
+    "sha256": "0a363de24002fbcaf4512239643f45d6c07cfaf85713c1e4eb6c73e3a14615ab",
+    "text": "Geldik! Araba durunca kemerimi çıkardım.",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/seatbelt/praise.mp3": {
+    "bytes": 24285,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:43:52.619460+00:00",
+    "sha256": "863e7d0508b1d839814e2ec0e41d093865bad806d0e54a54292cda84becf5ed7",
+    "text": "Aferin sana! Yolda hep kemerin takılıydı.",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/share/p1.mp3": {
+    "bytes": 20315,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:41:10.320088+00:00",
+    "sha256": "98256744f6c7860b29a17709559775b1a56320c067fc220706dade5d68eeceec",
+    "text": "Bloklarla oynuyorum. Çok eğlenceli!",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/share/p2.mp3": {
+    "bytes": 22195,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:41:12.481034+00:00",
+    "sha256": "12266a63903339759ab9033e01872b6c786b16f18937a5dbd630aab97f8b655d",
+    "text": "Elif yanıma geldi. O da oynamak istiyor.",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/share/p3.mp3": {
+    "bytes": 7567,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:41:14.159453+00:00",
+    "sha256": "d6ee89850ef51de3be611333eed104a4ff78a19b5122388c8f29ef164fc1db37",
+    "text": "Ne yapayım?",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/share/p3_give.mp3": {
+    "bytes": 17180,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:41:16.170763+00:00",
+    "sha256": "bf3ff58771990efa3bd3300b56a9d4dd240d6a92b237b0a430145db80dafff83",
+    "text": "Evet, Elif’e de blok veriyorum.",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/share/p3_grab.mp3": {
+    "bytes": 27838,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:41:18.575402+00:00",
+    "sha256": "06a6389a857f37fc95cbd215387afebac26f4a22f9ea151a8c119843a4ebc437",
+    "text": "Hepsini kapmayız. Paylaşırsak ikimiz de oynarız.",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/share/p4.mp3": {
+    "bytes": 19061,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:41:20.823167+00:00",
+    "sha256": "bc3802d4b87a62cd5d3f004130370ddcba487cf8ff50d3b94c45731a027ecaa2",
+    "text": "Birlikte kocaman bir kule yaptık.",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/share/p5.mp3": {
+    "bytes": 25539,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:41:23.133492+00:00",
+    "sha256": "cf8c9dbec59dbcb386158fa74eadba78192f9d444708fbde84df158fd62077bc",
+    "text": "Eyvah, kule yıkıldı! Şimdi ne yapalım?",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/share/p5_build.mp3": {
+    "bytes": 23031,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:41:25.293165+00:00",
+    "sha256": "7c17604aa34558974ae974374350ae6da6bcd42633afbd099613efcbf3faaf55",
+    "text": "Evet, gülüyoruz ve yeniden yapıyoruz.",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/share/p5_throw.mp3": {
+    "bytes": 23031,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:41:27.592937+00:00",
+    "sha256": "a68eeee842d7bde4f9c0d7fa86935b178307c7b2d82f960ebf37c82c7020ceab",
+    "text": "Blokları fırlatmayız. Yeniden yaparız.",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/share/p6.mp3": {
+    "bytes": 20941,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:41:29.691815+00:00",
+    "sha256": "a59c1ae2e312f200d024d9e0825d94e62ec9e5bcbefb787c7212309b14324467",
+    "text": "Paylaşınca oyun daha eğlenceli oluyor.",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/share/praise.mp3": {
+    "bytes": 20941,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:41:31.865910+00:00",
+    "sha256": "9da6c49394d4cab93668f35846049a0b9cfb0cf34eaf6e282738e74522183b11",
+    "text": "Aferin sana! Paylaşmayı öğrendin.",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
   "assets/audio/tr/stories/teeth/p1.mp3": {
     "bytes": 35570,
     "language": "tr",
@@ -1908,6 +5043,215 @@
     "requested_at": "2026-11-06T18:51:41.940539+00:00",
     "sha256": "022b6aad56ea739ed076979a8f8afc3e7eed1b1edbdcbc42269a4a3c9678df8c",
     "text": "Aferin sana! Ali'ye çok güzel yardım ettin.",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/toilet/p1.mp3": {
+    "bytes": 20941,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:40:46.364208+00:00",
+    "sha256": "aa5d9bf998f9aa49f7fa4e7567a9635de5e913287bf08fb06c87be3aeea8e275",
+    "text": "Çişim geldi. Hemen tuvalete gidiyorum.",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/toilet/p2.mp3": {
+    "bytes": 22195,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:40:48.495863+00:00",
+    "sha256": "9d1c64a1a525a2ad05fa2d26659b5d4b81e8e115de91c962fcfdce06ebda2685",
+    "text": "Klozetin kapağını açıyorum ve oturuyorum.",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/toilet/p3.mp3": {
+    "bytes": 17807,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:40:50.544664+00:00",
+    "sha256": "b912f941d2a644b9d9438d2977a693bbfd23fff7e6f235afacfcc73226b105ec",
+    "text": "İşim bitti. Şimdi ne yapıyorum?",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/toilet/p3_flush.mp3": {
+    "bytes": 15299,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:40:52.586905+00:00",
+    "sha256": "fca7f9c62d1ac22ec4308042c3f44e147844358c332f365e06e98329bf411bf9",
+    "text": "Evet, sifonu çekiyorum.",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/toilet/p3_paper.mp3": {
+    "bytes": 25957,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:40:54.846875+00:00",
+    "sha256": "63a4d4b3572e9ea4ab641b1004987662ba6ce07bc3dc4b89982956f071af6512",
+    "text": "Tuvalet kâğıdıyla oynamayız. Sifonu çekeriz.",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/toilet/p4.mp3": {
+    "bytes": 14045,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:40:57.361634+00:00",
+    "sha256": "2626fb8bab5c2bea808f4e8add5284329b9f39a3fb82dc3a1ccf681de2ca88ea",
+    "text": "Şimdi lavaboya gidiyorum.",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/toilet/p5.mp3": {
+    "bytes": 14672,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:40:59.124049+00:00",
+    "sha256": "5c72416e63b285347a0e34316b45eb01a9202b09fb153df249e3290aadf590cd",
+    "text": "Ellerimi nasıl temizlerim?",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/toilet/p5_soap.mp3": {
+    "bytes": 19061,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:41:01.151240+00:00",
+    "sha256": "216fa8365524688781f85be32b549ebcb986e0cbfeef917d1f6b931171a797f8",
+    "text": "Evet, ellerimi sabunla yıkıyorum.",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/toilet/p5_wipe.mp3": {
+    "bytes": 27420,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:41:03.405655+00:00",
+    "sha256": "714a561df4f2793106b98213c506327d2fb815d95b7f04b2f82d1d0e0d9919dc",
+    "text": "Ellerimizi pantolona silmeyiz. Sabunla yıkarız.",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/toilet/p6.mp3": {
+    "bytes": 28674,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:41:05.861352+00:00",
+    "sha256": "08f82589eddcd24c054a56819114c992ad0f80915a21d4c1ea8c811e97533066",
+    "text": "Ellerimi havluyla kuruladım. Ellerim tertemiz oldu!",
+    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
+    "voice_name": "İrem",
+    "voice_settings": {
+      "similarity_boost": 0.8,
+      "speed": 0.95,
+      "stability": 0.5,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "assets/audio/tr/stories/toilet/praise.mp3": {
+    "bytes": 22404,
+    "language": "tr",
+    "language_code": "tr",
+    "model_id": "eleven_v4",
+    "post": "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "requested_at": "2026-12-04T16:41:08.200250+00:00",
+    "sha256": "83a4f82595ab7cc63f86cc0a829290b9218b7fb631e251b777e05c0dc53a1822",
+    "text": "Aferin sana! Tuvaleti kendin kullandın.",
     "voice_id": "uvU9jrgGLWNPeNA4NgNT",
     "voice_name": "İrem",
     "voice_settings": {

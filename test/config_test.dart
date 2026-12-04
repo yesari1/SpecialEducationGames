@@ -339,7 +339,9 @@ void main() {
         now: () => time,
       );
       await db.setPreference('appConfig', 'broken-json');
-      expect((await repo.load()).freeGames.length, 48);
+      // 48 before the Basamak update, then three each for School and Toys,
+      // Concepts, Actions, Money and Time, and Letters.
+      expect((await repo.load()).freeGames.length, 63);
       var requests = 0;
       final config = await repo.refresh(() async {
         requests++;

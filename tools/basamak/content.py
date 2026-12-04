@@ -216,8 +216,11 @@ for item in food:
 # G77 Emojisini Bul (Duygular): the face, then the matching emoji.
 FEELINGS = ['happy', 'sad', 'angry', 'scared', 'surprised', 'sleepy', 'laughing', 'calm']
 game('G77', 'Emojisini Bul', 'Find the Emoji', 'pair')
+FEELING_NAMES = {x['id'].split('.', 1)[1]: x['name'] for x in load(C / 'items/emotions.json')}
 for f in FEELINGS:
-    extra_item(f'emoji.{f}', '', '', f'assets/images/emoji/{f}.webp',
+    # The names are for screen readers; the card shows only the emoji.
+    name = FEELING_NAMES.get(f, {'tr': '', 'en': ''})
+    extra_item(f'emoji.{f}', name['tr'], name['en'], f'assets/images/emoji/{f}.webp',
                {'tr': f'assets/audio/tr/emotions/{f}_selected.mp3',
                 'en': f'assets/audio/en/emotions/{f}_selected.mp3'})
 g77 = say('pairs/G77_find', 'Bu yüze uyan emojiyi bul.', 'Find the emoji that matches this face.')
@@ -425,8 +428,23 @@ for who in ('boy', 'girl'):
         path = f'assets/images/wear/{who}_{step}.webp'
         if exists(path):
             SEQ_ART[f'seq.{who}_{step}'] = path
+SEQ_NAMES = {  # for screen readers
+    'cake_1': ('Kek malzemeleri', 'Cake ingredients'), 'cake_3': ('Fırındaki kek', 'Cake in the oven'),
+    'cake_4': ('Kek', 'Cake'), 'plate_2': ('Tabağı yıkıyoruz', 'Washing the plate'),
+    'sandwich_1': ('Ekmek', 'Bread'), 'sandwich_2': ('Domatesli ekmek', 'Bread with tomato'),
+    'sandwich_3': ('Sandviç', 'Sandwich'), 'egg_1': ('Yumurta', 'Egg'), 'egg_2': ('Civciv', 'Chick'),
+    'egg_3': ('Tavuk', 'Hen'), 'butterfly_1': ('Tırtıl', 'Caterpillar'), 'butterfly_2': ('Koza', 'Cocoon'),
+    'butterfly_3': ('Kelebek', 'Butterfly'), 'grow_1': ('Tohum', 'Seed'), 'grow_2': ('Filiz', 'Shoot'),
+    'winter_2': ('Pantolon', 'Trousers'), 'winter_3': ('Mont', 'Coat'), 'rain_1': ('Tişört', 'T-shirt'),
+    'rain_2': ('Yağmurluk', 'Raincoat'), 'sleep_2': ('Pijama', 'Pyjamas'), 'sleep_3': ('Terlik', 'Slippers'),
+    'sport_2': ('Eşofman', 'Tracksuit'), 'sport_3': ('Ayakkabı', 'Shoes'),
+    'boy_park_2': ('Şort', 'Shorts'), 'boy_park_3': ('Çorap', 'Socks'), 'boy_park_4': ('Ayakkabı', 'Shoes'),
+    'girl_park_2': ('Çorap', 'Socks'), 'girl_park_3': ('Ayakkabı', 'Shoes'), 'girl_park_4': ('Şapka', 'Hat'),
+}
 for iid, image in SEQ_ART.items():
-    extra_item(iid, '', '', image)
+    slug = iid.split('.', 1)[1]
+    tr, en = SEQ_NAMES.get(slug) or SEQ_NAMES.get(slug.split('_', 1)[1], ('', ''))
+    extra_item(iid, tr, en, image)
 SEQUENCES = [
     # theme, who, steps (first is right), tr, en
     ('clothes', 'boy', ['winter_2', 'winter_3'], 'Evet, önce pantolonu giyeriz, sonra montu.',

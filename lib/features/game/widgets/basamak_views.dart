@@ -418,10 +418,13 @@ class _TraceBoardState extends State<TraceBoard> {
     final points = glyph != null
         ? await _glyphPoints(size)
         : _pathPoints(guidePath(shape ?? 'line', size));
-    if (!mounted) return;
-    setState(() {
-      targets = points;
-      covered.clear();
+    // Called from build: the new points come in after this frame.
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (!mounted || _size != size) return;
+      setState(() {
+        targets = points;
+        covered.clear();
+      });
     });
   }
 

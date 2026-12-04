@@ -793,5 +793,1261 @@
         "en": "assets/audio/en/stories/doctor/praise.mp3"
       }
     }
+  },
+  {
+    "id": "toilet",
+    "free": false,
+    "title": {
+      "tr": "Tuvaleti kullanıyorum",
+      "en": "I use the toilet"
+    },
+    "cover": "assets/stories/toilet/cover.png",
+    "pages": [
+      {
+        "line": {
+          "text": {
+            "tr": "Çişim geldi. Hemen tuvalete gidiyorum.",
+            "en": "I need to pee. I go to the toilet right away."
+          },
+          "audio": {
+            "tr": "assets/audio/tr/stories/toilet/p1.mp3",
+            "en": "assets/audio/en/stories/toilet/p1.mp3"
+          }
+        },
+        "image": "assets/stories/toilet/page1.jpg"
+      },
+      {
+        "line": {
+          "text": {
+            "tr": "Klozetin kapağını açıyorum ve oturuyorum.",
+            "en": "I lift the lid and sit on the toilet."
+          },
+          "audio": {
+            "tr": "assets/audio/tr/stories/toilet/p2.mp3",
+            "en": "assets/audio/en/stories/toilet/p2.mp3"
+          }
+        },
+        "image": "assets/stories/toilet/page2.jpg"
+      },
+      {
+        "line": {
+          "text": {
+            "tr": "İşim bitti. Şimdi ne yapıyorum?",
+            "en": "I'm done. What do I do now?"
+          },
+          "audio": {
+            "tr": "assets/audio/tr/stories/toilet/p3.mp3",
+            "en": "assets/audio/en/stories/toilet/p3.mp3"
+          }
+        },
+        "choices": [
+          {
+            "image": "assets/stories/toilet/choice_flush.png",
+            "correct": true,
+            "result": {
+              "text": {
+                "tr": "Evet, sifonu çekiyorum.",
+                "en": "Yes, I flush the toilet."
+              },
+              "audio": {
+                "tr": "assets/audio/tr/stories/toilet/p3_flush.mp3",
+                "en": "assets/audio/en/stories/toilet/p3_flush.mp3"
+              }
+            }
+          },
+          {
+            "image": "assets/stories/toilet/choice_paper.png",
+            "correct": false,
+            "result": {
+              "text": {
+                "tr": "Tuvalet kâğıdıyla oynamayız. Sifonu çekeriz.",
+                "en": "We don't play with the toilet paper. We flush."
+              },
+              "audio": {
+                "tr": "assets/audio/tr/stories/toilet/p3_paper.mp3",
+                "en": "assets/audio/en/stories/toilet/p3_paper.mp3"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "line": {
+          "text": {
+            "tr": "Şimdi lavaboya gidiyorum.",
+            "en": "Now I go to the sink."
+          },
+          "audio": {
+            "tr": "assets/audio/tr/stories/toilet/p4.mp3",
+            "en": "assets/audio/en/stories/toilet/p4.mp3"
+          }
+        },
+        "image": "assets/stories/toilet/page4.jpg"
+      },
+      {
+        "line": {
+          "text": {
+            "tr": "Ellerimi nasıl temizlerim?",
+            "en": "How do I clean my hands?"
+          },
+          "audio": {
+            "tr": "assets/audio/tr/stories/toilet/p5.mp3",
+            "en": "assets/audio/en/stories/toilet/p5.mp3"
+          }
+        },
+        "choices": [
+          {
+            "image": "assets/stories/toilet/choice_soap.png",
+            "correct": true,
+            "result": {
+              "text": {
+                "tr": "Evet, ellerimi sabunla yıkıyorum.",
+                "en": "Yes, I wash my hands with soap."
+              },
+              "audio": {
+                "tr": "assets/audio/tr/stories/toilet/p5_soap.mp3",
+                "en": "assets/audio/en/stories/toilet/p5_soap.mp3"
+              }
+            }
+          },
+          {
+            "image": "assets/stories/toilet/choice_wipe.png",
+            "correct": false,
+            "result": {
+              "text": {
+                "tr": "Ellerimizi pantolona silmeyiz. Sabunla yıkarız.",
+                "en": "We don't wipe our hands on our trousers. We wash them with soap."
+              },
+              "audio": {
+                "tr": "assets/audio/tr/stories/toilet/p5_wipe.mp3",
+                "en": "assets/audio/en/stories/toilet/p5_wipe.mp3"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "line": {
+          "text": {
+            "tr": "Ellerimi havluyla kuruladım. Ellerim tertemiz oldu!",
+            "en": "I dry my hands with the towel. They are nice and clean!"
+          },
+          "audio": {
+            "tr": "assets/audio/tr/stories/toilet/p6.mp3",
+            "en": "assets/audio/en/stories/toilet/p6.mp3"
+          }
+        },
+        "image": "assets/stories/toilet/page6.jpg"
+      }
+    ],
+    "praise": {
+      "text": {
+        "tr": "Aferin sana! Tuvaleti kendin kullandın.",
+        "en": "Well done! You used the toilet all by yourself."
+      },
+      "audio": {
+        "tr": "assets/audio/tr/stories/toilet/praise.mp3",
+        "en": "assets/audio/en/stories/toilet/praise.mp3"
+      }
+    }
+  },
+  {
+    "id": "share",
+    "free": false,
+    "title": {
+      "tr": "Oyuncağımı paylaşıyorum",
+      "en": "I share my toy"
+    },
+    "cover": "assets/stories/share/cover.png",
+    "pages": [
+      {
+        "line": {
+          "text": {
+            "tr": "Bloklarla oynuyorum. Çok eğlenceli!",
+            "en": "I'm playing with my blocks. It's so much fun!"
+          },
+          "audio": {
+            "tr": "assets/audio/tr/stories/share/p1.mp3",
+            "en": "assets/audio/en/stories/share/p1.mp3"
+          }
+        },
+        "image": "assets/stories/share/page1.jpg"
+      },
+      {
+        "line": {
+          "text": {
+            "tr": "Elif yanıma geldi. O da oynamak istiyor.",
+            "en": "Elif comes over. She wants to play too."
+          },
+          "audio": {
+            "tr": "assets/audio/tr/stories/share/p2.mp3",
+            "en": "assets/audio/en/stories/share/p2.mp3"
+          }
+        },
+        "image": "assets/stories/share/page2.jpg"
+      },
+      {
+        "line": {
+          "text": {
+            "tr": "Ne yapayım?",
+            "en": "What should I do?"
+          },
+          "audio": {
+            "tr": "assets/audio/tr/stories/share/p3.mp3",
+            "en": "assets/audio/en/stories/share/p3.mp3"
+          }
+        },
+        "choices": [
+          {
+            "image": "assets/stories/share/choice_give.png",
+            "correct": true,
+            "result": {
+              "text": {
+                "tr": "Evet, Elif’e de blok veriyorum.",
+                "en": "Yes, I give Elif some blocks too."
+              },
+              "audio": {
+                "tr": "assets/audio/tr/stories/share/p3_give.mp3",
+                "en": "assets/audio/en/stories/share/p3_give.mp3"
+              }
+            }
+          },
+          {
+            "image": "assets/stories/share/choice_grab.png",
+            "correct": false,
+            "result": {
+              "text": {
+                "tr": "Hepsini kapmayız. Paylaşırsak ikimiz de oynarız.",
+                "en": "We don't grab them all. If we share, we can both play."
+              },
+              "audio": {
+                "tr": "assets/audio/tr/stories/share/p3_grab.mp3",
+                "en": "assets/audio/en/stories/share/p3_grab.mp3"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "line": {
+          "text": {
+            "tr": "Birlikte kocaman bir kule yaptık.",
+            "en": "We built a big tower together."
+          },
+          "audio": {
+            "tr": "assets/audio/tr/stories/share/p4.mp3",
+            "en": "assets/audio/en/stories/share/p4.mp3"
+          }
+        },
+        "image": "assets/stories/share/page4.jpg"
+      },
+      {
+        "line": {
+          "text": {
+            "tr": "Eyvah, kule yıkıldı! Şimdi ne yapalım?",
+            "en": "Oh no, the tower fell down! What do we do now?"
+          },
+          "audio": {
+            "tr": "assets/audio/tr/stories/share/p5.mp3",
+            "en": "assets/audio/en/stories/share/p5.mp3"
+          }
+        },
+        "choices": [
+          {
+            "image": "assets/stories/share/choice_build.png",
+            "correct": true,
+            "result": {
+              "text": {
+                "tr": "Evet, gülüyoruz ve yeniden yapıyoruz.",
+                "en": "Yes, we laugh and build it again."
+              },
+              "audio": {
+                "tr": "assets/audio/tr/stories/share/p5_build.mp3",
+                "en": "assets/audio/en/stories/share/p5_build.mp3"
+              }
+            }
+          },
+          {
+            "image": "assets/stories/share/choice_throw.png",
+            "correct": false,
+            "result": {
+              "text": {
+                "tr": "Blokları fırlatmayız. Yeniden yaparız.",
+                "en": "We don't throw the blocks. We build it again."
+              },
+              "audio": {
+                "tr": "assets/audio/tr/stories/share/p5_throw.mp3",
+                "en": "assets/audio/en/stories/share/p5_throw.mp3"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "line": {
+          "text": {
+            "tr": "Paylaşınca oyun daha eğlenceli oluyor.",
+            "en": "Playing is more fun when we share."
+          },
+          "audio": {
+            "tr": "assets/audio/tr/stories/share/p6.mp3",
+            "en": "assets/audio/en/stories/share/p6.mp3"
+          }
+        },
+        "image": "assets/stories/share/page6.jpg"
+      }
+    ],
+    "praise": {
+      "text": {
+        "tr": "Aferin sana! Paylaşmayı öğrendin.",
+        "en": "Well done! You learned to share."
+      },
+      "audio": {
+        "tr": "assets/audio/tr/stories/share/praise.mp3",
+        "en": "assets/audio/en/stories/share/praise.mp3"
+      }
+    }
+  },
+  {
+    "id": "newfood",
+    "free": false,
+    "title": {
+      "tr": "Yeni bir yemek deniyorum",
+      "en": "I try a new food"
+    },
+    "cover": "assets/stories/newfood/cover.png",
+    "pages": [
+      {
+        "line": {
+          "text": {
+            "tr": "Akşam yemeği vakti. Masaya oturdum.",
+            "en": "It's dinner time. I sit down at the table."
+          },
+          "audio": {
+            "tr": "assets/audio/tr/stories/newfood/p1.mp3",
+            "en": "assets/audio/en/stories/newfood/p1.mp3"
+          }
+        },
+        "image": "assets/stories/newfood/page1.jpg"
+      },
+      {
+        "line": {
+          "text": {
+            "tr": "Tabağımda yeni bir yemek var: brokoli.",
+            "en": "There's a new food on my plate: broccoli."
+          },
+          "audio": {
+            "tr": "assets/audio/tr/stories/newfood/p2.mp3",
+            "en": "assets/audio/en/stories/newfood/p2.mp3"
+          }
+        },
+        "image": "assets/stories/newfood/page2.jpg"
+      },
+      {
+        "line": {
+          "text": {
+            "tr": "Ne yapayım?",
+            "en": "What should I do?"
+          },
+          "audio": {
+            "tr": "assets/audio/tr/stories/newfood/p3.mp3",
+            "en": "assets/audio/en/stories/newfood/p3.mp3"
+          }
+        },
+        "choices": [
+          {
+            "image": "assets/stories/newfood/choice_bite.png",
+            "correct": true,
+            "result": {
+              "text": {
+                "tr": "Evet, küçük bir parça alıp tadına bakıyorum.",
+                "en": "Yes, I take a tiny piece and taste it."
+              },
+              "audio": {
+                "tr": "assets/audio/tr/stories/newfood/p3_bite.mp3",
+                "en": "assets/audio/en/stories/newfood/p3_bite.mp3"
+              }
+            }
+          },
+          {
+            "image": "assets/stories/newfood/choice_throw.png",
+            "correct": false,
+            "result": {
+              "text": {
+                "tr": "Yemeği yere atmayız. Küçük bir parça deneriz.",
+                "en": "We don't throw food on the floor. We try a tiny piece."
+              },
+              "audio": {
+                "tr": "assets/audio/tr/stories/newfood/p3_throw.mp3",
+                "en": "assets/audio/en/stories/newfood/p3_throw.mp3"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "line": {
+          "text": {
+            "tr": "Önce kokladım, sonra tadına baktım.",
+            "en": "First I smell it, then I taste it."
+          },
+          "audio": {
+            "tr": "assets/audio/tr/stories/newfood/p4.mp3",
+            "en": "assets/audio/en/stories/newfood/p4.mp3"
+          }
+        },
+        "image": "assets/stories/newfood/page4.jpg"
+      },
+      {
+        "line": {
+          "text": {
+            "tr": "Pek sevmedim. Ne derim?",
+            "en": "I don't really like it. What do I say?"
+          },
+          "audio": {
+            "tr": "assets/audio/tr/stories/newfood/p5.mp3",
+            "en": "assets/audio/en/stories/newfood/p5.mp3"
+          }
+        },
+        "choices": [
+          {
+            "image": "assets/stories/newfood/choice_polite.png",
+            "correct": true,
+            "result": {
+              "text": {
+                "tr": "Evet, \"Hayır, teşekkür ederim.\" diyorum.",
+                "en": "Yes, I say, \"No, thank you.\""
+              },
+              "audio": {
+                "tr": "assets/audio/tr/stories/newfood/p5_polite.mp3",
+                "en": "assets/audio/en/stories/newfood/p5_polite.mp3"
+              }
+            }
+          },
+          {
+            "image": "assets/stories/newfood/choice_scream.png",
+            "correct": false,
+            "result": {
+              "text": {
+                "tr": "Bağırmayız. \"Hayır, teşekkür ederim.\" deriz.",
+                "en": "We don't scream. We say, \"No, thank you.\""
+              },
+              "audio": {
+                "tr": "assets/audio/tr/stories/newfood/p5_scream.mp3",
+                "en": "assets/audio/en/stories/newfood/p5_scream.mp3"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "line": {
+          "text": {
+            "tr": "Yeni bir şey denedim. Belki bir dahakine severim!",
+            "en": "I tried something new. Maybe I will like it next time!"
+          },
+          "audio": {
+            "tr": "assets/audio/tr/stories/newfood/p6.mp3",
+            "en": "assets/audio/en/stories/newfood/p6.mp3"
+          }
+        },
+        "image": "assets/stories/newfood/page6.jpg"
+      }
+    ],
+    "praise": {
+      "text": {
+        "tr": "Aferin sana! Yeni bir tat denedin.",
+        "en": "Well done! You tried a new taste."
+      },
+      "audio": {
+        "tr": "assets/audio/tr/stories/newfood/praise.mp3",
+        "en": "assets/audio/en/stories/newfood/praise.mp3"
+      }
+    }
+  },
+  {
+    "id": "barber",
+    "free": false,
+    "title": {
+      "tr": "Berbere gidiyorum",
+      "en": "I get a haircut"
+    },
+    "cover": "assets/stories/barber/cover.png",
+    "pages": [
+      {
+        "line": {
+          "text": {
+            "tr": "Saçlarım uzadı. Annemle saçımı kestirmeye gidiyoruz.",
+            "en": "My hair has grown long. Mum and I go to get a haircut."
+          },
+          "audio": {
+            "tr": "assets/audio/tr/stories/barber/p1.mp3",
+            "en": "assets/audio/en/stories/barber/p1.mp3"
+          }
+        },
+        "image": "assets/stories/barber/page1.jpg"
+      },
+      {
+        "line": {
+          "text": {
+            "tr": "Büyük koltuğa oturdum. Üstüme bir önlük taktılar.",
+            "en": "I sit in the big chair. They put a cape on me."
+          },
+          "audio": {
+            "tr": "assets/audio/tr/stories/barber/p2.mp3",
+            "en": "assets/audio/en/stories/barber/p2.mp3"
+          }
+        },
+        "image": "assets/stories/barber/page2.jpg"
+      },
+      {
+        "line": {
+          "text": {
+            "tr": "Makas çıt çıt ses çıkarıyor. Ne yaparım?",
+            "en": "The scissors go snip, snip. What do I do?"
+          },
+          "audio": {
+            "tr": "assets/audio/tr/stories/barber/p3.mp3",
+            "en": "assets/audio/en/stories/barber/p3.mp3"
+          }
+        },
+        "choices": [
+          {
+            "image": "assets/stories/barber/choice_still.png",
+            "correct": true,
+            "result": {
+              "text": {
+                "tr": "Evet, kıpırdamadan oturuyorum.",
+                "en": "Yes, I sit nice and still."
+              },
+              "audio": {
+                "tr": "assets/audio/tr/stories/barber/p3_still.mp3",
+                "en": "assets/audio/en/stories/barber/p3_still.mp3"
+              }
+            }
+          },
+          {
+            "image": "assets/stories/barber/choice_run.png",
+            "correct": false,
+            "result": {
+              "text": {
+                "tr": "Koltuktan inip koşmayız. Kıpırdamadan otururuz.",
+                "en": "We don't jump down and run. We sit still."
+              },
+              "audio": {
+                "tr": "assets/audio/tr/stories/barber/p3_run.mp3",
+                "en": "assets/audio/en/stories/barber/p3_run.mp3"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "line": {
+          "text": {
+            "tr": "Makine vızz diye ses çıkarıyor. Biraz gıdıklıyor ama acıtmıyor.",
+            "en": "The clippers go buzz. It tickles a little, but it doesn't hurt."
+          },
+          "audio": {
+            "tr": "assets/audio/tr/stories/barber/p4.mp3",
+            "en": "assets/audio/en/stories/barber/p4.mp3"
+          }
+        },
+        "image": "assets/stories/barber/page4.jpg"
+      },
+      {
+        "line": {
+          "text": {
+            "tr": "Saçım kesildi. Aynaya bakıyorum. Nasıl hissediyorum?",
+            "en": "My haircut is done. I look in the mirror. How do I feel?"
+          },
+          "audio": {
+            "tr": "assets/audio/tr/stories/barber/p5.mp3",
+            "en": "assets/audio/en/stories/barber/p5.mp3"
+          }
+        },
+        "choices": [
+          {
+            "image": "assets/stories/barber/choice_happy.png",
+            "correct": true,
+            "result": {
+              "text": {
+                "tr": "Evet, çok mutluyum. Saçım ne güzel oldu!",
+                "en": "Yes, I feel very happy. My hair looks great!"
+              },
+              "audio": {
+                "tr": "assets/audio/tr/stories/barber/p5_happy.mp3",
+                "en": "assets/audio/en/stories/barber/p5_happy.mp3"
+              }
+            }
+          },
+          {
+            "image": "assets/stories/barber/choice_sad.png",
+            "correct": false,
+            "result": {
+              "text": {
+                "tr": "Bak, gülümsüyorum. Saçım ne güzel oldu!",
+                "en": "Look, I'm smiling. My hair looks great!"
+              },
+              "audio": {
+                "tr": "assets/audio/tr/stories/barber/p5_sad.mp3",
+                "en": "assets/audio/en/stories/barber/p5_sad.mp3"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "line": {
+          "text": {
+            "tr": "\"Teşekkür ederim!\" dedim ve eve döndük.",
+            "en": "I said, \"Thank you!\" and we went home."
+          },
+          "audio": {
+            "tr": "assets/audio/tr/stories/barber/p6.mp3",
+            "en": "assets/audio/en/stories/barber/p6.mp3"
+          }
+        },
+        "image": "assets/stories/barber/page6.jpg"
+      }
+    ],
+    "praise": {
+      "text": {
+        "tr": "Aferin sana! Çok sakin oturdun.",
+        "en": "Well done! You sat so calmly."
+      },
+      "audio": {
+        "tr": "assets/audio/tr/stories/barber/praise.mp3",
+        "en": "assets/audio/en/stories/barber/praise.mp3"
+      }
+    }
+  },
+  {
+    "id": "school",
+    "free": false,
+    "title": {
+      "tr": "Okula gidiyorum",
+      "en": "I go to school"
+    },
+    "cover": "assets/stories/school/cover.png",
+    "pages": [
+      {
+        "line": {
+          "text": {
+            "tr": "Günaydın! Bugün okula gidiyorum.",
+            "en": "Good morning! Today I'm going to school."
+          },
+          "audio": {
+            "tr": "assets/audio/tr/stories/school/p1.mp3",
+            "en": "assets/audio/en/stories/school/p1.mp3"
+          }
+        },
+        "image": "assets/stories/school/page1.jpg"
+      },
+      {
+        "line": {
+          "text": {
+            "tr": "Çantamı sırtıma taktım. Annemle okula yürüyoruz.",
+            "en": "I put on my backpack. Mum and I walk to school."
+          },
+          "audio": {
+            "tr": "assets/audio/tr/stories/school/p2.mp3",
+            "en": "assets/audio/en/stories/school/p2.mp3"
+          }
+        },
+        "image": "assets/stories/school/page2.jpg"
+      },
+      {
+        "line": {
+          "text": {
+            "tr": "Okulun kapısına geldik. Ne yaparım?",
+            "en": "We're at the school door. What do I do?"
+          },
+          "audio": {
+            "tr": "assets/audio/tr/stories/school/p3.mp3",
+            "en": "assets/audio/en/stories/school/p3.mp3"
+          }
+        },
+        "choices": [
+          {
+            "image": "assets/stories/school/choice_wave.png",
+            "correct": true,
+            "result": {
+              "text": {
+                "tr": "Evet, anneme sarılıp el sallıyorum. Annem beni sonra alacak.",
+                "en": "Yes, I hug Mum and wave goodbye. She will pick me up later."
+              },
+              "audio": {
+                "tr": "assets/audio/tr/stories/school/p3_wave.mp3",
+                "en": "assets/audio/en/stories/school/p3_wave.mp3"
+              }
+            }
+          },
+          {
+            "image": "assets/stories/school/choice_cry.png",
+            "correct": false,
+            "result": {
+              "text": {
+                "tr": "Yere yatıp ağlamayız. Annem beni sonra alacak.",
+                "en": "We don't lie on the floor and cry. Mum will pick me up later."
+              },
+              "audio": {
+                "tr": "assets/audio/tr/stories/school/p3_cry.mp3",
+                "en": "assets/audio/en/stories/school/p3_cry.mp3"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "line": {
+          "text": {
+            "tr": "Öğretmenim beni gülümseyerek karşıladı.",
+            "en": "My teacher welcomes me with a big smile."
+          },
+          "audio": {
+            "tr": "assets/audio/tr/stories/school/p4.mp3",
+            "en": "assets/audio/en/stories/school/p4.mp3"
+          }
+        },
+        "image": "assets/stories/school/page4.jpg"
+      },
+      {
+        "line": {
+          "text": {
+            "tr": "Arkadaşlarım oyun oynuyor. Ne yaparım?",
+            "en": "My friends are playing. What do I do?"
+          },
+          "audio": {
+            "tr": "assets/audio/tr/stories/school/p5.mp3",
+            "en": "assets/audio/en/stories/school/p5.mp3"
+          }
+        },
+        "choices": [
+          {
+            "image": "assets/stories/school/choice_join.png",
+            "correct": true,
+            "result": {
+              "text": {
+                "tr": "Evet, \"Ben de oynayabilir miyim?\" diyorum.",
+                "en": "Yes, I ask, \"Can I play too?\""
+              },
+              "audio": {
+                "tr": "assets/audio/tr/stories/school/p5_join.mp3",
+                "en": "assets/audio/en/stories/school/p5_join.mp3"
+              }
+            }
+          },
+          {
+            "image": "assets/stories/school/choice_knock.png",
+            "correct": false,
+            "result": {
+              "text": {
+                "tr": "Oyunlarını bozmayız. \"Ben de oynayabilir miyim?\" deriz.",
+                "en": "We don't knock over their game. We ask, \"Can I play too?\""
+              },
+              "audio": {
+                "tr": "assets/audio/tr/stories/school/p5_knock.mp3",
+                "en": "assets/audio/en/stories/school/p5_knock.mp3"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "line": {
+          "text": {
+            "tr": "Okulda çok eğlendim. Annem beni almaya geldi!",
+            "en": "I had lots of fun at school. Mum came to pick me up!"
+          },
+          "audio": {
+            "tr": "assets/audio/tr/stories/school/p6.mp3",
+            "en": "assets/audio/en/stories/school/p6.mp3"
+          }
+        },
+        "image": "assets/stories/school/page6.jpg"
+      }
+    ],
+    "praise": {
+      "text": {
+        "tr": "Aferin sana! Okul gününü çok güzel geçirdin.",
+        "en": "Well done! You had a great day at school."
+      },
+      "audio": {
+        "tr": "assets/audio/tr/stories/school/praise.mp3",
+        "en": "assets/audio/en/stories/school/praise.mp3"
+      }
+    }
+  },
+  {
+    "id": "hand",
+    "free": false,
+    "title": {
+      "tr": "Konuşmak için elimi kaldırırım",
+      "en": "I raise my hand to talk"
+    },
+    "cover": "assets/stories/hand/cover.png",
+    "pages": [
+      {
+        "line": {
+          "text": {
+            "tr": "Sınıftayız. Öğretmenim bize hikâye okuyor.",
+            "en": "We're in class. My teacher is reading us a story."
+          },
+          "audio": {
+            "tr": "assets/audio/tr/stories/hand/p1.mp3",
+            "en": "assets/audio/en/stories/hand/p1.mp3"
+          }
+        },
+        "image": "assets/stories/hand/page1.jpg"
+      },
+      {
+        "line": {
+          "text": {
+            "tr": "Benim de söylemek istediğim bir şey var.",
+            "en": "I have something I want to say too."
+          },
+          "audio": {
+            "tr": "assets/audio/tr/stories/hand/p2.mp3",
+            "en": "assets/audio/en/stories/hand/p2.mp3"
+          }
+        },
+        "image": "assets/stories/hand/page2.jpg"
+      },
+      {
+        "line": {
+          "text": {
+            "tr": "Ne yaparım?",
+            "en": "What do I do?"
+          },
+          "audio": {
+            "tr": "assets/audio/tr/stories/hand/p3.mp3",
+            "en": "assets/audio/en/stories/hand/p3.mp3"
+          }
+        },
+        "choices": [
+          {
+            "image": "assets/stories/hand/choice_raise.png",
+            "correct": true,
+            "result": {
+              "text": {
+                "tr": "Evet, sessizce elimi kaldırıyorum.",
+                "en": "Yes, I quietly raise my hand."
+              },
+              "audio": {
+                "tr": "assets/audio/tr/stories/hand/p3_raise.mp3",
+                "en": "assets/audio/en/stories/hand/p3_raise.mp3"
+              }
+            }
+          },
+          {
+            "image": "assets/stories/hand/choice_shout.png",
+            "correct": false,
+            "result": {
+              "text": {
+                "tr": "Bağırmayız. Elimizi kaldırırız.",
+                "en": "We don't shout. We raise our hand."
+              },
+              "audio": {
+                "tr": "assets/audio/tr/stories/hand/p3_shout.mp3",
+                "en": "assets/audio/en/stories/hand/p3_shout.mp3"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "line": {
+          "text": {
+            "tr": "Öğretmenim beni gördü. \"Söyle bakalım.\" dedi.",
+            "en": "My teacher sees me. She says, \"Go ahead.\""
+          },
+          "audio": {
+            "tr": "assets/audio/tr/stories/hand/p4.mp3",
+            "en": "assets/audio/en/stories/hand/p4.mp3"
+          }
+        },
+        "image": "assets/stories/hand/page4.jpg"
+      },
+      {
+        "line": {
+          "text": {
+            "tr": "Şimdi arkadaşım konuşuyor. Ne yaparım?",
+            "en": "Now my friend is talking. What do I do?"
+          },
+          "audio": {
+            "tr": "assets/audio/tr/stories/hand/p5.mp3",
+            "en": "assets/audio/en/stories/hand/p5.mp3"
+          }
+        },
+        "choices": [
+          {
+            "image": "assets/stories/hand/choice_listen.png",
+            "correct": true,
+            "result": {
+              "text": {
+                "tr": "Evet, sessizce dinliyorum.",
+                "en": "Yes, I listen quietly."
+              },
+              "audio": {
+                "tr": "assets/audio/tr/stories/hand/p5_listen.mp3",
+                "en": "assets/audio/en/stories/hand/p5_listen.mp3"
+              }
+            }
+          },
+          {
+            "image": "assets/stories/hand/choice_interrupt.png",
+            "correct": false,
+            "result": {
+              "text": {
+                "tr": "Arkadaşımızın sözünü kesmeyiz. Sessizce dinleriz.",
+                "en": "We don't talk over our friend. We listen quietly."
+              },
+              "audio": {
+                "tr": "assets/audio/tr/stories/hand/p5_interrupt.mp3",
+                "en": "assets/audio/en/stories/hand/p5_interrupt.mp3"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "line": {
+          "text": {
+            "tr": "Sıramı bekledim. Herkes beni dinledi.",
+            "en": "I waited my turn, and everyone listened to me."
+          },
+          "audio": {
+            "tr": "assets/audio/tr/stories/hand/p6.mp3",
+            "en": "assets/audio/en/stories/hand/p6.mp3"
+          }
+        },
+        "image": "assets/stories/hand/page6.jpg"
+      }
+    ],
+    "praise": {
+      "text": {
+        "tr": "Aferin sana! Sıranı güzelce bekledin.",
+        "en": "Well done! You waited for your turn so nicely."
+      },
+      "audio": {
+        "tr": "assets/audio/tr/stories/hand/praise.mp3",
+        "en": "assets/audio/en/stories/hand/praise.mp3"
+      }
+    }
+  },
+  {
+    "id": "seatbelt",
+    "free": false,
+    "title": {
+      "tr": "Arabada kemerimi takarım",
+      "en": "I wear my seat belt in the car"
+    },
+    "cover": "assets/stories/seatbelt/cover.png",
+    "pages": [
+      {
+        "line": {
+          "text": {
+            "tr": "Annemle arabayla gezmeye gidiyoruz.",
+            "en": "Mum and I are going for a ride in the car."
+          },
+          "audio": {
+            "tr": "assets/audio/tr/stories/seatbelt/p1.mp3",
+            "en": "assets/audio/en/stories/seatbelt/p1.mp3"
+          }
+        },
+        "image": "assets/stories/seatbelt/page1.jpg"
+      },
+      {
+        "line": {
+          "text": {
+            "tr": "Arkadaki çocuk koltuğuma oturdum.",
+            "en": "I sit in my car seat in the back."
+          },
+          "audio": {
+            "tr": "assets/audio/tr/stories/seatbelt/p2.mp3",
+            "en": "assets/audio/en/stories/seatbelt/p2.mp3"
+          }
+        },
+        "image": "assets/stories/seatbelt/page2.jpg"
+      },
+      {
+        "line": {
+          "text": {
+            "tr": "Araba yola çıkmadan ne yaparım?",
+            "en": "Before the car goes, what do I do?"
+          },
+          "audio": {
+            "tr": "assets/audio/tr/stories/seatbelt/p3.mp3",
+            "en": "assets/audio/en/stories/seatbelt/p3.mp3"
+          }
+        },
+        "choices": [
+          {
+            "image": "assets/stories/seatbelt/choice_buckle.png",
+            "correct": true,
+            "result": {
+              "text": {
+                "tr": "Evet, kemerimi takıyorum. Klik!",
+                "en": "Yes, I buckle my seat belt. Click!"
+              },
+              "audio": {
+                "tr": "assets/audio/tr/stories/seatbelt/p3_buckle.mp3",
+                "en": "assets/audio/en/stories/seatbelt/p3_buckle.mp3"
+              }
+            }
+          },
+          {
+            "image": "assets/stories/seatbelt/choice_stand.png",
+            "correct": false,
+            "result": {
+              "text": {
+                "tr": "Arabada ayağa kalkmayız. Kemerimizi takarız.",
+                "en": "We don't stand up in the car. We buckle our seat belt."
+              },
+              "audio": {
+                "tr": "assets/audio/tr/stories/seatbelt/p3_stand.mp3",
+                "en": "assets/audio/en/stories/seatbelt/p3_stand.mp3"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "line": {
+          "text": {
+            "tr": "Annem de kemerini taktı. Hadi yola çıkalım!",
+            "en": "Mum buckles her seat belt too. Off we go!"
+          },
+          "audio": {
+            "tr": "assets/audio/tr/stories/seatbelt/p4.mp3",
+            "en": "assets/audio/en/stories/seatbelt/p4.mp3"
+          }
+        },
+        "image": "assets/stories/seatbelt/page4.jpg"
+      },
+      {
+        "line": {
+          "text": {
+            "tr": "Yol uzun sürüyor, biraz sıkıldım. Ne yaparım?",
+            "en": "The ride is long and I feel a bit bored. What do I do?"
+          },
+          "audio": {
+            "tr": "assets/audio/tr/stories/seatbelt/p5.mp3",
+            "en": "assets/audio/en/stories/seatbelt/p5.mp3"
+          }
+        },
+        "choices": [
+          {
+            "image": "assets/stories/seatbelt/choice_book.png",
+            "correct": true,
+            "result": {
+              "text": {
+                "tr": "Evet, kitabıma bakıyorum.",
+                "en": "Yes, I look at my book."
+              },
+              "audio": {
+                "tr": "assets/audio/tr/stories/seatbelt/p5_book.mp3",
+                "en": "assets/audio/en/stories/seatbelt/p5_book.mp3"
+              }
+            }
+          },
+          {
+            "image": "assets/stories/seatbelt/choice_unbuckle.png",
+            "correct": false,
+            "result": {
+              "text": {
+                "tr": "Kemerimizi asla çıkarmayız. Kitaba bakabiliriz.",
+                "en": "We never take off our seat belt. We can look at a book."
+              },
+              "audio": {
+                "tr": "assets/audio/tr/stories/seatbelt/p5_unbuckle.mp3",
+                "en": "assets/audio/en/stories/seatbelt/p5_unbuckle.mp3"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "line": {
+          "text": {
+            "tr": "Geldik! Araba durunca kemerimi çıkardım.",
+            "en": "We're here! The car stops, and I take off my seat belt."
+          },
+          "audio": {
+            "tr": "assets/audio/tr/stories/seatbelt/p6.mp3",
+            "en": "assets/audio/en/stories/seatbelt/p6.mp3"
+          }
+        },
+        "image": "assets/stories/seatbelt/page6.jpg"
+      }
+    ],
+    "praise": {
+      "text": {
+        "tr": "Aferin sana! Yolda hep kemerin takılıydı.",
+        "en": "Well done! You kept your seat belt on the whole way."
+      },
+      "audio": {
+        "tr": "assets/audio/tr/stories/seatbelt/praise.mp3",
+        "en": "assets/audio/en/stories/seatbelt/praise.mp3"
+      }
+    }
+  },
+  {
+    "id": "market",
+    "free": false,
+    "title": {
+      "tr": "Markette sakin kalırım",
+      "en": "I stay calm at the supermarket"
+    },
+    "cover": "assets/stories/market/cover.png",
+    "pages": [
+      {
+        "line": {
+          "text": {
+            "tr": "Annemle markete gidiyoruz.",
+            "en": "Mum and I go to the supermarket."
+          },
+          "audio": {
+            "tr": "assets/audio/tr/stories/market/p1.mp3",
+            "en": "assets/audio/en/stories/market/p1.mp3"
+          }
+        },
+        "image": "assets/stories/market/page1.jpg"
+      },
+      {
+        "line": {
+          "text": {
+            "tr": "Arabayı birlikte itiyoruz. Annem listeye bakıyor.",
+            "en": "We push the trolley together. Mum looks at her list."
+          },
+          "audio": {
+            "tr": "assets/audio/tr/stories/market/p2.mp3",
+            "en": "assets/audio/en/stories/market/p2.mp3"
+          }
+        },
+        "image": "assets/stories/market/page2.jpg"
+      },
+      {
+        "line": {
+          "text": {
+            "tr": "Rafta şeker gördüm. Çok istiyorum! Ne yaparım?",
+            "en": "I see sweets on the shelf. I really want some! What do I do?"
+          },
+          "audio": {
+            "tr": "assets/audio/tr/stories/market/p3.mp3",
+            "en": "assets/audio/en/stories/market/p3.mp3"
+          }
+        },
+        "choices": [
+          {
+            "image": "assets/stories/market/choice_ask.png",
+            "correct": true,
+            "result": {
+              "text": {
+                "tr": "Evet, anneme sakince soruyorum.",
+                "en": "Yes, I ask Mum calmly."
+              },
+              "audio": {
+                "tr": "assets/audio/tr/stories/market/p3_ask.mp3",
+                "en": "assets/audio/en/stories/market/p3_ask.mp3"
+              }
+            }
+          },
+          {
+            "image": "assets/stories/market/choice_tantrum.png",
+            "correct": false,
+            "result": {
+              "text": {
+                "tr": "Yere yatıp bağırmayız. Anneme sakince sorarız.",
+                "en": "We don't lie on the floor and scream. We ask Mum calmly."
+              },
+              "audio": {
+                "tr": "assets/audio/tr/stories/market/p3_tantrum.mp3",
+                "en": "assets/audio/en/stories/market/p3_tantrum.mp3"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "line": {
+          "text": {
+            "tr": "Annem \"Bugün değil.\" dedi. Derin bir nefes aldım.",
+            "en": "Mum says, \"Not today.\" I take a deep breath."
+          },
+          "audio": {
+            "tr": "assets/audio/tr/stories/market/p4.mp3",
+            "en": "assets/audio/en/stories/market/p4.mp3"
+          }
+        },
+        "image": "assets/stories/market/page4.jpg"
+      },
+      {
+        "line": {
+          "text": {
+            "tr": "Anneme nasıl yardım ederim?",
+            "en": "How can I help Mum?"
+          },
+          "audio": {
+            "tr": "assets/audio/tr/stories/market/p5.mp3",
+            "en": "assets/audio/en/stories/market/p5.mp3"
+          }
+        },
+        "choices": [
+          {
+            "image": "assets/stories/market/choice_help.png",
+            "correct": true,
+            "result": {
+              "text": {
+                "tr": "Evet, elmaları arabaya koyuyorum.",
+                "en": "Yes, I put the apples in the trolley."
+              },
+              "audio": {
+                "tr": "assets/audio/tr/stories/market/p5_help.mp3",
+                "en": "assets/audio/en/stories/market/p5_help.mp3"
+              }
+            }
+          },
+          {
+            "image": "assets/stories/market/choice_runaway.png",
+            "correct": false,
+            "result": {
+              "text": {
+                "tr": "Annemizden uzaklaşmayız. Ona yardım ederiz.",
+                "en": "We don't run away from Mum. We help her."
+              },
+              "audio": {
+                "tr": "assets/audio/tr/stories/market/p5_runaway.mp3",
+                "en": "assets/audio/en/stories/market/p5_runaway.mp3"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "line": {
+          "text": {
+            "tr": "Kasada sıramızı bekledik ve eve döndük.",
+            "en": "We waited our turn at the checkout and went home."
+          },
+          "audio": {
+            "tr": "assets/audio/tr/stories/market/p6.mp3",
+            "en": "assets/audio/en/stories/market/p6.mp3"
+          }
+        },
+        "image": "assets/stories/market/page6.jpg"
+      }
+    ],
+    "praise": {
+      "text": {
+        "tr": "Aferin sana! Markette çok sakin kaldın.",
+        "en": "Well done! You stayed so calm at the supermarket."
+      },
+      "audio": {
+        "tr": "assets/audio/tr/stories/market/praise.mp3",
+        "en": "assets/audio/en/stories/market/praise.mp3"
+      }
+    }
   }
 ]

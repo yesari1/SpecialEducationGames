@@ -904,11 +904,15 @@ class PairTemplate extends GameTemplate {
             .toList()
           ..shuffle(random);
     final dropOn = game.look == 'basket' || game.look == 'drop';
-    final size = round.choices.isNotEmpty
+    final wanted = round.choices.isNotEmpty
         ? min(max(ctx.choiceCount, 2), round.choices.length)
         : dropOn
         ? min(ctx.choiceCount, 3)
         : ctx.choiceCount;
+    // A fixed set of answers (yes/no, cube/sphere) is always offered whole.
+    final size = game.choicePool.isEmpty
+        ? wanted
+        : min(max(wanted, 2), cards.length);
     if (wrong.length < size - 1) throw StateError('Not enough choices');
     final choices = [target, ...wrong.take(size - 1)]..shuffle(random);
     final shown = round.stimulus == null

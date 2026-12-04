@@ -7,7 +7,10 @@ import 'package:special_education_games/core/audio/audio_service.dart';
 import 'package:special_education_games/core/content/content_repository.dart';
 import 'package:special_education_games/core/db/app_database.dart';
 import 'package:special_education_games/features/game/game_screen.dart';
+import 'package:special_education_games/features/game/round_spec.dart';
+import 'package:special_education_games/features/game/widgets/basamak_views.dart';
 import 'package:special_education_games/features/game/widgets/body_map_view.dart';
+import 'package:special_education_games/features/game/widgets/counted_objects.dart';
 import 'package:special_education_games/features/game/widgets/fill_basket_view.dart';
 import 'package:special_education_games/features/game/widgets/music_views.dart';
 import 'package:special_education_games/features/game/widgets/round_choices_view.dart';
@@ -16,6 +19,16 @@ import 'package:special_education_games/features/game/widgets/scene_game_view.da
 /// Every card in every active theme, every tier, both languages: the game
 /// opens without errors, shows something to answer, and a correct answer
 /// moves the round on (or Learn reaches its Finish button).
+const basamakViews = [
+  MemoryBoard,
+  GazeView,
+  ImitateView,
+  TraceBoard,
+  SizeOrderView,
+  ClockView,
+  WordBuildView,
+];
+
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   late ContentRepository content;
@@ -132,6 +145,26 @@ void main() {
                     .celebrating) {
                   problems.add('$tag: finished scene not accepted');
                 }
+              } else if (basamakViews.any(
+                (type) => find.byType(type).evaluate().isNotEmpty,
+              )) {
+                // Basamak views (memory, gaze, imitation, tracing, size
+                // order, clock, word): finishing the task answers.
+                final type = basamakViews.firstWhere(
+                  (type) => find.byType(type).evaluate().isNotEmpty,
+                );
+                final dynamic view = tester.widget(find.byType(type));
+                (view.callbacks as RoundCallbacks).onSelect(
+                  (view.spec as RoundSpec).target,
+                );
+                await tester.pump();
+                answered++;
+                final dynamic after = tester.widget(find.byType(type));
+                if (!(after.hint as HintViewState).celebrating) {
+                  problems.add('$tag: finished task not accepted');
+                }
+              } else if (find.byType(CountedObjects).evaluate().isNotEmpty) {
+                // Counting along has nothing wrong to pick (own test).
               } else if (find.byType(FillBasketView).evaluate().isNotEmpty ||
                   find.byType(EchoView).evaluate().isNotEmpty ||
                   find.byType(FreePlayView).evaluate().isNotEmpty) {

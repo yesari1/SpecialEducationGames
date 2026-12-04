@@ -218,6 +218,30 @@ flutter:
     - assets/stories/doctor/
     - assets/audio/tr/stories/doctor/
     - assets/audio/en/stories/doctor/
+    - assets/stories/toilet/
+    - assets/audio/tr/stories/toilet/
+    - assets/audio/en/stories/toilet/
+    - assets/stories/share/
+    - assets/audio/tr/stories/share/
+    - assets/audio/en/stories/share/
+    - assets/stories/newfood/
+    - assets/audio/tr/stories/newfood/
+    - assets/audio/en/stories/newfood/
+    - assets/stories/barber/
+    - assets/audio/tr/stories/barber/
+    - assets/audio/en/stories/barber/
+    - assets/stories/school/
+    - assets/audio/tr/stories/school/
+    - assets/audio/en/stories/school/
+    - assets/stories/hand/
+    - assets/audio/tr/stories/hand/
+    - assets/audio/en/stories/hand/
+    - assets/stories/seatbelt/
+    - assets/audio/tr/stories/seatbelt/
+    - assets/audio/en/stories/seatbelt/
+    - assets/stories/market/
+    - assets/audio/tr/stories/market/
+    - assets/audio/en/stories/market/
     - assets/images/emotions/
     - assets/audio/tr/emotions/
     - assets/audio/en/emotions/

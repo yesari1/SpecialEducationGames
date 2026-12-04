@@ -133,15 +133,23 @@ void main() {
                 final ids = spec.choices.map((item) => item.id).toList();
                 final uniqueIds = ids.toSet();
                 // Fill-the-basket has one answer: the requested number.
-                final singleChoice =
-                    gameId == 'G02' || gameId == 'G55' || gameId == 'G38';
+                // Counting along, imitating, tracing, ordering by size,
+                // setting the clock and building a word have one task and
+                // no wrong card to pick.
+                final singleChoice = const {
+                  'G02', 'G55', 'G38', 'G78', 'G85', 'G88', 'G89', 'G91',
+                  'G98', 'G100', 'G101',
+                }.contains(gameId);
                 // Odd-one-out needs a group of at least two plus the odd one.
                 final specialThree =
                     (gameId == 'G36' && difficulty == Difficulty.hard) ||
                     (gameId == 'G17' && difficulty == Difficulty.easy);
                 // Free play lays out every instrument at once.
+                // Memory lays out its pairs: up to six cards.
                 final maxChoices = gameId == 'G76'
                     ? uniqueIds.length
+                    : gameId == 'G79'
+                    ? 6
                     : singleChoice
                     ? 1
                     : specialThree

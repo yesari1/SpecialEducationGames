@@ -386,8 +386,9 @@ void main() {
       await mount(tester, const Size(800, 360), 2.0, creditsScreen(state));
       final photos = flattenRealPhotoCreditEntries(photoAssets);
       // 31 earlier verified photos, ten Food & Drinks photos, the R32
-      // single-object cucumber, mandarin and onion, and the R45 watermelon.
-      expect(photoAssets.length, 45);
+      // single-object cucumber, mandarin and onion, the R45 watermelon, and
+      // (Basamak, Dec 2026) 38 school and toy photos and 8 food and drinks.
+      expect(photoAssets.length, 91);
       // Animals, the round-end applause, weather and instruments.
       expect(sounds.length, greaterThanOrEqualTo(16));
       expect(sounds.length + photos.length, greaterThanOrEqualTo(40));
@@ -779,7 +780,8 @@ void main() {
             expect(counter, findsOneWidget, reason: '$stage counter');
             // The games tab grew with the Feelings, Our Body and Our Home
             // themes (Nov 2026).
-            for (var page = 0; page < 128; page++) {
+            // ...and with the Basamak themes (Dec 2026).
+            for (var page = 0; page < 192; page++) {
               await checkCurrentPage('$stage page $page');
               final button = tester.widget<IconButton>(next);
               if (button.onPressed == null) return;
