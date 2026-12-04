@@ -10,7 +10,7 @@ Bu taslak, Android için Özel Eğitim Oyunları uygulamasının incelenen yerel
 
 ## Çocuk profilleri ve cihazda tutulan bilgiler
 
-Uygulama, oyun için ebeveynin girdiği bir çocuk takma adını, avatarı ve isteğe bağlı başlangıç anketi yanıtlarını cihazdaki yerel SQLite veritabanında saklar. Anket; yaş aralığı, iletişim biçimi, söylenen nesneyi gösterme, dokunma/sürükleme becerisi, sese hassasiyet, odaklanma süresi, bilinen/tercih edilen temalar ve sayma becerisi hakkında seçenekler içerir. Bu yanıtlar yerel profil ayarları ve oyun tercihleri için kullanılır.
+Uygulama, oyun için ebeveynin girdiği bir çocuk takma adını, avatarı ve isteğe bağlı başlangıç anketi yanıtlarını cihazdaki yerel SQLite veritabanında saklar. Anket; yaş aralığı, iletişim biçimi, söylenen nesneyi gösterme, dokunma/sürükleme becerisi, sese hassasiyet, odaklanma süresi, bilinen/tercih edilen temalar ve sayma becerisi hakkında seçenekler içerir. Aralık 2026'dan beri anket, uygulamanın kullanım amacını ve eşleştirme, taklit etme, isteğini anlatma becerilerini de sorar. Bu yanıtlar yerel profil ayarları ve oyun tercihleri için kullanılır; yanıtlardan çıkan başlangıç basamağı (1-4 arası tek bir sayı) çocuk profilinin ayarlarıyla birlikte hesapta saklanır, yanıtların kendisi cihazdan çıkmaz.
 
 Oyun geçmişi cihazda; tema/oyun/öğe kimlikleri, zorluk, yanlış yanıt ve ipucu sayıları, seçilen seçenek kimlikleri, yanıt gecikmesi, aktif/tepkisiz süre ve tur zamanları gibi alanlarla tutulur. Profil ayarları, uygulama dili, ses/erişilebilirlik tercihleri, ebeveyn kapısı PIN'inin tuzlanmış özeti ve yerel satın alma erişim önbelleği de cihaz verileridir. Takma ad, avatar, anket yanıtları ve ham seçim geçmişi özet eşitleme payload'ına dahil edilmez.
 

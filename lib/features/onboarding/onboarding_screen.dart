@@ -42,15 +42,26 @@ class OnboardingScreen extends StatefulWidget {
 /// Onboarding illustrations (docs/illustration-style.md).
 const _illustrations = 'assets/illustrations/onboarding';
 
-/// First run: welcome, child, one question, the Premium offer, the daily
-/// goal (with the reminder question), hand-off. Adding a child: child, questions, goal.
-enum OnboardingStep { welcome, child, question, trial, goal, handoff }
+/// First run: welcome, child, the purpose (with the skill questions on the
+/// special-education path), one question, the Premium offer, the daily goal
+/// (with the reminder question), hand-off. Adding a child: child, purpose,
+/// skills, questions, goal.
+enum OnboardingStep {
+  welcome,
+  child,
+  purpose,
+  skills,
+  question,
+  trial,
+  goal,
+  handoff,
+}
 
 class _OnboardingScreenState extends State<OnboardingScreen> {
   /// The short get-to-know set; the full survey stays in the profile editor.
   /// First run asks only the first (the offer comes after four taps);
   /// adding a child from the family area keeps all four.
-  static const questionKeys = ['favorite', 'known', 'sound', 'focus'];
+  static const questionKeys = ['favorite', 'sound', 'focus'];
   static final _allQuestions = [
     for (final key in questionKeys)
       surveyQuestions.firstWhere((q) => q.key == key),
@@ -114,15 +125,23 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
     super.dispose();
   }
 
+  /// The first two purposes lead to the four skill questions (Basamak).
+  bool get _special => Basamak.specialPath(answers);
+  int get _before => _special ? 3 : 2;
+
   /// Steps that show progress dots (welcome and hand-off are framing screens).
   int get _progressIndex => switch (step) {
     OnboardingStep.child => 0,
-    OnboardingStep.question => 1 + question,
-    OnboardingStep.goal => (widget.addChild ? 1 : 2) + questions.length,
-    OnboardingStep.trial => 1 + questions.length,
+    OnboardingStep.purpose => 1,
+    OnboardingStep.skills => 2,
+    OnboardingStep.question => _before + question,
+    OnboardingStep.goal =>
+      (widget.addChild ? _before : _before + 1) + questions.length,
+    OnboardingStep.trial => _before + questions.length,
     _ => -1,
   };
-  int get _progressCount => (widget.addChild ? 2 : 3) + questions.length;
+  int get _progressCount =>
+      (widget.addChild ? _before + 1 : _before + 2) + questions.length;
 
   /// Framing pages without the top bar (no back button or dots).
   bool get _framing => step == OnboardingStep.welcome;
@@ -133,6 +152,10 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
     // Install funnel: which setup screen people leave (first run only).
     if (!widget.addChild) {
       if (step == OnboardingStep.child) unawaited(s.funnelStep('obChild'));
+      if (step == OnboardingStep.purpose) {
+        unawaited(s.funnelStep('obPurpose'));
+      }
+      if (step == OnboardingStep.skills) unawaited(s.funnelStep('obSkills'));
       if (step == OnboardingStep.question) {
         final key = questions[question].key;
         unawaited(s.funnelStep('ob${key[0].toUpperCase()}${key.substring(1)}'));
@@ -154,6 +177,11 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
         case OnboardingStep.welcome:
           step = OnboardingStep.child;
         case OnboardingStep.child:
+          step = OnboardingStep.purpose;
+        case OnboardingStep.purpose:
+          step = _special ? OnboardingStep.skills : OnboardingStep.question;
+          question = 0;
+        case OnboardingStep.skills:
           step = OnboardingStep.question;
           question = 0;
         case OnboardingStep.question:
@@ -185,11 +213,15 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
           } else {
             step = OnboardingStep.welcome;
           }
+        case OnboardingStep.purpose:
+          step = OnboardingStep.child;
+        case OnboardingStep.skills:
+          step = OnboardingStep.purpose;
         case OnboardingStep.question:
           if (question > 0) {
             question--;
           } else {
-            step = OnboardingStep.child;
+            step = _special ? OnboardingStep.skills : OnboardingStep.purpose;
           }
         case OnboardingStep.goal:
           // First run: the profile is saved and the offer is behind.
@@ -212,7 +244,28 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
     return l10n.obDefaultNickname;
   }
 
-  Map<String, dynamic> get _survey => {
+  /// The answers with the starting step they give (Basamak); the skill
+  /// answers stay only on the special-education path.
+  Map<String, dynamic> get _survey {
+    final survey = _answers;
+    if (!Basamak.specialPath(survey)) {
+      for (final key in Basamak.skillKeys) {
+        survey.remove(key);
+      }
+    }
+    final step = Basamak.fromAnswers(survey);
+    if (step != null) {
+      survey[Basamak.key] = step;
+      survey[Basamak.historyKey] = Basamak.withHistory(
+        survey,
+        step,
+        DateTime.now(),
+      );
+    }
+    return survey;
+  }
+
+  Map<String, dynamic> get _answers => {
     ...answers,
     'gender': ?gender,
     if (ageYears case final age?) ...{
@@ -831,6 +884,86 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
     );
   }
 
+  /// What the app is for: two special-education purposes lead to the skill
+  /// questions, the other two start from the age (Basamak).
+  Widget _purpose() {
+    final options = [
+      l10n.obPurpose0,
+      l10n.obPurpose1,
+      l10n.obPurpose2,
+      l10n.obPurpose3,
+    ];
+    const pictures = ['special', 'speech', 'play', 'school'];
+    return _frame(
+      skippable: true,
+      fit: true,
+      children: [
+        _title(l10n.obPurposeTitle, key: const ValueKey('purpose-title')),
+        const SizedBox(height: SegSpace.s3),
+        for (var i = 0; i < options.length; i++) ...[
+          if (i > 0) const SizedBox(height: SegSpace.s3),
+          PictureOption(
+            key: ValueKey('purpose-option-$i'),
+            label: options[i],
+            picture: Image.asset(
+              '$_illustrations/opt_purpose_${pictures[i]}.png',
+              fit: BoxFit.contain,
+              excludeFromSemantics: true,
+            ),
+            wide: true,
+            multiple: false,
+            selected: answers[Basamak.purposeKey] == i,
+            onTap: () => setState(() => answers[Basamak.purposeKey] = i),
+          ),
+        ],
+      ],
+      primary: _continue(onPressed: _next),
+    );
+  }
+
+  /// Four short skill questions on one page (special-education path).
+  Widget _skills() {
+    final compact = MediaQuery.sizeOf(context).height < 700;
+    final yesNo = [l10n.obSkillNotYet, l10n.obSkillSometimes, l10n.obSkillYes];
+    final rows = [
+      (Basamak.understandKey, l10n.obSkill0, 'point', yesNo),
+      (Basamak.matchKey, l10n.obSkill1, 'match', yesNo),
+      (Basamak.imitateKey, l10n.obSkill2, 'clap', yesNo),
+      (
+        Basamak.requestKey,
+        l10n.obSkill3,
+        'ask',
+        [l10n.obAskHand, l10n.obAskPoint, l10n.obAskSay],
+      ),
+    ];
+    return _frame(
+      skippable: true,
+      fit: true,
+      children: [
+        _title(l10n.obSkillsTitle, key: const ValueKey('skills-title')),
+        for (final (key, question, picture, labels) in rows) ...[
+          SizedBox(height: compact ? SegSpace.s2 : SegSpace.s3),
+          SkillQuestion(
+            key: ValueKey('skill-$key'),
+            question: question,
+            compact: compact,
+            picture: Image.asset(
+              '$_illustrations/opt_skill_$picture.png',
+              fit: BoxFit.contain,
+              excludeFromSemantics: true,
+            ),
+            answers: labels,
+            value: answers[key] as int?,
+            onChanged: (i) => setState(() => answers[key] = i),
+          ),
+        ],
+      ],
+      primary: _continue(
+        onPressed: rows.every((r) => answers[r.$1] is int) ? _next : null,
+      ),
+    );
+  }
+
   /// Every survey option uses an illustration from one set, never a photo.
   Widget _optionPicture(String key, int index) {
     final name = switch (key) {
@@ -843,19 +976,6 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
         'food',
         'fruit',
         'shapes',
-      ][index],
-      'known' => const [
-        'animals',
-        'fruit',
-        'colors',
-        'numbers',
-        'vehicles',
-        'shapes',
-        'clothes',
-        'home',
-        'body',
-        'feelings',
-        'food',
       ][index],
       'sound' => const ['sound_yes', 'sound_little', 'sound_no'][index],
       _ => const ['focus_short', 'focus_medium', 'focus_long'][index],
@@ -932,7 +1052,60 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
         : ListenableBuilder(listenable: auth, builder: (_, _) => page());
   }
 
+  String _basamakInfo(int level) => switch (level) {
+    1 => l10n.basamakInfo1,
+    2 => l10n.basamakInfo2,
+    3 => l10n.basamakInfo3,
+    _ => l10n.basamakInfo4,
+  };
+
+  String _basamakName(int level) => switch (level) {
+    1 => l10n.basamakName1,
+    2 => l10n.basamakName2,
+    3 => l10n.basamakName3,
+    _ => l10n.basamakName4,
+  };
+
+  /// "Basamağı değiştir": the four steps; the parent picks one.
+  Future<void> _changeBasamak() async {
+    final current = s.basamak;
+    final picked = await showModalBottomSheet<int>(
+      context: context,
+      backgroundColor: SegColors.familyCanvas,
+      builder: (context) => SafeArea(
+        child: SingleChildScrollView(
+          padding: const EdgeInsets.all(SegSpace.s4),
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              for (var level = Basamak.min; level <= Basamak.max; level++) ...[
+                if (level > Basamak.min) const SizedBox(height: SegSpace.s2),
+                PictureOption(
+                  key: ValueKey('basamak-option-$level'),
+                  label: '${_basamakName(level)}\n${_basamakInfo(level)}',
+                  picture: Center(
+                    child: Text('$level', style: SegText.display),
+                  ),
+                  wide: true,
+                  multiple: false,
+                  selected: current == level,
+                  onTap: () => Navigator.of(context).pop(level),
+                ),
+              ],
+            ],
+          ),
+        ),
+      ),
+    );
+    if (picked == null || picked == current) return;
+    s.unlockFamily();
+    await s.setBasamak(picked);
+    if (mounted) setState(() {});
+  }
+
   Widget _handoff() => _frame(
+    fit: true,
     children: [
       const SizedBox(height: SegSpace.s3),
       const SizedBox(height: 200, child: RotatePhoneIllustration()),
@@ -949,6 +1122,27 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
         textAlign: TextAlign.center,
         style: SegText.heading.copyWith(color: SegColors.ink),
       ),
+      if (s.basamak case final level?) ...[
+        const SizedBox(height: SegSpace.s3),
+        Text(
+          l10n.basamakStart(level),
+          key: const ValueKey('final-basamak'),
+          textAlign: TextAlign.center,
+          style: SegText.label.copyWith(color: SegColors.ink),
+        ),
+        Text(
+          _basamakInfo(level),
+          textAlign: TextAlign.center,
+          style: SegText.body.copyWith(color: SegColors.inkSoft),
+        ),
+        Center(
+          child: TextButton(
+            key: const ValueKey('final-basamak-change'),
+            onPressed: _changeBasamak,
+            child: Text(l10n.basamakChange),
+          ),
+        ),
+      ],
       const SizedBox(height: SegSpace.s2),
       Text(
         l10n.obHandoffNote,
@@ -978,6 +1172,8 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
     final page = switch (step) {
       OnboardingStep.welcome => _welcome(),
       OnboardingStep.child => _child(),
+      OnboardingStep.purpose => _purpose(),
+      OnboardingStep.skills => _skills(),
       OnboardingStep.question => _question(),
       OnboardingStep.goal => _goal(),
       OnboardingStep.trial => _trial(),

@@ -10,6 +10,9 @@ import '../widgets/paint_view.dart';
 import '../widgets/scene_game_view.dart';
 import '../widgets/music_views.dart';
 import '../widgets/round_choices_view.dart';
+import '../widgets/counted_objects.dart';
+
+part 'basamak_templates.dart';
 
 class ModeContext {
   final ContentRepository content;
@@ -408,6 +411,11 @@ class GroupTemplate extends GameTemplate {
     'produce': {
       'meyve': ['Meyveler', 'Fruits'],
       'sebze': ['Sebzeler', 'Vegetables'],
+    },
+    // Yiyecek mi, içecek mi? (Basamak update, Dec 2026)
+    'food': {
+      'yiyecek': ['Yiyecekler', 'Food'],
+      'icecek': ['İçecekler', 'Drinks'],
     },
     'vehicles': {
       'kara': ['Kara taşıtları', 'Road vehicles'],
@@ -1356,7 +1364,9 @@ abstract final class TemplateRegistry {
     'G45' ||
     'G46' ||
     'G48' ||
-    'G49' => const PairTemplate(),
+    'G49' ||
+    'G77' => const PairTemplate(),
+    'G78' => const CountAlongTemplate(),
     'G75' => const EchoTemplate(),
     'G76' => const FreePlayTemplate(),
     'G62' ||

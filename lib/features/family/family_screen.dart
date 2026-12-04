@@ -14,7 +14,7 @@ import '../../core/entitlement/entitlement_service.dart'
     show PremiumSource, qaPremium;
 import '../../core/db/app_database.dart';
 import '../../core/entitlement/billing_repository.dart' show BillingProducts;
-import '../../core/learning/age_band.dart';
+import '../../core/learning/basamak.dart';
 import '../../core/learning/parent_pin.dart';
 import '../../core/learning/learning_report.dart';
 import 'progress_charts.dart';
@@ -278,24 +278,25 @@ class _FamilyScreenState extends State<FamilyScreen> {
   Widget _familyCard(Widget child) =>
       SegCard(padding: const EdgeInsets.all(SegSpace.s2), child: child);
 
-  String _bandName(AgeBand band) => switch (band) {
-    AgeBand.firstSteps => l10n.ageBandFirstSteps,
-    AgeBand.explore => l10n.ageBandExplore,
-    AgeBand.schoolReady => l10n.ageBandSchoolReady,
-    AgeBand.practice => l10n.ageBandPractice,
+  String _basamakName(int step) => switch (step) {
+    1 => l10n.basamakName1,
+    2 => l10n.basamakName2,
+    3 => l10n.basamakName3,
+    _ => l10n.basamakName4,
   };
 
-  String _bandInfo(AgeBand band) => switch (band) {
-    AgeBand.firstSteps => l10n.ageBandFirstStepsInfo,
-    AgeBand.explore => l10n.ageBandExploreInfo,
-    AgeBand.schoolReady => l10n.ageBandSchoolReadyInfo,
-    AgeBand.practice => l10n.ageBandPracticeInfo,
+  String _basamakInfo(int step) => switch (step) {
+    1 => l10n.basamakInfo1,
+    2 => l10n.basamakInfo2,
+    3 => l10n.basamakInfo3,
+    _ => l10n.basamakInfo4,
   };
 
-  /// Age band of the active profile with the parent's one-step shift.
+  /// The child's step (Basamak, 1–4): the parent picks it; a steady run of
+  /// answers without help only suggests the next one.
   List<Widget> _ageLevelControls() {
-    final fromAge = s.ageBandFromAge, band = s.ageBand;
-    if (fromAge == null || band == null) {
+    final step = s.basamak;
+    if (step == null) {
       return [
         Text(
           l10n.familyAgeLevelNoAge,
@@ -304,40 +305,54 @@ class _FamilyScreenState extends State<FamilyScreen> {
         ),
       ];
     }
-    final shift = s.ageLevelShift;
+    final next = s.basamakSuggestion;
     return [
       Text(
-        _bandName(band),
-        key: const ValueKey('age-level-band'),
+        _basamakName(step),
+        key: const ValueKey('basamak-step'),
         style: SegText.item,
       ),
-      Text(_bandInfo(band), style: SegText.caption),
-      if (band != fromAge)
-        Text(
-          l10n.familyAgeLevelFromAge(_bandName(fromAge)),
-          style: SegText.caption,
+      Text(_basamakInfo(step), style: SegText.caption),
+      if (next != null) ...[
+        const SizedBox(height: SegSpace.s2),
+        Container(
+          key: const ValueKey('basamak-ready'),
+          padding: const EdgeInsets.all(SegSpace.s3),
+          decoration: BoxDecoration(
+            color: SegColors.successGlow.withValues(alpha: .35),
+            borderRadius: BorderRadius.circular(SegRadius.md),
+          ),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              Text(
+                l10n.basamakReady(s.active?.nickname ?? '', next),
+                style: SegText.body,
+              ),
+              Align(
+                alignment: Alignment.centerRight,
+                child: TextButton(
+                  key: const ValueKey('basamak-ready-move'),
+                  onPressed: () => s.setBasamak(next),
+                  child: Text(l10n.basamakReadyMove(next)),
+                ),
+              ),
+            ],
+          ),
         ),
+      ],
       const SizedBox(height: SegSpace.s2),
       SegmentedButton<int>(
-        key: const ValueKey('age-level-shift'),
+        key: const ValueKey('basamak-choice'),
         showSelectedIcon: false,
         segments: [
-          ButtonSegment(
-            value: -1,
-            enabled: fromAge != AgeBand.firstSteps,
-            label: Text(l10n.familyAgeLevelEasier),
-          ),
-          ButtonSegment(value: 0, label: Text(l10n.familyAgeLevelByAge)),
-          ButtonSegment(
-            value: 1,
-            enabled: fromAge != AgeBand.practice,
-            label: Text(l10n.familyAgeLevelHarder),
-          ),
+          for (var i = Basamak.min; i <= Basamak.max; i++)
+            ButtonSegment(value: i, label: Text('$i')),
         ],
-        selected: {shift},
-        onSelectionChanged: (value) => s.setAgeLevelShift(value.first),
+        selected: {step},
+        onSelectionChanged: (value) => s.setBasamak(value.first),
       ),
-      Text(l10n.familyAgeLevelNote, style: SegText.caption),
+      Text(l10n.basamakNote, style: SegText.caption),
     ];
   }
 
@@ -905,7 +920,7 @@ class _FamilyScreenState extends State<FamilyScreen> {
           ),
         ],
       ]),
-      page(l10n.familyAgeLevel, _ageLevelControls()),
+      page(l10n.familyBasamak, _ageLevelControls()),
       page(l10n.familyDefaultDifficulty, [
         dropdown(
           s.difficultyOverride == 'hard' && !s.entitlement.isPremium
@@ -2040,7 +2055,7 @@ class _FamilyScreenState extends State<FamilyScreen> {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          Text(l10n.familyAgeLevel, style: SegText.label),
+          Text(l10n.familyBasamak, style: SegText.label),
           ..._ageLevelControls(),
         ],
       ),

@@ -10,7 +10,7 @@ This draft describes source-code behavior reviewed for the Android Özel Eğitim
 
 ## Child profiles and information kept on the device
 
-The app stores a parent-entered child nickname, avatar, and optional onboarding survey answers in a local SQLite database for play. Survey options cover age band, communication, pointing to named objects, tap/drag ability, sound sensitivity, focus duration, familiar/preferred themes, and counting ability. The answers are used for local profile settings and game preferences.
+The app stores a parent-entered child nickname, avatar, and optional onboarding survey answers in a local SQLite database for play. Survey options cover age band, communication, pointing to named objects, tap/drag ability, sound sensitivity, focus duration, familiar/preferred themes, and counting ability. Since December 2026 the survey also asks what the app is used for and about matching, imitating and asking for things. The answers are used for local profile settings and game preferences; the starting step they give (a single number from 1 to 4) is stored with the child profile's settings in the account, while the answers themselves never leave the device.
 
 Local play history includes theme/game/item identifiers, difficulty, wrong-answer and hint counts, selected option identifiers, response latency, active/inactive time, and round timestamps. Profile settings, app language, sound/accessibility preferences, a salted hash of the parent-gate PIN, and a local purchase-entitlement cache are also device data. The nickname, avatar, survey answers, and raw selections are not included in the daily-summary sync payload.
 

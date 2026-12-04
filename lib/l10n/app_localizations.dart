@@ -2820,6 +2820,186 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Premium: Every game + 5 child profiles + progress reports'**
   String get paywallComparePremium;
+
+  /// Family settings: title of the child's learning step card.
+  ///
+  /// In en, this message translates to:
+  /// **'Step'**
+  String get familyBasamak;
+
+  /// Starting step (Basamak) text.
+  ///
+  /// In en, this message translates to:
+  /// **'Step 1: Explore'**
+  String get basamakName1;
+
+  /// Starting step (Basamak) text.
+  ///
+  /// In en, this message translates to:
+  /// **'Step 2: Recognise'**
+  String get basamakName2;
+
+  /// Starting step (Basamak) text.
+  ///
+  /// In en, this message translates to:
+  /// **'Step 3: Concepts'**
+  String get basamakName3;
+
+  /// Starting step (Basamak) text.
+  ///
+  /// In en, this message translates to:
+  /// **'Step 4: Ready for school and life'**
+  String get basamakName4;
+
+  /// Starting step (Basamak) text.
+  ///
+  /// In en, this message translates to:
+  /// **'Touches, looks and listens. Few choices, and help comes right away.'**
+  String get basamakInfo1;
+
+  /// Starting step (Basamak) text.
+  ///
+  /// In en, this message translates to:
+  /// **'Matches, finds what you name, first words. Two choices.'**
+  String get basamakInfo2;
+
+  /// Starting step (Basamak) text.
+  ///
+  /// In en, this message translates to:
+  /// **'Sorts into groups, counts to five, knows feelings. Three choices.'**
+  String get basamakInfo3;
+
+  /// Starting step (Basamak) text.
+  ///
+  /// In en, this message translates to:
+  /// **'Meets money, clocks and letters. Four choices.'**
+  String get basamakInfo4;
+
+  /// Family settings: suggestion to move the child up a step.
+  ///
+  /// In en, this message translates to:
+  /// **'{name} looks ready for step {step}'**
+  String basamakReady(String name, int step);
+
+  /// Family settings: button that moves the child up a step.
+  ///
+  /// In en, this message translates to:
+  /// **'Move to step {step}'**
+  String basamakReadyMove(int step);
+
+  /// Starting step (Basamak) text.
+  ///
+  /// In en, this message translates to:
+  /// **'The step you choose applies to new games. It never changes on its own.'**
+  String get basamakNote;
+
+  /// First run: the step the answers gave.
+  ///
+  /// In en, this message translates to:
+  /// **'Starting step: {step}'**
+  String basamakStart(int step);
+
+  /// Starting step (Basamak) text.
+  ///
+  /// In en, this message translates to:
+  /// **'Change step'**
+  String get basamakChange;
+
+  /// First run: what the family uses the app for (single choice).
+  ///
+  /// In en, this message translates to:
+  /// **'What would you like the app to help your child with?'**
+  String get obPurposeTitle;
+
+  /// Starting step (Basamak) text.
+  ///
+  /// In en, this message translates to:
+  /// **'My child gets special education and I want to support it at home'**
+  String get obPurpose0;
+
+  /// Starting step (Basamak) text.
+  ///
+  /// In en, this message translates to:
+  /// **'Speaking and understanding'**
+  String get obPurpose1;
+
+  /// Starting step (Basamak) text.
+  ///
+  /// In en, this message translates to:
+  /// **'Learning through play and having a good time'**
+  String get obPurpose2;
+
+  /// Starting step (Basamak) text.
+  ///
+  /// In en, this message translates to:
+  /// **'Getting ready for school'**
+  String get obPurpose3;
+
+  /// First run: four short skill questions on one screen.
+  ///
+  /// In en, this message translates to:
+  /// **'What can your child do right now?'**
+  String get obSkillsTitle;
+
+  /// Starting step (Basamak) text.
+  ///
+  /// In en, this message translates to:
+  /// **'Does your child point to something when you name it?'**
+  String get obSkill0;
+
+  /// Starting step (Basamak) text.
+  ///
+  /// In en, this message translates to:
+  /// **'Can your child match two identical pictures?'**
+  String get obSkill1;
+
+  /// Starting step (Basamak) text.
+  ///
+  /// In en, this message translates to:
+  /// **'When you clap, does your child clap too?'**
+  String get obSkill2;
+
+  /// Starting step (Basamak) text.
+  ///
+  /// In en, this message translates to:
+  /// **'How does your child ask for something they want?'**
+  String get obSkill3;
+
+  /// Starting step (Basamak) text.
+  ///
+  /// In en, this message translates to:
+  /// **'Not yet'**
+  String get obSkillNotYet;
+
+  /// Starting step (Basamak) text.
+  ///
+  /// In en, this message translates to:
+  /// **'Sometimes'**
+  String get obSkillSometimes;
+
+  /// Starting step (Basamak) text.
+  ///
+  /// In en, this message translates to:
+  /// **'Yes'**
+  String get obSkillYes;
+
+  /// Starting step (Basamak) text.
+  ///
+  /// In en, this message translates to:
+  /// **'Takes my hand'**
+  String get obAskHand;
+
+  /// Starting step (Basamak) text.
+  ///
+  /// In en, this message translates to:
+  /// **'Points'**
+  String get obAskPoint;
+
+  /// Starting step (Basamak) text.
+  ///
+  /// In en, this message translates to:
+  /// **'Says it'**
+  String get obAskSay;
 }
 
 class _AppLocalizationsDelegate

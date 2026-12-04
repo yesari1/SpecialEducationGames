@@ -274,6 +274,85 @@ class PictureOption extends StatelessWidget {
   }
 }
 
+/// One skill question of the first run (Basamak): a small picture and the
+/// question, three answers in one row below it; every row is full width.
+class SkillQuestion extends StatelessWidget {
+  final String question;
+  final Widget picture;
+  final List<String> answers;
+  final int? value;
+  final ValueChanged<int> onChanged;
+  final bool compact;
+  const SkillQuestion({
+    super.key,
+    required this.question,
+    required this.picture,
+    required this.answers,
+    required this.value,
+    required this.onChanged,
+    this.compact = false,
+  });
+  @override
+  Widget build(BuildContext context) => Container(
+    padding: const EdgeInsets.all(SegSpace.s3),
+    decoration: BoxDecoration(
+      color: SegColors.surface,
+      borderRadius: BorderRadius.circular(SegRadius.md),
+      border: Border.all(color: SegColors.line),
+    ),
+    child: Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        Row(
+          children: [
+            SizedBox.square(dimension: compact ? 40 : 52, child: picture),
+            const SizedBox(width: SegSpace.s3),
+            Expanded(
+              child: Text(
+                question,
+                style: SegText.label.copyWith(color: SegColors.ink),
+              ),
+            ),
+          ],
+        ),
+        const SizedBox(height: SegSpace.s2),
+        Row(
+          children: [
+            for (var i = 0; i < answers.length; i++) ...[
+              if (i > 0) const SizedBox(width: SegSpace.s2),
+              Expanded(
+                child: Semantics(
+                  button: true,
+                  selected: value == i,
+                  label: answers[i],
+                  excludeSemantics: true,
+                  child: _ChoiceSurface(
+                    key: ValueKey('skill-answer-$i'),
+                    selected: value == i,
+                    minHeight: 52,
+                    padding: const EdgeInsets.symmetric(
+                      horizontal: SegSpace.s1,
+                      vertical: SegSpace.s2,
+                    ),
+                    onTap: () => onChanged(i),
+                    child: Center(
+                      child: Text(
+                        answers[i],
+                        textAlign: TextAlign.center,
+                        style: SegText.label.copyWith(color: SegColors.ink),
+                      ),
+                    ),
+                  ),
+                ),
+              ),
+            ],
+          ],
+        ),
+      ],
+    ),
+  );
+}
+
 class GoalOption extends StatelessWidget {
   final String label;
   final String? badge;

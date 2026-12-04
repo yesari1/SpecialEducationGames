@@ -1565,4 +1565,105 @@ class AppLocalizationsTr extends AppLocalizations {
   @override
   String get paywallComparePremium =>
       'Premium: Tüm oyunlar + 5 çocuk profili + ilerleme raporları';
+
+  @override
+  String get familyBasamak => 'Basamak';
+
+  @override
+  String get basamakName1 => '1. basamak: Keşif';
+
+  @override
+  String get basamakName2 => '2. basamak: Tanıma';
+
+  @override
+  String get basamakName3 => '3. basamak: Kavramlar';
+
+  @override
+  String get basamakName4 => '4. basamak: Okula ve hayata hazırlık';
+
+  @override
+  String get basamakInfo1 =>
+      'Dokunur, bakar, dinler. Az seçenek var, ipucu hemen gelir.';
+
+  @override
+  String get basamakInfo2 =>
+      'Eşleştirir, söylediğiniz şeyi bulur, ilk kelimeler. İki seçenek.';
+
+  @override
+  String get basamakInfo3 =>
+      'Gruplar, beşe kadar sayar, duyguları tanır. Üç seçenek.';
+
+  @override
+  String get basamakInfo4 => 'Para, saat ve harflerle tanışır. Dört seçenek.';
+
+  @override
+  String basamakReady(String name, int step) {
+    return '$name $step. basamağa hazır görünüyor';
+  }
+
+  @override
+  String basamakReadyMove(int step) {
+    return '$step. basamağa geç';
+  }
+
+  @override
+  String get basamakNote =>
+      'Seçtiğiniz basamak yeni oyunlara uygulanır. Basamak kendiliğinden değişmez.';
+
+  @override
+  String basamakStart(int step) {
+    return 'Başlangıç: $step. basamak';
+  }
+
+  @override
+  String get basamakChange => 'Basamağı değiştir';
+
+  @override
+  String get obPurposeTitle =>
+      'Uygulamayı çocuğunuz için ne amaçla kullanacaksınız?';
+
+  @override
+  String get obPurpose0 => 'Özel eğitim alıyor, evde de desteklemek istiyorum';
+
+  @override
+  String get obPurpose1 => 'Konuşması ve anlaması gelişsin';
+
+  @override
+  String get obPurpose2 => 'Oynarken öğrensin, keyifli vakit geçirsin';
+
+  @override
+  String get obPurpose3 => 'Okula hazırlansın';
+
+  @override
+  String get obSkillsTitle => 'Şu an neler yapabiliyor?';
+
+  @override
+  String get obSkill0 => 'Adını söylediğiniz bir şeyi gösteriyor mu?';
+
+  @override
+  String get obSkill1 => 'Aynı iki resmi eşleştirebiliyor mu?';
+
+  @override
+  String get obSkill2 => 'Siz el çırpınca o da çırpıyor mu?';
+
+  @override
+  String get obSkill3 => 'İstediği bir şeyi nasıl anlatıyor?';
+
+  @override
+  String get obSkillNotYet => 'Henüz değil';
+
+  @override
+  String get obSkillSometimes => 'Bazen';
+
+  @override
+  String get obSkillYes => 'Evet';
+
+  @override
+  String get obAskHand => 'Elimden tutar';
+
+  @override
+  String get obAskPoint => 'Gösterir';
+
+  @override
+  String get obAskSay => 'Söyler';
 }

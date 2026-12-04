@@ -1534,5 +1534,143 @@
   "paywallComparePremium": "Premium: Every game + 5 child profiles + progress reports",
   "@paywallComparePremium": {
     "description": "2.0.61 paywall: trial timeline / free vs Premium."
+  },
+  "familyBasamak": "Step",
+  "@familyBasamak": {
+    "description": "Family settings: title of the child's learning step card."
+  },
+  "basamakName1": "Step 1: Explore",
+  "@basamakName1": {
+    "description": "Starting step (Basamak) text."
+  },
+  "basamakName2": "Step 2: Recognise",
+  "@basamakName2": {
+    "description": "Starting step (Basamak) text."
+  },
+  "basamakName3": "Step 3: Concepts",
+  "@basamakName3": {
+    "description": "Starting step (Basamak) text."
+  },
+  "basamakName4": "Step 4: Ready for school and life",
+  "@basamakName4": {
+    "description": "Starting step (Basamak) text."
+  },
+  "basamakInfo1": "Touches, looks and listens. Few choices, and help comes right away.",
+  "@basamakInfo1": {
+    "description": "Starting step (Basamak) text."
+  },
+  "basamakInfo2": "Matches, finds what you name, first words. Two choices.",
+  "@basamakInfo2": {
+    "description": "Starting step (Basamak) text."
+  },
+  "basamakInfo3": "Sorts into groups, counts to five, knows feelings. Three choices.",
+  "@basamakInfo3": {
+    "description": "Starting step (Basamak) text."
+  },
+  "basamakInfo4": "Meets money, clocks and letters. Four choices.",
+  "@basamakInfo4": {
+    "description": "Starting step (Basamak) text."
+  },
+  "basamakReady": "{name} looks ready for step {step}",
+  "@basamakReady": {
+    "description": "Family settings: suggestion to move the child up a step.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "step": {
+        "type": "int"
+      }
+    }
+  },
+  "basamakReadyMove": "Move to step {step}",
+  "@basamakReadyMove": {
+    "description": "Family settings: button that moves the child up a step.",
+    "placeholders": {
+      "step": {
+        "type": "int"
+      }
+    }
+  },
+  "basamakNote": "The step you choose applies to new games. It never changes on its own.",
+  "@basamakNote": {
+    "description": "Starting step (Basamak) text."
+  },
+  "basamakStart": "Starting step: {step}",
+  "@basamakStart": {
+    "description": "First run: the step the answers gave.",
+    "placeholders": {
+      "step": {
+        "type": "int"
+      }
+    }
+  },
+  "basamakChange": "Change step",
+  "@basamakChange": {
+    "description": "Starting step (Basamak) text."
+  },
+  "obPurposeTitle": "What would you like the app to help your child with?",
+  "@obPurposeTitle": {
+    "description": "First run: what the family uses the app for (single choice)."
+  },
+  "obPurpose0": "My child gets special education and I want to support it at home",
+  "@obPurpose0": {
+    "description": "Starting step (Basamak) text."
+  },
+  "obPurpose1": "Speaking and understanding",
+  "@obPurpose1": {
+    "description": "Starting step (Basamak) text."
+  },
+  "obPurpose2": "Learning through play and having a good time",
+  "@obPurpose2": {
+    "description": "Starting step (Basamak) text."
+  },
+  "obPurpose3": "Getting ready for school",
+  "@obPurpose3": {
+    "description": "Starting step (Basamak) text."
+  },
+  "obSkillsTitle": "What can your child do right now?",
+  "@obSkillsTitle": {
+    "description": "First run: four short skill questions on one screen."
+  },
+  "obSkill0": "Does your child point to something when you name it?",
+  "@obSkill0": {
+    "description": "Starting step (Basamak) text."
+  },
+  "obSkill1": "Can your child match two identical pictures?",
+  "@obSkill1": {
+    "description": "Starting step (Basamak) text."
+  },
+  "obSkill2": "When you clap, does your child clap too?",
+  "@obSkill2": {
+    "description": "Starting step (Basamak) text."
+  },
+  "obSkill3": "How does your child ask for something they want?",
+  "@obSkill3": {
+    "description": "Starting step (Basamak) text."
+  },
+  "obSkillNotYet": "Not yet",
+  "@obSkillNotYet": {
+    "description": "Starting step (Basamak) text."
+  },
+  "obSkillSometimes": "Sometimes",
+  "@obSkillSometimes": {
+    "description": "Starting step (Basamak) text."
+  },
+  "obSkillYes": "Yes",
+  "@obSkillYes": {
+    "description": "Starting step (Basamak) text."
+  },
+  "obAskHand": "Takes my hand",
+  "@obAskHand": {
+    "description": "Starting step (Basamak) text."
+  },
+  "obAskPoint": "Points",
+  "@obAskPoint": {
+    "description": "Starting step (Basamak) text."
+  },
+  "obAskSay": "Says it",
+  "@obAskSay": {
+    "description": "Starting step (Basamak) text."
   }
 }

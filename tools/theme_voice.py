@@ -49,8 +49,11 @@ def which_text(theme, name, lang):
         return f'{name[0].upper()}{name[1:]} hangisi?'
     if theme == 'emotions':
         return f'Which one is {low}?'
+    plural = low.endswith('s') and not low.endswith(('ss', 'dress'))
     if theme == 'body':
         return f'Where is the {low}?' if not low.endswith('s') else f'Where are the {low}?'
+    if plural:
+        return f'Where are the {low}?'
     return f'Which one is the {low}?'
 
 
@@ -88,12 +91,17 @@ def record(text, lang, out, review):
 def main():
     manifest = json.loads(MANIFEST.read_text(encoding='utf-8-sig'))
     review = []
-    for theme in sys.argv[1:]:
+    # --which-only: only the Find questions; the words stay (Dec 2026).
+    which_only = '--which-only' in sys.argv
+    for theme in [a for a in sys.argv[1:] if not a.startswith('--')]:
         path = ROOT / f'assets/content/items/{theme}.json'
         items = json.loads(path.read_text(encoding='utf-8-sig'))
         for item in items:
             slug = item['id'].split('.', 1)[1]
-            jobs = [('item', 'tr', item['name']['tr'].strip().rstrip('.') + '.', item['audio']['tr'])]
+            jobs = [] if which_only or item.get('whichAudio') else [
+                ('item', 'tr', item['name']['tr'].strip().rstrip('.') + '.', item['audio']['tr'])]
+            if item.get('whichAudio'):
+                continue
             for lang in ('tr', 'en'):
                 jobs.append(('which', lang, which_text(theme, item['name'][lang], lang),
                              f'assets/audio/{lang}/{theme}/{slug}_which.mp3'))
@@ -110,7 +118,10 @@ def main():
                     'voice_settings': SETTINGS, 'note': 'Theme opening (Nov 2026), loudness-normalized.'}
                 if kind == 'which':
                     item.setdefault('whichAudio', {})[lang] = rel
-                print(rel, text)
+                print(rel, text, flush=True)
+            # Saved after every item, so a stopped run keeps what it made.
+            path.write_text(json.dumps(items, ensure_ascii=False, indent=2) + chr(10), encoding='utf-8', newline=chr(10))
+            MANIFEST.write_text(json.dumps(manifest, ensure_ascii=False, indent=1, sort_keys=True), encoding='utf-8')
         path.write_text(json.dumps(items, ensure_ascii=False, indent=2) + '\n', encoding='utf-8', newline='\n')
     MANIFEST.write_text(json.dumps(manifest, ensure_ascii=False, indent=1, sort_keys=True), encoding='utf-8')
     print('STT disagreements to review:', len(review))

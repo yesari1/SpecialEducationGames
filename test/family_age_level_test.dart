@@ -19,7 +19,7 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
   testWidgets(
-    'upright family settings show the age band and shift it by one step',
+    'upright family settings show the step (basamak) and the parent changes it',
     (tester) async {
       await tester.runAsync(() async {
         for (final entry in {
@@ -72,9 +72,9 @@ void main() {
             .onDestinationSelected!(3);
         await tester.pumpAndSettle();
 
-        final band = find.byKey(const ValueKey('age-level-band'));
+        final step = find.byKey(const ValueKey('basamak-step'));
         await tester.scrollUntilVisible(
-          band,
+          step,
           200,
           scrollable: find
               .descendant(
@@ -83,22 +83,25 @@ void main() {
               )
               .first,
         );
-        expect(tester.widget<Text>(band).data, l10n.ageBandExplore);
-        expect(find.text(l10n.ageBandExploreInfo), findsOneWidget);
+        // A 4-year-old without a chosen step: step 3 from the age.
+        expect(tester.widget<Text>(step).data, l10n.basamakName3);
+        expect(find.text(l10n.basamakInfo3), findsOneWidget);
 
-        await tester.ensureVisible(find.text(l10n.familyAgeLevelHarder));
+        final one = find.descendant(
+          of: find.byKey(const ValueKey('basamak-choice')),
+          matching: find.text('1'),
+        );
+        await tester.ensureVisible(one);
         await tester.pumpAndSettle();
-        await tester.tap(find.text(l10n.familyAgeLevelHarder));
+        await tester.tap(one);
         await tester.runAsync(
           () => Future<void>.delayed(const Duration(milliseconds: 200)),
         );
         await tester.pumpAndSettle();
-        expect(state.ageBand, AgeBand.schoolReady);
-        expect(tester.widget<Text>(band).data, l10n.ageBandSchoolReady);
-        expect(
-          find.text(l10n.familyAgeLevelFromAge(l10n.ageBandExplore)),
-          findsOneWidget,
-        );
+        expect(state.basamak, 1);
+        expect(state.ageBand, AgeBand.firstSteps);
+        expect(state.basamakHistory.last.step, 1);
+        expect(tester.widget<Text>(step).data, l10n.basamakName1);
         expect(tester.takeException(), isNull, reason: locale);
         await tester.pumpWidget(const SizedBox.shrink());
         state.dispose();

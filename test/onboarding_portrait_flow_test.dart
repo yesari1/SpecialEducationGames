@@ -125,6 +125,22 @@ void main() {
     await tester.pumpAndSettle();
   }
 
+  /// The purpose page (one option, or skipped) and, on the special-education
+  /// path, the four skill questions.
+  Future<void> answerSkills(WidgetTester tester, List<int> values) async {
+    const keys = ['receptive', 'skillMatch', 'skillImitate', 'skillRequest'];
+    for (var i = 0; i < keys.length; i++) {
+      final answer = find.descendant(
+        of: find.byKey(ValueKey('skill-${keys[i]}')),
+        matching: find.byKey(ValueKey('skill-answer-${values[i]}')),
+      );
+      await tester.ensureVisible(answer);
+      await tester.pumpAndSettle();
+      await tester.tap(answer);
+      await tester.pumpAndSettle();
+    }
+  }
+
   test('family routes are upright and child routes are landscape', () {
     for (final path in [
       '/welcome',
@@ -167,6 +183,14 @@ void main() {
     );
     await tapKey(tester, 'onboarding-continue');
 
+    // Special education at home: the four skill questions on one page.
+    expect(find.byKey(const ValueKey('purpose-title')), findsOneWidget);
+    await tapKey(tester, 'purpose-option-0');
+    await tapKey(tester, 'onboarding-continue');
+    expect(find.byKey(const ValueKey('skills-title')), findsOneWidget);
+    await answerSkills(tester, [1, 2, 2, 1]);
+    await tapKey(tester, 'onboarding-continue');
+
     // favorite (multiple): pick two, then deselect one.
     expect(find.byKey(const ValueKey('question-favorite')), findsOneWidget);
     await tapKey(tester, 'survey-option-0');
@@ -194,6 +218,9 @@ void main() {
     await tester.pumpAndSettle();
     // Saved profiles follow their own language setting (the test device's).
     expect(find.textContaining('Ada!'), findsOneWidget);
+    // "Sometimes" understands: the second step.
+    expect(find.byKey(const ValueKey('final-basamak')), findsOneWidget);
+    expect(state.basamak, 2);
     final play = find.byKey(const ValueKey('final-play'));
     await tester.tap(play);
     await tester.tap(play);
@@ -209,6 +236,10 @@ void main() {
     expect(survey['ageYears'], 5);
     expect(survey['age'], 1);
     expect(survey['favorite'], [1]);
+    expect(survey['purpose'], 0);
+    expect(survey['receptive'], 1);
+    expect(survey['basamak'], 2);
+    expect(survey['basamakHistory'], hasLength(1));
     expect(survey.containsKey('known'), isFalse);
     expect(survey.containsKey('sound'), isFalse);
     expect(survey.containsKey('focus'), isFalse);
@@ -230,6 +261,7 @@ void main() {
     await pumpOnboarding(tester, state);
     await tapKey(tester, 'welcome-start');
     await tapKey(tester, 'onboarding-continue');
+    await tapKey(tester, 'onboarding-skip'); // purpose
     await tester.tap(find.byKey(const ValueKey('onboarding-skip')));
     await waitForOffer(tester);
     await passOffer(tester);
@@ -260,6 +292,8 @@ void main() {
     await tester.enterText(find.byKey(const ValueKey('nickname-field')), 'Ada');
     await tapKey(tester, 'age-4');
     await tapKey(tester, 'onboarding-continue');
+    await tapKey(tester, 'purpose-option-2');
+    await tapKey(tester, 'onboarding-continue');
     await tapKey(tester, 'survey-option-1');
     await tester.tap(find.byKey(const ValueKey('onboarding-continue')));
     await waitForOffer(tester);
@@ -283,6 +317,8 @@ void main() {
     await tapKey(tester, 'welcome-start');
     await tester.enterText(find.byKey(const ValueKey('nickname-field')), 'Ada');
     await tapKey(tester, 'age-4');
+    await tapKey(tester, 'onboarding-continue');
+    await tapKey(tester, 'purpose-option-2');
     await tapKey(tester, 'onboarding-continue');
     await tapKey(tester, 'survey-option-1');
     await tester.tap(find.byKey(const ValueKey('onboarding-continue')));
@@ -331,7 +367,7 @@ void main() {
     await pumpOnboarding(tester, state);
     await tapKey(tester, 'welcome-start');
     await tapKey(tester, 'onboarding-continue');
-    expect(find.byKey(const ValueKey('question-favorite')), findsOneWidget);
+    expect(find.byKey(const ValueKey('purpose-title')), findsOneWidget);
     Future<void> systemBack() async {
       await tester.binding.handlePopRoute();
       await tester.pumpAndSettle();
@@ -371,6 +407,12 @@ void main() {
         await check('welcome');
         await tapKey(tester, 'welcome-start');
         await check('child');
+        await tapKey(tester, 'onboarding-continue');
+        await check('purpose');
+        await tapKey(tester, 'purpose-option-1');
+        await tapKey(tester, 'onboarding-continue');
+        await answerSkills(tester, [2, 2, 2, 2]);
+        await check('skills');
         await tapKey(tester, 'onboarding-continue');
         // First run asks one question.
         await check('question');

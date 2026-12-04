@@ -1604,4 +1604,106 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get paywallComparePremium =>
       'Premium: Every game + 5 child profiles + progress reports';
+
+  @override
+  String get familyBasamak => 'Step';
+
+  @override
+  String get basamakName1 => 'Step 1: Explore';
+
+  @override
+  String get basamakName2 => 'Step 2: Recognise';
+
+  @override
+  String get basamakName3 => 'Step 3: Concepts';
+
+  @override
+  String get basamakName4 => 'Step 4: Ready for school and life';
+
+  @override
+  String get basamakInfo1 =>
+      'Touches, looks and listens. Few choices, and help comes right away.';
+
+  @override
+  String get basamakInfo2 =>
+      'Matches, finds what you name, first words. Two choices.';
+
+  @override
+  String get basamakInfo3 =>
+      'Sorts into groups, counts to five, knows feelings. Three choices.';
+
+  @override
+  String get basamakInfo4 => 'Meets money, clocks and letters. Four choices.';
+
+  @override
+  String basamakReady(String name, int step) {
+    return '$name looks ready for step $step';
+  }
+
+  @override
+  String basamakReadyMove(int step) {
+    return 'Move to step $step';
+  }
+
+  @override
+  String get basamakNote =>
+      'The step you choose applies to new games. It never changes on its own.';
+
+  @override
+  String basamakStart(int step) {
+    return 'Starting step: $step';
+  }
+
+  @override
+  String get basamakChange => 'Change step';
+
+  @override
+  String get obPurposeTitle =>
+      'What would you like the app to help your child with?';
+
+  @override
+  String get obPurpose0 =>
+      'My child gets special education and I want to support it at home';
+
+  @override
+  String get obPurpose1 => 'Speaking and understanding';
+
+  @override
+  String get obPurpose2 => 'Learning through play and having a good time';
+
+  @override
+  String get obPurpose3 => 'Getting ready for school';
+
+  @override
+  String get obSkillsTitle => 'What can your child do right now?';
+
+  @override
+  String get obSkill0 => 'Does your child point to something when you name it?';
+
+  @override
+  String get obSkill1 => 'Can your child match two identical pictures?';
+
+  @override
+  String get obSkill2 => 'When you clap, does your child clap too?';
+
+  @override
+  String get obSkill3 => 'How does your child ask for something they want?';
+
+  @override
+  String get obSkillNotYet => 'Not yet';
+
+  @override
+  String get obSkillSometimes => 'Sometimes';
+
+  @override
+  String get obSkillYes => 'Yes';
+
+  @override
+  String get obAskHand => 'Takes my hand';
+
+  @override
+  String get obAskPoint => 'Points';
+
+  @override
+  String get obAskSay => 'Says it';
 }
