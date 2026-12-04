@@ -35,10 +35,13 @@ FILTER = ('silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.0
           'loudnorm=I=-16:TP=-1.5:LRA=11')
 
 
-def voice(lang, kind):
+def voice(lang, kind, text=''):
     if lang == 'en':
         return {'voice_id': LAURA, 'voice_name': 'Laura', 'model_id': 'eleven_multilingual_v2'}
-    model = 'eleven_turbo_v2_5' if kind == 'word' else 'eleven_v4'
+    # Short Turkish lines (one or two words: "Bu mavi.", "Be harfi.") take
+    # the Turkish-locked turbo model too; eleven_v4 can give them an English
+    # tune (Yunus, 4 Dec 2026). Longer sentences stay on eleven_v4.
+    model = 'eleven_turbo_v2_5' if kind == 'word' or len(text.split()) <= 2 else 'eleven_v4'
     return {'voice_id': IREM, 'voice_name': 'İrem', 'model_id': model, 'language_code': 'tr'}
 
 
@@ -74,7 +77,7 @@ def main():
     manifest = json.loads(MANIFEST.read_text(encoding='utf-8-sig'))
     review = []
     for l in todo:
-        v = voice(l['lang'], l.get('kind', 'sentence'))
+        v = voice(l['lang'], l.get('kind', 'sentence'), l['text'])
         out = ROOT / l['path']
         out.parent.mkdir(parents=True, exist_ok=True)
         heard = ''
