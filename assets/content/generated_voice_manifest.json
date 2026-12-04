@@ -16069,21 +16069,21 @@
    }
   },
   "assets/audio/tr/letters/i_which.mp3": {
-   "bytes": 12582,
-   "characters": 17,
+   "bytes": 12164,
+   "characters": 16,
    "kind": "sentence",
    "language": "tr",
    "model_id": "eleven_v4",
-   "note": "Basamak update (Dec 2026), letter take i_which_r3_v4_az_uzun chosen by Yunus, loudness-normalized.",
+   "note": "Basamak update (Dec 2026), letter take i_which_r3_v4_sade chosen by Yunus, loudness-normalized.",
    "path": "assets/audio/tr/letters/i_which.mp3",
-   "requested_at": "2026-12-04T19:06:06.272959+00:00",
-   "sha256": "790ecd74518eb2063047e71a329bcbd9df54d87c452208f88d45b1eb0a249fff",
-   "text": "İi harfi hangisi?",
+   "requested_at": "2026-12-04T19:13:05.982436+00:00",
+   "sha256": "601d9aa98ded569ef04081d0a12832207980aae49fc973111be142854d060cd1",
+   "text": "İ harfi hangisi?",
    "voice_id": "uvU9jrgGLWNPeNA4NgNT",
    "voice_name": "İrem",
    "voice_settings": {
     "similarity_boost": 0.8,
-    "speed": 0.9,
+    "speed": 0.85,
     "stability": 0.5,
     "style": 0.3,
     "use_speaker_boost": true

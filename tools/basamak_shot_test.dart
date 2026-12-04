@@ -70,6 +70,12 @@ void main() {
       );
       await s.load();
       await s.createProfile('Ali', 'cat', {'gender': 'boy', 'basamak': 3});
+      // Premium survives every reload (profile switch, seeded answers).
+      await s.db.setPreference('premium.active', 'true');
+      await s.db.setPreference(
+        'premium.lastConfirmedAt',
+        DateTime.now().toIso8601String(),
+      );
       s.entitlement
         ..storeActive = true
         ..lastConfirmedAt = DateTime.now();
@@ -120,6 +126,7 @@ void main() {
               'gender': 'girl',
               'basamak': 3,
             });
+            state.unlockFamily();
             await state.selectProfile(
               state.profiles.firstWhere((p) => p.nickname == 'Ayşe'),
             );
@@ -171,6 +178,7 @@ void main() {
     // The family report, upright, with some weeks of answers.
     if (only.isEmpty || only == 'family') {
       await tester.runAsync(() async {
+        state.unlockFamily();
         await state.selectProfile(
           state.profiles.firstWhere((p) => p.nickname == 'Ali'),
         );
@@ -217,8 +225,13 @@ void main() {
         }
         await state.load();
       });
+      // The family area's survey and rating cards would cover the report.
+      state
+        ..surveyDone = true
+        ..ratingDone = true;
       tester.view.devicePixelRatio = 2.625;
-      tester.view.physicalSize = const Size(1080, 2400);
+      // A tall phone page: the whole report in one picture.
+      tester.view.physicalSize = const Size(1080, 12000);
       for (final lang in ['tr', 'en']) {
         await shot(FamilyScreen(state: state), lang, 'family/report-$lang');
       }
