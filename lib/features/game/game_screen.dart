@@ -161,7 +161,7 @@ class _GameScreenState extends State<GameScreen> with WidgetsBindingObserver {
     }
     final survey =
         jsonDecode(s.active?.payload ?? '{}') as Map<String, dynamic>;
-    final band = AgeBand.of(survey);
+    final band = Basamak.band(survey, theme: widget.themeId);
     controller = RoundController(
       content: s.content,
       themeId: widget.themeId,
@@ -170,14 +170,21 @@ class _GameScreenState extends State<GameScreen> with WidgetsBindingObserver {
       difficulty: effectiveDifficulty,
       // Five rounds by default (Yunus, 22 October 2026); a short attention
       // span keeps three. The family can choose another length.
+      // A chosen step has its own length (3, 5, 6, 8; Yunus, 4 Dec 2026).
       total: s.roundLength > 0
           ? s.roundLength
           : survey['focus'] == 0
           ? 3
-          : 5,
+          : Basamak.rounds(survey) ?? 5,
       band: band,
       who: ChildCast.who,
-      hintSeconds: s.hintSeconds,
+      // The family's hint setting wins; otherwise the step's own timing
+      // (step 1 at once), else the old automatic one.
+      hintSeconds: s.hintSeconds >= 0
+          ? s.hintSeconds
+          : Basamak.hintSeconds(survey) ?? s.hintSeconds,
+      discovery: Basamak.discovery(survey),
+      magnet: Basamak.magnet(survey),
       fadeWrongChoices: s.fadeWrongChoices,
       fadeAfterErrors: s.configuration.fadeAfterErrors,
       choiceCount:
@@ -326,10 +333,18 @@ class _GameScreenState extends State<GameScreen> with WidgetsBindingObserver {
     await s.resumeSession(id);
   }
 
+  /// Step 1 (Basamak) celebrates calmly and briefly: never the full burst.
+  String get _celebrationMode =>
+      controller?.discovery == true && s.celebration == 'full'
+      ? 'simple'
+      : s.celebration;
+
   /// [interrupt] false (replay button, idle hint) leaves narration that is
   /// still playing alone instead of starting it again.
   Future<void> playPrompt(RoundSpec spec, {bool interrupt = true}) async {
-    final cues = spec.introduction
+    // Step 1 (Basamak): "Bul" asks with the object's name alone.
+    final oneWord = controller!.discovery && widget.gameId == 'G01';
+    final cues = spec.introduction || oneWord
         ? [?spec.target.audioFor(s.locale)]
         : controller!.template.introCues(
             spec,
@@ -878,7 +893,7 @@ class _GameScreenState extends State<GameScreen> with WidgetsBindingObserver {
                     ),
                   ),
                 ),
-              if (s.celebration == 'full' &&
+              if (_celebrationMode == 'full' &&
                   c.phase == RoundPhase.celebrating &&
                   !s.reducedMotion &&
                   !MediaQuery.disableAnimationsOf(context))
@@ -984,9 +999,9 @@ class _GameScreenState extends State<GameScreen> with WidgetsBindingObserver {
     }
     final theme = s.content.theme(widget.themeId);
     final reduced = s.reducedMotion || MediaQuery.disableAnimationsOf(context);
-    final particles = reduced || s.celebration == 'off'
+    final particles = reduced || _celebrationMode == 'off'
         ? 0
-        : s.celebration == 'full'
+        : _celebrationMode == 'full'
         ? 140
         : 70;
     final compact = MediaQuery.sizeOf(context).height < 500;
@@ -1219,6 +1234,10 @@ class _GameScreenState extends State<GameScreen> with WidgetsBindingObserver {
       // The feedback is centred under the finger (offset -66).
       onDragEnd: (details) => HopOrigin.dropped =
           (details.offset - const Offset(66, 66)) & const Size(132, 132),
+      // Step 2 (Basamak): let go near a choice, it is pulled onto it.
+      onDraggableCanceled: spec.magnet
+          ? (_, offset) => MagnetTargets.snap(offset)
+          : null,
       feedback: Transform.translate(
         offset: const Offset(-66, -66),
         child: SizedBox.square(

@@ -42,6 +42,12 @@ class RoundController extends ChangeNotifier {
 
   /// The child in games about a child: 'boy' (Ali) or 'girl' (Ayşe).
   final String who;
+
+  /// Step 1 (Basamak): objects are tapped, never dragged.
+  final bool discovery;
+
+  /// Step 2 (Basamak): a dragged object snaps to a choice it is dropped near.
+  final bool magnet;
   RoundSpec? spec, _answerSpec;
   RoundPhase phase = RoundPhase.preparing;
   int stage = 0,
@@ -93,6 +99,8 @@ class RoundController extends ChangeNotifier {
     int? total,
     this.band,
     this.who = 'boy',
+    this.discovery = false,
+    this.magnet = false,
     ItemScheduler? scheduler,
     Stopwatch? responseClock,
   }) : choiceCount = (choiceCount ?? difficulty.choices).clamp(2, 4),
@@ -217,7 +225,11 @@ class RoundController extends ChangeNotifier {
           .take(count - 1)
           .toList();
       final choices = [built.target, ...others]..shuffle(scheduler.random);
-      _answerSpec = built.withChoices(choices);
+      _answerSpec = built.withChoices(
+        choices,
+        drag: discovery ? false : null,
+        magnet: magnet && built.dragStimulus,
+      );
       spec =
           introduceNewItems &&
               ['G01', 'G34'].contains(gameId) &&

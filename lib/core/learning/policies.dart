@@ -1,7 +1,8 @@
 import 'dart:math';
 import '../content/content_repository.dart';
-import 'age_band.dart';
+import 'basamak.dart';
 export 'age_band.dart';
+export 'basamak.dart';
 
 abstract final class HintPolicy {
   static int afterWrong(int count, {int fadeAfterErrors = 2}) =>
@@ -132,7 +133,7 @@ abstract final class SurveyMapper {
   ) {
     // With a known age the band's default tier is the "ready" tier and an
     // unfamiliar theme opens one tier lower; without one, Orta/Kolay.
-    final band = AgeBand.of(answers);
+    final band = Basamak.band(answers, theme: theme);
     final ready = band?.defaultTier ?? Difficulty.medium;
     final lower = Difficulty.values[max(0, ready.index - 1)];
     if (answers['receptive'] == 0) return Difficulty.easy;

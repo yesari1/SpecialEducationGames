@@ -40,6 +40,9 @@ class RoundSpec {
   /// The prompt object can be dragged onto a choice (tapping still works).
   final bool dragStimulus;
 
+  /// Step 2 (Basamak): a drop near a choice snaps onto it.
+  final bool magnet;
+
   /// Fill-the-basket games: how many of [stimulus] go into the basket.
   final int? fillCount;
 
@@ -103,6 +106,7 @@ class RoundSpec {
     this.introduction = false,
     this.look = ChoiceLook.object,
     this.dragStimulus = false,
+    this.magnet = false,
     this.fillCount,
     this.groupMembers = const {},
     this.promptCues = const {},
@@ -119,7 +123,11 @@ class RoundSpec {
     this.notes = const [],
     this.longNotes = const {},
   });
-  RoundSpec withChoices(List<ContentItem> choices) => RoundSpec(
+  RoundSpec withChoices(
+    List<ContentItem> choices, {
+    bool? drag,
+    bool? magnet,
+  }) => RoundSpec(
     target: target,
     choices: choices,
     promptTr: promptTr,
@@ -134,7 +142,8 @@ class RoundSpec {
     quantities: quantities,
     introduction: introduction,
     look: look,
-    dragStimulus: dragStimulus,
+    dragStimulus: drag ?? dragStimulus,
+    magnet: magnet ?? this.magnet,
     fillCount: fillCount,
     groupMembers: groupMembers,
     promptCues: promptCues,

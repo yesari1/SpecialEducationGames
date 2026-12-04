@@ -698,12 +698,30 @@ class _ThemeScreenState extends State<ThemeScreen> {
             x.slug != '0',
       ),
     ];
-    final games = s.gamesForTheme(t.id).toList()
+    final listed = s.gamesForTheme(t.id).toList();
+    final survey = s.activeSurvey;
+    // A chosen step (Basamak) brings its own games forward, after "Öğren".
+    final preferred = Basamak.isSet(survey)
+        ? Basamak.preferred[Basamak.of(survey)] ?? const <String>{}
+        : const <String>{};
+    int rank(String id) => id == 'G02'
+        ? 0
+        : preferred.contains(id)
+        ? 1
+        : 2;
+    final games = [...listed]
       ..sort((a, b) {
         final open = (s.canPlay(t.id, b, tier) ? 1 : 0).compareTo(
           s.canPlay(t.id, a, tier) ? 1 : 0,
         );
-        if (open != 0 || !(s.ageBand?.prefersTap ?? false)) return open;
+        if (open != 0) return open;
+        if (preferred.isNotEmpty) {
+          final byStep = rank(a).compareTo(rank(b));
+          return byStep != 0
+              ? byStep
+              : listed.indexOf(a).compareTo(listed.indexOf(b));
+        }
+        if (!(s.ageBand?.prefersTap ?? false)) return open;
         // 2–3: tap games first, drag games after them.
         return (AgeBand.dragGames.contains(a) ? 1 : 0).compareTo(
           AgeBand.dragGames.contains(b) ? 1 : 0,

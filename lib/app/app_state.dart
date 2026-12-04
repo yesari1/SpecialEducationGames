@@ -139,6 +139,8 @@ class AppState extends ChangeNotifier {
     final survey = jsonDecode(p.payload) as Map<String, dynamic>;
     final shift = AgeBand.shiftOf(survey);
     if (shift != 0) settings[AgeBand.shiftKey] = '$shift';
+    // Only the step number leaves the phone, never the skill answers.
+    if (Basamak.isSet(survey)) settings[Basamak.key] = '${Basamak.of(survey)}';
     final years = survey['ageYears'];
     return CloudChild(
       id: id,
@@ -177,10 +179,13 @@ class AppState extends ChangeNotifier {
       // onboarding answers never left the phone that made the profile.
       final band = AgeBand.values.where((b) => b.name == c.ageBand).firstOrNull;
       final shift = int.tryParse(c.settings[AgeBand.shiftKey] ?? '');
+      final step = int.tryParse(c.settings[Basamak.key] ?? '');
       final survey = <String, dynamic>{
         if (c.age != null) 'ageYears': c.age,
         if (c.age == null && band != null) 'age': band.index,
         if (shift != null && shift != 0) AgeBand.shiftKey: shift.clamp(-1, 1),
+        if (step != null && step >= Basamak.min && step <= Basamak.max)
+          Basamak.key: step,
       };
       await db
           .into(db.profiles)
@@ -1863,9 +1868,69 @@ class AppState extends ChangeNotifier {
   /// Age band of the active profile before the parent's shift.
   AgeBand? get ageBandFromAge => AgeBand.fromAge(activeSurvey);
 
-  /// The band games use (after the parent's shift).
-  AgeBand? get ageBand => AgeBand.of(activeSurvey);
+  /// The band games use: the child's step (see [Basamak]); for profiles
+  /// without a chosen step, the age band after the parent's old shift.
+  AgeBand? get ageBand => Basamak.band(activeSurvey);
   int get ageLevelShift => AgeBand.shiftOf(activeSurvey);
+
+  /// The active child's step (1–4), null without an age or a chosen step.
+  int? get basamak => Basamak.of(activeSurvey);
+
+  /// The step of the child's age, for the family card's note.
+  int? get basamakFromAge {
+    final years = activeSurvey['ageYears'];
+    if (years is int) return Basamak.forAge(years);
+    final band = AgeBand.fromAge(activeSurvey);
+    return band == null ? null : const [2, 3, 4, 4][band.index];
+  }
+
+  /// Steps chosen so far with their day, oldest first (on the phone only).
+  List<({int step, String day})> get basamakHistory => [
+    if (activeSurvey[Basamak.historyKey] case final List list)
+      for (final e in list)
+        if (e is Map && e['step'] is int && e['day'] is String)
+          (step: e['step'] as int, day: e['day'] as String),
+  ];
+
+  /// The step the active child seems ready for (80% right on the first try
+  /// without a hint over the last 30 answers since the step was chosen), or
+  /// null. Only a suggestion: the parent decides (see [setBasamak]).
+  int? get basamakSuggestion {
+    final step = basamak, profile = active;
+    if (step == null || profile == null || step >= Basamak.max) return null;
+    final since = basamakHistory.lastOrNull?.day;
+    final answers = [
+      for (final t in trials)
+        if (t.profileId == profile.id &&
+            (since == null || !t.at.isBefore(DateTime.parse(since))))
+          t.wrongCount == 0 && t.maxHint == 0,
+    ];
+    return BasamakReadiness.ready(step, answers) ? step + 1 : null;
+  }
+
+  /// The parent chooses the active child's step (family settings, behind
+  /// the parent gate). The old easier/harder shift is folded into it.
+  Future<void> setBasamak(int step) async {
+    if (!familyUnlocked) throw StateError('parent_gate_required');
+    if (step < Basamak.min || step > Basamak.max) {
+      throw ArgumentError('basamak');
+    }
+    final profile = active;
+    if (profile == null) return;
+    final survey = jsonDecode(profile.payload) as Map<String, dynamic>;
+    survey[Basamak.key] = step;
+    survey[Basamak.historyKey] = Basamak.withHistory(
+      survey,
+      step,
+      DateTime.now(),
+    );
+    survey.remove(AgeBand.shiftKey);
+    await (db.update(db.profiles)..where((p) => p.id.equals(profile.id))).write(
+      ProfilesCompanion(payload: Value(jsonEncode(survey))),
+    );
+    await load();
+    unawaited(_pushChild(profile.id));
+  }
 
   /// Parent's ±1 adjustment of the active profile's age band (family
   /// settings, behind the parent gate). Stored with the survey.

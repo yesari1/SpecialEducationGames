@@ -43,6 +43,39 @@ class HintViewState {
   });
 }
 
+/// Step 2 (Basamak): an object let go near a choice is pulled onto it.
+/// Choices register here while a magnet round is on screen.
+abstract final class MagnetTargets {
+  static final Map<GlobalKey, VoidCallback> _targets = {};
+
+  static void register(GlobalKey key, VoidCallback pick) =>
+      _targets[key] = pick;
+  static void unregisterAll(Iterable<GlobalKey> keys) =>
+      keys.forEach(_targets.remove);
+
+  /// Picks the choice nearest to [point] when the drop was within about a
+  /// card's size of it; true when one was picked.
+  static bool snap(Offset point) {
+    MapEntry<GlobalKey, VoidCallback>? best;
+    var bestDistance = double.infinity;
+    var reach = 0.0;
+    for (final entry in _targets.entries) {
+      final box = entry.key.currentContext?.findRenderObject();
+      if (box is! RenderBox || !box.attached || !box.hasSize) continue;
+      final rect = box.localToGlobal(Offset.zero) & box.size;
+      final distance = (rect.center - point).distance;
+      if (distance < bestDistance) {
+        bestDistance = distance;
+        best = entry;
+        reach = rect.longestSide * .9;
+      }
+    }
+    if (best == null || bestDistance > reach) return false;
+    best.value();
+    return true;
+  }
+}
+
 class RoundChoicesView extends StatefulWidget {
   final RoundSpec spec;
   final RoundCallbacks callbacks;
@@ -62,6 +95,7 @@ class _RoundChoicesViewState extends State<RoundChoicesView> {
   int _page = 0;
   String? _lastPicked, _shakeFor;
   int _shakeSerial = 0;
+  final Map<String, GlobalKey> _magnetKeys = {};
 
   bool _needsPager(BuildContext context) {
     final compact = MediaQuery.sizeOf(context).height < 500;
@@ -223,7 +257,15 @@ class _RoundChoicesViewState extends State<RoundChoicesView> {
       animate: widget.hint.animate,
       onTap: widget.hint.celebrating ? null : pick,
     );
+    GlobalKey? magnetKey;
+    if (widget.spec.magnet && widget.spec.dragStimulus) {
+      magnetKey = _magnetKeys.putIfAbsent(item.id, GlobalKey.new);
+      MagnetTargets.register(magnetKey, () {
+        if (!widget.hint.celebrating) pick();
+      });
+    }
     return SizedBox(
+      key: magnetKey,
       width: width,
       height: height,
       child: !widget.spec.dragStimulus
@@ -268,6 +310,7 @@ class _RoundChoicesViewState extends State<RoundChoicesView> {
 
   @override
   void dispose() {
+    MagnetTargets.unregisterAll(_magnetKeys.values);
     _pager.dispose();
     super.dispose();
   }
