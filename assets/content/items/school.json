@@ -11,7 +11,9 @@
       "tr": "Top",
       "en": "Ball"
     },
-    "images": [],
+    "images": [
+      "assets/images/school/ball_real.webp"
+    ],
     "audio": {
       "tr": "assets/audio/tr/school/ball_selected.mp3",
       "en": "assets/audio/en/school/ball_selected.mp3"
@@ -20,6 +22,25 @@
     "whichAudio": {
       "tr": "assets/audio/tr/school/ball_which.mp3",
       "en": "assets/audio/en/school/ball_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/school/ball_real.webp": {
+        "id": "school.ball",
+        "path": "assets/images/school/ball_real.webp",
+        "author": "AlLes (Pixabay)",
+        "source": "https://pixabay.com/photos/soccer-ball-football-ball-sports-2844880/",
+        "original": "artifacts/school-photos-attempt-03/originals/ball_original.png",
+        "originalSha256": "fc4924d11bac8a15dfa6f95f9f5e6c4d9e366dc7759838d523350e1129503821",
+        "license": "Pixabay Content License",
+        "licenseUrl": "https://pixabay.com/service/license-summary/",
+        "adaptationLicense": "Pixabay Content License",
+        "changes": "A classic black-and-white stitched football. Cropped to the one object; Existing transparent cutout of the source upload retained (largest region kept); alpha hardened (threshold 140, 1 px erode, 0.6 px blur), original RGB retained; alpha-bound crop, aspect-preserving Lanczos resize to a 912 px maximum subject extent, centered 1024x1024 RGBA export and 4 px white outer outline (tools/adapt_cutout_photo.py), WebP export. No generative editing.",
+        "licenseVerified": true,
+        "licenseVerifiedOn": "2026-12-04",
+        "processing": "tools/adapt_cutout_photo.py",
+        "whiteOutlinePixels": 4,
+        "sha256": "80ab8d475e98858184f8bac276b31fef0521ae97427cf4524b4527ea935067bd"
+      }
     }
   },
   {
@@ -34,7 +55,9 @@
       "tr": "Oyuncak bebek",
       "en": "Doll"
     },
-    "images": [],
+    "images": [
+      "assets/images/school/doll_real.webp"
+    ],
     "audio": {
       "tr": "assets/audio/tr/school/doll_selected.mp3",
       "en": "assets/audio/en/school/doll_selected.mp3"
@@ -43,6 +66,25 @@
     "whichAudio": {
       "tr": "assets/audio/tr/school/doll_which.mp3",
       "en": "assets/audio/en/school/doll_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/school/doll_real.webp": {
+        "id": "school.doll",
+        "path": "assets/images/school/doll_real.webp",
+        "author": "anaterate (Pixabay)",
+        "source": "https://pixabay.com/photos/puppet-fabric-figure-costume-2747458/",
+        "original": "artifacts/school-photos-attempt-03/originals/doll_original.png",
+        "originalSha256": "97c4ab414b5a93a24e12f87192d0b53680d5415a53d7a2e34d68811ae8a475e9",
+        "license": "Pixabay Content License",
+        "licenseUrl": "https://pixabay.com/service/license-summary/",
+        "adaptationLicense": "Pixabay Content License",
+        "changes": "A soft knitted doll. Existing transparent cutout of the source upload retained (largest region kept); alpha hardened (threshold 140, 1 px erode, 0.6 px blur), original RGB retained; alpha-bound crop, aspect-preserving Lanczos resize to a 912 px maximum subject extent, centered 1024x1024 RGBA export and 4 px white outer outline (tools/adapt_cutout_photo.py), WebP export. No generative editing.",
+        "licenseVerified": true,
+        "licenseVerifiedOn": "2026-12-04",
+        "processing": "tools/adapt_cutout_photo.py",
+        "whiteOutlinePixels": 4,
+        "sha256": "9ad9dfdcf36c8603990e42af8b2466ee8256cd6922900652e8b94a0b3b43564d"
+      }
     }
   },
   {
@@ -57,7 +99,9 @@
       "tr": "Oyuncak ayı",
       "en": "Teddy bear"
     },
-    "images": [],
+    "images": [
+      "assets/images/school/teddy_bear_real.webp"
+    ],
     "audio": {
       "tr": "assets/audio/tr/school/teddy_bear_selected.mp3",
       "en": "assets/audio/en/school/teddy_bear_selected.mp3"
@@ -66,6 +110,25 @@
     "whichAudio": {
       "tr": "assets/audio/tr/school/teddy_bear_which.mp3",
       "en": "assets/audio/en/school/teddy_bear_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/school/teddy_bear_real.webp": {
+        "id": "school.teddy_bear",
+        "path": "assets/images/school/teddy_bear_real.webp",
+        "author": "bluebudgie (Pixabay)",
+        "source": "https://pixabay.com/photos/bear-teddy-soft-toy-cute-fur-2612667/",
+        "original": "artifacts/school-photos-attempt-03/originals/teddy_bear_original.png",
+        "originalSha256": "4dcd60f6cbf8f61c67637cb99ea3ae40f7a964b5a7a0e5a5b5d73ccc5e2c2f60",
+        "license": "Pixabay Content License",
+        "licenseUrl": "https://pixabay.com/service/license-summary/",
+        "adaptationLicense": "Pixabay Content License",
+        "changes": "A brown teddy bear. Existing transparent cutout of the source upload retained (largest region kept); alpha hardened (threshold 140, 1 px erode, 0.6 px blur), original RGB retained; alpha-bound crop, aspect-preserving Lanczos resize to a 912 px maximum subject extent, centered 1024x1024 RGBA export and 4 px white outer outline (tools/adapt_cutout_photo.py), WebP export. No generative editing.",
+        "licenseVerified": true,
+        "licenseVerifiedOn": "2026-12-04",
+        "processing": "tools/adapt_cutout_photo.py",
+        "whiteOutlinePixels": 4,
+        "sha256": "0b9750abc79ccaddd8f1a3662e387c4a10c4c71419002d66f2487bd44727b16d"
+      }
     }
   },
   {
@@ -80,7 +143,9 @@
       "tr": "Oyuncak araba",
       "en": "Toy car"
     },
-    "images": [],
+    "images": [
+      "assets/images/school/toy_car_real.webp"
+    ],
     "audio": {
       "tr": "assets/audio/tr/school/toy_car_selected.mp3",
       "en": "assets/audio/en/school/toy_car_selected.mp3"
@@ -89,6 +154,25 @@
     "whichAudio": {
       "tr": "assets/audio/tr/school/toy_car_which.mp3",
       "en": "assets/audio/en/school/toy_car_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/school/toy_car_real.webp": {
+        "id": "school.toy_car",
+        "path": "assets/images/school/toy_car_real.webp",
+        "author": "Ralphs_Fotos (Pixabay)",
+        "source": "https://pixabay.com/photos/running-car-toy-childrens-car-2801291/",
+        "original": "artifacts/school-photos-attempt-03/originals/toy_car_original.png",
+        "originalSha256": "aac713df2c857f3154ad2d5598b718b3475247c66d455380b87c7ed3d67981e5",
+        "license": "Pixabay Content License",
+        "licenseUrl": "https://pixabay.com/service/license-summary/",
+        "adaptationLicense": "Pixabay Content License",
+        "changes": "A yellow toy pedal car. Existing transparent cutout of the source upload retained (largest region kept); alpha hardened (threshold 140, 1 px erode, 0.6 px blur), original RGB retained; alpha-bound crop, aspect-preserving Lanczos resize to a 912 px maximum subject extent, centered 1024x1024 RGBA export and 4 px white outer outline (tools/adapt_cutout_photo.py), WebP export. No generative editing.",
+        "licenseVerified": true,
+        "licenseVerifiedOn": "2026-12-04",
+        "processing": "tools/adapt_cutout_photo.py",
+        "whiteOutlinePixels": 4,
+        "sha256": "eb5a6e00b9e6829bf91e793a0a07782d9383539913c034cfa7f769fa85fb83ab"
+      }
     }
   },
   {
@@ -103,7 +187,9 @@
       "tr": "Küpler",
       "en": "Blocks"
     },
-    "images": [],
+    "images": [
+      "assets/images/school/blocks_real.webp"
+    ],
     "audio": {
       "tr": "assets/audio/tr/school/blocks_selected.mp3",
       "en": "assets/audio/en/school/blocks_selected.mp3"
@@ -112,6 +198,25 @@
     "whichAudio": {
       "tr": "assets/audio/tr/school/blocks_which.mp3",
       "en": "assets/audio/en/school/blocks_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/school/blocks_real.webp": {
+        "id": "school.blocks",
+        "path": "assets/images/school/blocks_real.webp",
+        "author": "Reseletti",
+        "source": "https://commons.wikimedia.org/wiki/File:Block_tower_on_narrow_base.jpg",
+        "original": "artifacts/school-photos-attempt-18/originals/blocks_original.jpg",
+        "originalSha256": "2ddc4e48652446be94e39b55a40092c56d1d0742c2b896e4f09c615aa3531937",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "adaptationLicense": "CC0",
+        "changes": "A tower of coloured wooden building blocks. Foreground alpha with rembg ISNet (isnet-general-use) (largest region kept); alpha hardened (threshold 140, 1 px erode, 0.6 px blur), original RGB retained; alpha-bound crop, aspect-preserving Lanczos resize to a 912 px maximum subject extent, centered 1024x1024 RGBA export and 4 px white outer outline (tools/adapt_cutout_photo.py), WebP export. No generative editing.",
+        "licenseVerified": true,
+        "licenseVerifiedOn": "2026-12-04",
+        "processing": "rembg + tools/adapt_cutout_photo.py",
+        "whiteOutlinePixels": 4,
+        "sha256": "ff3ca2a9cc374ce69808942b49212922a29cc88d7e6e620ae862bdc6c39b8ef5"
+      }
     }
   },
   {
@@ -126,7 +231,9 @@
       "tr": "Balon",
       "en": "Balloon"
     },
-    "images": [],
+    "images": [
+      "assets/images/school/balloon_real.webp"
+    ],
     "audio": {
       "tr": "assets/audio/tr/school/balloon_selected.mp3",
       "en": "assets/audio/en/school/balloon_selected.mp3"
@@ -135,6 +242,25 @@
     "whichAudio": {
       "tr": "assets/audio/tr/school/balloon_which.mp3",
       "en": "assets/audio/en/school/balloon_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/school/balloon_real.webp": {
+        "id": "school.balloon",
+        "path": "assets/images/school/balloon_real.webp",
+        "author": "Engin_Akyurt (Pixabay)",
+        "source": "https://pixabay.com/photos/balloon-red-weather-inflate-flying-4990657/",
+        "original": "artifacts/school-photos-attempt-09/originals/balloon_original.jpg",
+        "originalSha256": "67a327e09ff385c4f6930d1f2dcba031ab494608bdd9ab4b52dea0e2c301e516",
+        "license": "Pixabay Content License",
+        "licenseUrl": "https://pixabay.com/service/license-summary/",
+        "adaptationLicense": "Pixabay Content License",
+        "changes": "A red balloon. Foreground alpha with rembg ISNet (isnet-general-use) (largest region kept, enclosed holes filled); alpha hardened (threshold 140, 1 px erode, 0.6 px blur), original RGB retained; alpha-bound crop, aspect-preserving Lanczos resize to a 912 px maximum subject extent, centered 1024x1024 RGBA export and 4 px white outer outline (tools/adapt_cutout_photo.py), WebP export. No generative editing.",
+        "licenseVerified": true,
+        "licenseVerifiedOn": "2026-12-04",
+        "processing": "rembg + tools/adapt_cutout_photo.py",
+        "whiteOutlinePixels": 4,
+        "sha256": "6ef88f951752daf7fa421866f6cc6eff8afc08cde4be152a99c353254e8d9614"
+      }
     }
   },
   {
@@ -149,7 +275,9 @@
       "tr": "Kalem",
       "en": "Pencil"
     },
-    "images": [],
+    "images": [
+      "assets/images/school/pencil_real.webp"
+    ],
     "audio": {
       "tr": "assets/audio/tr/school/pencil_selected.mp3",
       "en": "assets/audio/en/school/pencil_selected.mp3"
@@ -158,6 +286,25 @@
     "whichAudio": {
       "tr": "assets/audio/tr/school/pencil_which.mp3",
       "en": "assets/audio/en/school/pencil_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/school/pencil_real.webp": {
+        "id": "school.pencil",
+        "path": "assets/images/school/pencil_real.webp",
+        "author": "999real",
+        "source": "https://commons.wikimedia.org/wiki/File:Yellow_Faber_Castell_2B_pencil_side_no_logo.jpg",
+        "original": "artifacts/school-photos-attempt-03/originals/pencil_original.jpg",
+        "originalSha256": "fd9fcb531572b36ddbcdea0f63297c6d392fe2754e5a7ad5a9fbdac3bd23b642",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "adaptationLicense": "CC0",
+        "changes": "A yellow wooden pencil (side without lettering). Rotated 35 degrees; Foreground alpha with rembg ISNet (isnet-general-use) (largest region kept, mask closed to its convex outline); alpha hardened (threshold 140, 1 px erode, 0.6 px blur), original RGB retained; alpha-bound crop, aspect-preserving Lanczos resize to a 912 px maximum subject extent, centered 1024x1024 RGBA export and 4 px white outer outline (tools/adapt_cutout_photo.py), WebP export. No generative editing.",
+        "licenseVerified": true,
+        "licenseVerifiedOn": "2026-12-04",
+        "processing": "rembg + tools/adapt_cutout_photo.py",
+        "whiteOutlinePixels": 4,
+        "sha256": "1334b376e90e62c3c545a339510e45963cfc0b93b05bac4a73d79b3c1a0e9b0b"
+      }
     }
   },
   {
@@ -195,7 +342,9 @@
       "tr": "Kitap",
       "en": "Book"
     },
-    "images": [],
+    "images": [
+      "assets/images/school/book_real.webp"
+    ],
     "audio": {
       "tr": "assets/audio/tr/school/book_selected.mp3",
       "en": "assets/audio/en/school/book_selected.mp3"
@@ -204,6 +353,25 @@
     "whichAudio": {
       "tr": "assets/audio/tr/school/book_which.mp3",
       "en": "assets/audio/en/school/book_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/school/book_real.webp": {
+        "id": "school.book",
+        "path": "assets/images/school/book_real.webp",
+        "author": "Andrew-Art (Pixabay)",
+        "source": "https://pixabay.com/photos/books-book-reading-packaging-1862768/",
+        "original": "artifacts/school-photos-attempt-09/originals/book_original.jpg",
+        "originalSha256": "4fcc3aa3e35d303eca08d37d53986807b70f70246ee64b0224dab86a82f895fa",
+        "license": "Pixabay Content License",
+        "licenseUrl": "https://pixabay.com/service/license-summary/",
+        "adaptationLicense": "Pixabay Content License",
+        "changes": "A blue hardcover book. Foreground alpha with rembg ISNet (isnet-general-use) (largest region kept, enclosed holes filled); alpha hardened (threshold 140, 1 px erode, 0.6 px blur), original RGB retained; alpha-bound crop, aspect-preserving Lanczos resize to a 912 px maximum subject extent, centered 1024x1024 RGBA export and 4 px white outer outline (tools/adapt_cutout_photo.py), WebP export. No generative editing.",
+        "licenseVerified": true,
+        "licenseVerifiedOn": "2026-12-04",
+        "processing": "rembg + tools/adapt_cutout_photo.py",
+        "whiteOutlinePixels": 4,
+        "sha256": "739f5d024ff206d617cfaf380573b5cdb52a47b27d20fbaa79662686812c85d5"
+      }
     }
   },
   {
@@ -241,7 +409,9 @@
       "tr": "Kaydırak",
       "en": "Slide"
     },
-    "images": [],
+    "images": [
+      "assets/images/school/slide_real.webp"
+    ],
     "audio": {
       "tr": "assets/audio/tr/school/slide_selected.mp3",
       "en": "assets/audio/en/school/slide_selected.mp3"
@@ -250,6 +420,25 @@
     "whichAudio": {
       "tr": "assets/audio/tr/school/slide_which.mp3",
       "en": "assets/audio/en/school/slide_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/school/slide_real.webp": {
+        "id": "school.slide",
+        "path": "assets/images/school/slide_real.webp",
+        "author": "LouiseL (Pixabay)",
+        "source": "https://pixabay.com/photos/slide-child-child-games-3215361/",
+        "original": "artifacts/school-photos-attempt-20/originals/slide_original.png",
+        "originalSha256": "00e2095a9a08c8da6160589f0171735c031620c2ef3cbca21c2c46523895fc28",
+        "license": "Pixabay Content License",
+        "licenseUrl": "https://pixabay.com/service/license-summary/",
+        "adaptationLicense": "Pixabay Content License",
+        "changes": "A metal playground slide with its ladder. Existing transparent cutout of the source upload retained (largest region kept); alpha hardened (threshold 140, 1 px erode, 0.6 px blur), original RGB retained; alpha-bound crop, aspect-preserving Lanczos resize to a 912 px maximum subject extent, centered 1024x1024 RGBA export and 4 px white outer outline (tools/adapt_cutout_photo.py), WebP export. No generative editing.",
+        "licenseVerified": true,
+        "licenseVerifiedOn": "2026-12-04",
+        "processing": "tools/adapt_cutout_photo.py",
+        "whiteOutlinePixels": 4,
+        "sha256": "d97a6f94d57087742f601110c6e0cf3d22bbea277de9b7c625d210259e50fb5a"
+      }
     }
   },
   {
@@ -264,7 +453,9 @@
       "tr": "Salıncak",
       "en": "Swing"
     },
-    "images": [],
+    "images": [
+      "assets/images/school/swing_real.webp"
+    ],
     "audio": {
       "tr": "assets/audio/tr/school/swing_selected.mp3",
       "en": "assets/audio/en/school/swing_selected.mp3"
@@ -273,6 +464,25 @@
     "whichAudio": {
       "tr": "assets/audio/tr/school/swing_which.mp3",
       "en": "assets/audio/en/school/swing_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/school/swing_real.webp": {
+        "id": "school.swing",
+        "path": "assets/images/school/swing_real.webp",
+        "author": "maja7777 (Pixabay)",
+        "source": "https://pixabay.com/photos/swing-wood-isolated-playground-3942090/",
+        "original": "artifacts/school-photos-attempt-03/originals/swing_original.png",
+        "originalSha256": "8124f4af4cf0418a8d223a415040b14bde5c9f75ee7338b6179a6e7baae2896b",
+        "license": "Pixabay Content License",
+        "licenseUrl": "https://pixabay.com/service/license-summary/",
+        "adaptationLicense": "Pixabay Content License",
+        "changes": "A wooden swing frame with a bench seat. Existing transparent cutout of the source upload retained (largest region kept); alpha hardened (threshold 140, 1 px erode, 0.6 px blur), original RGB retained; alpha-bound crop, aspect-preserving Lanczos resize to a 912 px maximum subject extent, centered 1024x1024 RGBA export and 4 px white outer outline (tools/adapt_cutout_photo.py), WebP export. No generative editing.",
+        "licenseVerified": true,
+        "licenseVerifiedOn": "2026-12-04",
+        "processing": "tools/adapt_cutout_photo.py",
+        "whiteOutlinePixels": 4,
+        "sha256": "94b5cd8af131f56948ce9a6dd673fd144fef6ae53edbc7b8355b35a52dab7ebf"
+      }
     }
   },
   {
@@ -287,7 +497,9 @@
       "tr": "Yapboz",
       "en": "Puzzle"
     },
-    "images": [],
+    "images": [
+      "assets/images/school/puzzle_real.webp"
+    ],
     "audio": {
       "tr": "assets/audio/tr/school/puzzle_selected.mp3",
       "en": "assets/audio/en/school/puzzle_selected.mp3"
@@ -296,6 +508,25 @@
     "whichAudio": {
       "tr": "assets/audio/tr/school/puzzle_which.mp3",
       "en": "assets/audio/en/school/puzzle_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/school/puzzle_real.webp": {
+        "id": "school.puzzle",
+        "path": "assets/images/school/puzzle_real.webp",
+        "author": "LeoNeoBoy (Pixabay)",
+        "source": "https://pixabay.com/photos/puzzle-mosaic-secret-mystery-1816470/",
+        "original": "artifacts/school-photos-attempt-09/originals/puzzle_original.jpg",
+        "originalSha256": "0e00b848837eabc91eceaa20f43e637889e3f23f08f26e16451eb09d1975c696",
+        "license": "Pixabay Content License",
+        "licenseUrl": "https://pixabay.com/service/license-summary/",
+        "adaptationLicense": "Pixabay Content License",
+        "changes": "Five white jigsaw puzzle pieces. Foreground alpha with rembg ISNet (isnet-general-use) (small stray regions removed, enclosed holes filled); alpha hardened (threshold 140, 1 px erode, 0.6 px blur), original RGB retained; alpha-bound crop, aspect-preserving Lanczos resize to a 912 px maximum subject extent, centered 1024x1024 RGBA export and 4 px white outer outline (tools/adapt_cutout_photo.py), WebP export. No generative editing.",
+        "licenseVerified": true,
+        "licenseVerifiedOn": "2026-12-04",
+        "processing": "rembg + tools/adapt_cutout_photo.py",
+        "whiteOutlinePixels": 4,
+        "sha256": "3fd6ac4b80074ad3ae1128e41a6d5dd1744a8f7f64c04e676eed35a770d47db2"
+      }
     }
   },
   {
@@ -310,7 +541,9 @@
       "tr": "Uçurtma",
       "en": "Kite"
     },
-    "images": [],
+    "images": [
+      "assets/images/school/kite_real.webp"
+    ],
     "audio": {
       "tr": "assets/audio/tr/school/kite_selected.mp3",
       "en": "assets/audio/en/school/kite_selected.mp3"
@@ -319,6 +552,25 @@
     "whichAudio": {
       "tr": "assets/audio/tr/school/kite_which.mp3",
       "en": "assets/audio/en/school/kite_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/school/kite_real.webp": {
+        "id": "school.kite",
+        "path": "assets/images/school/kite_real.webp",
+        "author": "dimitrisvetsikas1969 (Pixabay)",
+        "source": "https://pixabay.com/photos/kite-fly-wind-fun-blue-fun-1159538/",
+        "original": "artifacts/school-photos-attempt-03/originals/kite_original.jpg",
+        "originalSha256": "0680e66a3103342b8336841f7ce37fa4827f12e01c85073a2d13b483e0194141",
+        "license": "Pixabay Content License",
+        "licenseUrl": "https://pixabay.com/service/license-summary/",
+        "adaptationLicense": "Pixabay Content License",
+        "changes": "A striped kite with its tail. Foreground alpha with rembg ISNet (isnet-general-use); alpha hardened (threshold 140, 1 px erode, 0.6 px blur), original RGB retained; alpha-bound crop, aspect-preserving Lanczos resize to a 912 px maximum subject extent, centered 1024x1024 RGBA export and 4 px white outer outline (tools/adapt_cutout_photo.py), WebP export. No generative editing.",
+        "licenseVerified": true,
+        "licenseVerifiedOn": "2026-12-04",
+        "processing": "rembg + tools/adapt_cutout_photo.py",
+        "whiteOutlinePixels": 4,
+        "sha256": "3b74ac10322fff2d6212beeea7008dab8f2e4aa83a388998c9ba43b4e0e39953"
+      }
     }
   },
   {
@@ -333,7 +585,9 @@
       "tr": "Silgi",
       "en": "Eraser"
     },
-    "images": [],
+    "images": [
+      "assets/images/school/eraser_real.webp"
+    ],
     "audio": {
       "tr": "assets/audio/tr/school/eraser_selected.mp3",
       "en": "assets/audio/en/school/eraser_selected.mp3"
@@ -342,6 +596,25 @@
     "whichAudio": {
       "tr": "assets/audio/tr/school/eraser_which.mp3",
       "en": "assets/audio/en/school/eraser_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/school/eraser_real.webp": {
+        "id": "school.eraser",
+        "path": "assets/images/school/eraser_real.webp",
+        "author": "MasterTux (Pixabay)",
+        "source": "https://pixabay.com/photos/eraser-abrasion-stationery-office-3822402/",
+        "original": "artifacts/school-photos-attempt-03/originals/eraser_original.jpg",
+        "originalSha256": "c0b2fca6a034535ab227b42d349bbe5e137bab18c1ad9760d0c5be3ef74324cf",
+        "license": "Pixabay Content License",
+        "licenseUrl": "https://pixabay.com/service/license-summary/",
+        "adaptationLicense": "Pixabay Content License",
+        "changes": "A red and blue eraser. Foreground alpha with rembg ISNet (isnet-general-use) (largest region kept); alpha hardened (threshold 140, 1 px erode, 0.6 px blur), original RGB retained; alpha-bound crop, aspect-preserving Lanczos resize to a 912 px maximum subject extent, centered 1024x1024 RGBA export and 4 px white outer outline (tools/adapt_cutout_photo.py), WebP export. No generative editing.",
+        "licenseVerified": true,
+        "licenseVerifiedOn": "2026-12-04",
+        "processing": "rembg + tools/adapt_cutout_photo.py",
+        "whiteOutlinePixels": 4,
+        "sha256": "5b6f6fd1c6f71937d8a31a2323d78ce2b3668b7970a57012466c43419df182b1"
+      }
     }
   },
   {
@@ -356,7 +629,9 @@
       "tr": "Kalemtıraş",
       "en": "Sharpener"
     },
-    "images": [],
+    "images": [
+      "assets/images/school/sharpener_real.webp"
+    ],
     "audio": {
       "tr": "assets/audio/tr/school/sharpener_selected.mp3",
       "en": "assets/audio/en/school/sharpener_selected.mp3"
@@ -365,6 +640,25 @@
     "whichAudio": {
       "tr": "assets/audio/tr/school/sharpener_which.mp3",
       "en": "assets/audio/en/school/sharpener_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/school/sharpener_real.webp": {
+        "id": "school.sharpener",
+        "path": "assets/images/school/sharpener_real.webp",
+        "author": "ajcespedes (Pixabay)",
+        "source": "https://pixabay.com/photos/object-pencil-sharpener-grinder-1675929/",
+        "original": "artifacts/school-photos-attempt-03/originals/sharpener_original.jpg",
+        "originalSha256": "d928810e0bc23ecac902e8e64973226ea6395d5c85989ae1d830d2a6d0832d5b",
+        "license": "Pixabay Content License",
+        "licenseUrl": "https://pixabay.com/service/license-summary/",
+        "adaptationLicense": "Pixabay Content License",
+        "changes": "A metal pencil sharpener. Foreground alpha with rembg ISNet (isnet-general-use) (largest region kept); alpha hardened (threshold 140, 1 px erode, 0.6 px blur), original RGB retained; alpha-bound crop, aspect-preserving Lanczos resize to a 912 px maximum subject extent, centered 1024x1024 RGBA export and 4 px white outer outline (tools/adapt_cutout_photo.py), WebP export. No generative editing.",
+        "licenseVerified": true,
+        "licenseVerifiedOn": "2026-12-04",
+        "processing": "rembg + tools/adapt_cutout_photo.py",
+        "whiteOutlinePixels": 4,
+        "sha256": "a5a2343e571f31a4f4f09fc64a1632ac29b3d4dd0a49518395b6849b1485a0a0"
+      }
     }
   },
   {
@@ -379,7 +673,9 @@
       "tr": "Defter",
       "en": "Notebook"
     },
-    "images": [],
+    "images": [
+      "assets/images/school/notebook_real.webp"
+    ],
     "audio": {
       "tr": "assets/audio/tr/school/notebook_selected.mp3",
       "en": "assets/audio/en/school/notebook_selected.mp3"
@@ -388,6 +684,25 @@
     "whichAudio": {
       "tr": "assets/audio/tr/school/notebook_which.mp3",
       "en": "assets/audio/en/school/notebook_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/school/notebook_real.webp": {
+        "id": "school.notebook",
+        "path": "assets/images/school/notebook_real.webp",
+        "author": "BRRT (Pixabay)",
+        "source": "https://pixabay.com/photos/notebook-copybook-exercise-book-2478554/",
+        "original": "artifacts/school-photos-attempt-03/originals/notebook_original.jpg",
+        "originalSha256": "9d9837d0895f050af70de4f6c6ff1e15b175ebba4131ae9be17e5eddcddc1444",
+        "license": "Pixabay Content License",
+        "licenseUrl": "https://pixabay.com/service/license-summary/",
+        "adaptationLicense": "Pixabay Content License",
+        "changes": "An open lined notebook. Foreground alpha with rembg ISNet (isnet-general-use) (largest region kept, enclosed holes filled); alpha hardened (threshold 140, 1 px erode, 0.6 px blur), original RGB retained; alpha-bound crop, aspect-preserving Lanczos resize to a 912 px maximum subject extent, centered 1024x1024 RGBA export and 4 px white outer outline (tools/adapt_cutout_photo.py), WebP export. No generative editing.",
+        "licenseVerified": true,
+        "licenseVerifiedOn": "2026-12-04",
+        "processing": "rembg + tools/adapt_cutout_photo.py",
+        "whiteOutlinePixels": 4,
+        "sha256": "c8731257147b7d3b8ed35955b25ddf17252d39bd23dad5f1804910091d2e57f1"
+      }
     }
   },
   {
@@ -403,7 +718,9 @@
       "tr": "Makas",
       "en": "Scissors"
     },
-    "images": [],
+    "images": [
+      "assets/images/school/scissors_real.webp"
+    ],
     "audio": {
       "tr": "assets/audio/tr/school/scissors_selected.mp3",
       "en": "assets/audio/en/school/scissors_selected.mp3"
@@ -412,6 +729,25 @@
     "whichAudio": {
       "tr": "assets/audio/tr/school/scissors_which.mp3",
       "en": "assets/audio/en/school/scissors_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/school/scissors_real.webp": {
+        "id": "school.scissors",
+        "path": "assets/images/school/scissors_real.webp",
+        "author": "Johanna84 (Pixabay)",
+        "source": "https://pixabay.com/photos/scissors-pattern-scissors-cut-209583/",
+        "original": "artifacts/school-photos-attempt-03/originals/scissors_original.jpg",
+        "originalSha256": "f36705d483af64f389a1516d39ae4fadac8496605d0e816ed4876560f7d6fbe3",
+        "license": "Pixabay Content License",
+        "licenseUrl": "https://pixabay.com/service/license-summary/",
+        "adaptationLicense": "Pixabay Content License",
+        "changes": "Children's zigzag craft scissors. Foreground alpha with rembg ISNet (isnet-general-use) (largest region kept); alpha hardened (threshold 140, 1 px erode, 0.6 px blur), original RGB retained; alpha-bound crop, aspect-preserving Lanczos resize to a 912 px maximum subject extent, centered 1024x1024 RGBA export and 4 px white outer outline (tools/adapt_cutout_photo.py), WebP export. No generative editing.",
+        "licenseVerified": true,
+        "licenseVerifiedOn": "2026-12-04",
+        "processing": "rembg + tools/adapt_cutout_photo.py",
+        "whiteOutlinePixels": 4,
+        "sha256": "a0d036bb5320ba5f6cec187e60ebc500e230e515e871a72ad759ce6e989e64c2"
+      }
     }
   },
   {
@@ -449,7 +785,9 @@
       "tr": "Cetvel",
       "en": "Ruler"
     },
-    "images": [],
+    "images": [
+      "assets/images/school/ruler_real.webp"
+    ],
     "audio": {
       "tr": "assets/audio/tr/school/ruler_selected.mp3",
       "en": "assets/audio/en/school/ruler_selected.mp3"
@@ -458,6 +796,25 @@
     "whichAudio": {
       "tr": "assets/audio/tr/school/ruler_which.mp3",
       "en": "assets/audio/en/school/ruler_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/school/ruler_real.webp": {
+        "id": "school.ruler",
+        "path": "assets/images/school/ruler_real.webp",
+        "author": "BRRT (Pixabay)",
+        "source": "https://pixabay.com/photos/ruler-steel-ruler-metal-tool-steel-1878024/",
+        "original": "artifacts/school-photos-attempt-12/originals/ruler_original.jpg",
+        "originalSha256": "a83a00a45323ec2698c0bfebc6421f7a49757ae8d93825e7e9395fa76b99d2c4",
+        "license": "Pixabay Content License",
+        "licenseUrl": "https://pixabay.com/service/license-summary/",
+        "adaptationLicense": "Pixabay Content License",
+        "changes": "A 30 cm steel ruler. Printed lettering and maker marks removed by OpenCV Telea inpainting (non-generative), rotated 30 degrees; Foreground alpha with rembg ISNet (isnet-general-use) (largest region kept, mask closed to its convex outline); alpha hardened (threshold 140, 1 px erode, 0.6 px blur), original RGB retained; alpha-bound crop, aspect-preserving Lanczos resize to a 912 px maximum subject extent, centered 1024x1024 RGBA export and 4 px white outer outline (tools/adapt_cutout_photo.py), WebP export. No generative editing.",
+        "licenseVerified": true,
+        "licenseVerifiedOn": "2026-12-04",
+        "processing": "rembg + tools/adapt_cutout_photo.py",
+        "whiteOutlinePixels": 4,
+        "sha256": "849a99bb4adee71e6ee7e55a7cba4cdf14126f3c903a40d1826fb9a4d06188df"
+      }
     }
   },
   {
@@ -472,7 +829,9 @@
       "tr": "Tahta",
       "en": "Board"
     },
-    "images": [],
+    "images": [
+      "assets/images/school/board_real.webp"
+    ],
     "audio": {
       "tr": "assets/audio/tr/school/board_selected.mp3",
       "en": "assets/audio/en/school/board_selected.mp3"
@@ -481,6 +840,25 @@
     "whichAudio": {
       "tr": "assets/audio/tr/school/board_which.mp3",
       "en": "assets/audio/en/school/board_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/school/board_real.webp": {
+        "id": "school.board",
+        "path": "assets/images/school/board_real.webp",
+        "author": "ha11ok (Pixabay)",
+        "source": "https://pixabay.com/photos/school-old-plate-learning-1223872/",
+        "original": "artifacts/school-photos-attempt-14/originals/board_original.jpg",
+        "originalSha256": "54f6990b8c0c24d7cf7f84e9450bd97ae0d6cd42c6e041f84df5f91a55b1eff2",
+        "license": "Pixabay Content License",
+        "licenseUrl": "https://pixabay.com/service/license-summary/",
+        "adaptationLicense": "Pixabay Content License",
+        "changes": "A small slate board in a wooden frame. Foreground alpha with rembg ISNet (isnet-general-use) (largest region kept, enclosed holes filled); alpha hardened (threshold 140, 1 px erode, 0.6 px blur), original RGB retained; alpha-bound crop, aspect-preserving Lanczos resize to a 912 px maximum subject extent, centered 1024x1024 RGBA export and 4 px white outer outline (tools/adapt_cutout_photo.py), WebP export. No generative editing.",
+        "licenseVerified": true,
+        "licenseVerifiedOn": "2026-12-04",
+        "processing": "rembg + tools/adapt_cutout_photo.py",
+        "whiteOutlinePixels": 4,
+        "sha256": "453337618221244f59f590ca6cee5a6c19ab3911bf6bfa6c20ef6bfe1858760a"
+      }
     }
   },
   {
@@ -495,7 +873,9 @@
       "tr": "Atlama ipi",
       "en": "Jump rope"
     },
-    "images": [],
+    "images": [
+      "assets/images/school/jump_rope_real.webp"
+    ],
     "audio": {
       "tr": "assets/audio/tr/school/jump_rope_selected.mp3",
       "en": "assets/audio/en/school/jump_rope_selected.mp3"
@@ -504,6 +884,25 @@
     "whichAudio": {
       "tr": "assets/audio/tr/school/jump_rope_which.mp3",
       "en": "assets/audio/en/school/jump_rope_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/school/jump_rope_real.webp": {
+        "id": "school.jump_rope",
+        "path": "assets/images/school/jump_rope_real.webp",
+        "author": "wandus (Pixabay)",
+        "source": "https://pixabay.com/photos/skipping-rope-sports-game-tool-1443645/",
+        "original": "artifacts/school-photos-attempt-09/originals/jump_rope_original.jpg",
+        "originalSha256": "a6fe4394ba503fe87727949ca5da92d9ce0e65fee8bd7479d3feff97bc0a93d1",
+        "license": "Pixabay Content License",
+        "licenseUrl": "https://pixabay.com/service/license-summary/",
+        "adaptationLicense": "Pixabay Content License",
+        "changes": "A skipping rope with wooden handles. Foreground alpha with rembg ISNet (isnet-general-use) (small stray regions removed); alpha hardened (threshold 140, 1 px erode, 0.6 px blur), original RGB retained; alpha-bound crop, aspect-preserving Lanczos resize to a 912 px maximum subject extent, centered 1024x1024 RGBA export and 4 px white outer outline (tools/adapt_cutout_photo.py), WebP export. No generative editing.",
+        "licenseVerified": true,
+        "licenseVerifiedOn": "2026-12-04",
+        "processing": "rembg + tools/adapt_cutout_photo.py",
+        "whiteOutlinePixels": 4,
+        "sha256": "63586fce721c7cd83ac2489c9dc0d16babae0986d39b283b115d196980c098a2"
+      }
     }
   },
   {
@@ -518,7 +917,9 @@
       "tr": "Tahterevalli",
       "en": "Seesaw"
     },
-    "images": [],
+    "images": [
+      "assets/images/school/seesaw_real.webp"
+    ],
     "audio": {
       "tr": "assets/audio/tr/school/seesaw_selected.mp3",
       "en": "assets/audio/en/school/seesaw_selected.mp3"
@@ -527,6 +928,25 @@
     "whichAudio": {
       "tr": "assets/audio/tr/school/seesaw_which.mp3",
       "en": "assets/audio/en/school/seesaw_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/school/seesaw_real.webp": {
+        "id": "school.seesaw",
+        "path": "assets/images/school/seesaw_real.webp",
+        "author": "LoveMyPictures (Pixabay)",
+        "source": "https://pixabay.com/photos/swing-playground-to-play-856521/",
+        "original": "artifacts/school-photos-attempt-03/originals/seesaw_original.jpg",
+        "originalSha256": "ed20eee282c2ac457217a4ccc2a4f482094ffdbabbe11d71df50edf78907a9fc",
+        "license": "Pixabay Content License",
+        "licenseUrl": "https://pixabay.com/service/license-summary/",
+        "adaptationLicense": "Pixabay Content License",
+        "changes": "A log seesaw with handles. Foreground alpha with rembg ISNet (isnet-general-use) (small stray regions removed); alpha hardened (threshold 140, 1 px erode, 0.6 px blur), original RGB retained; alpha-bound crop, aspect-preserving Lanczos resize to a 912 px maximum subject extent, centered 1024x1024 RGBA export and 4 px white outer outline (tools/adapt_cutout_photo.py), WebP export. No generative editing.",
+        "licenseVerified": true,
+        "licenseVerifiedOn": "2026-12-04",
+        "processing": "rembg + tools/adapt_cutout_photo.py",
+        "whiteOutlinePixels": 4,
+        "sha256": "c0618468580967737131528729ab21cc586a427eef8046928212a35263c16223"
+      }
     }
   },
   {
@@ -541,7 +961,9 @@
       "tr": "Kum havuzu",
       "en": "Sandbox"
     },
-    "images": [],
+    "images": [
+      "assets/images/school/sandbox_real.webp"
+    ],
     "audio": {
       "tr": "assets/audio/tr/school/sandbox_selected.mp3",
       "en": "assets/audio/en/school/sandbox_selected.mp3"
@@ -550,6 +972,25 @@
     "whichAudio": {
       "tr": "assets/audio/tr/school/sandbox_which.mp3",
       "en": "assets/audio/en/school/sandbox_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/school/sandbox_real.webp": {
+        "id": "school.sandbox",
+        "path": "assets/images/school/sandbox_real.webp",
+        "author": "Jonn Leffmann",
+        "source": "https://commons.wikimedia.org/wiki/File:Sandl%C3%A5da_-_Sandbox_-_Sandpit_-_Ystad_-_2025.jpg",
+        "original": "artifacts/school-photos-attempt-13/originals/sandbox_original.jpg",
+        "originalSha256": "9876a0270fda998ef26a3034f269d282926f6f03296b6d7fee251bb5b7e5b818",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "adaptationLicense": "CC BY 4.0",
+        "changes": "A wooden-framed sandbox with sand and a few sand toys. Foreground alpha with rembg ISNet (isnet-general-use) (small stray regions removed, mask closed to its convex outline); alpha hardened (threshold 140, 1 px erode, 0.6 px blur), original RGB retained; alpha-bound crop, aspect-preserving Lanczos resize to a 912 px maximum subject extent, centered 1024x1024 RGBA export and 4 px white outer outline (tools/adapt_cutout_photo.py), WebP export. No generative editing.",
+        "licenseVerified": true,
+        "licenseVerifiedOn": "2026-12-04",
+        "processing": "rembg + tools/adapt_cutout_photo.py",
+        "whiteOutlinePixels": 4,
+        "sha256": "ef66c37484b24a1713a1e7ba76b3e46c3edff67ac191b911f2423f6f99b6fc1d"
+      }
     }
   },
   {
@@ -564,7 +1005,9 @@
       "tr": "Kova ve kürek",
       "en": "Bucket spade"
     },
-    "images": [],
+    "images": [
+      "assets/images/school/bucket_spade_real.webp"
+    ],
     "audio": {
       "tr": "assets/audio/tr/school/bucket_spade_selected.mp3",
       "en": "assets/audio/en/school/bucket_spade_selected.mp3"
@@ -573,6 +1016,25 @@
     "whichAudio": {
       "tr": "assets/audio/tr/school/bucket_spade_which.mp3",
       "en": "assets/audio/en/school/bucket_spade_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/school/bucket_spade_real.webp": {
+        "id": "school.bucket_spade",
+        "path": "assets/images/school/bucket_spade_real.webp",
+        "author": "joanshannon (Pixabay)",
+        "source": "https://pixabay.com/photos/beach-bucket-spade-sand-summer-1520704/",
+        "original": "artifacts/school-photos-attempt-14/originals/bucket_spade_original.jpg",
+        "originalSha256": "eacc12f977700a3d52693fd285f12e7ba92183434e9d621303a085630f7ea105",
+        "license": "Pixabay Content License",
+        "licenseUrl": "https://pixabay.com/service/license-summary/",
+        "adaptationLicense": "Pixabay Content License",
+        "changes": "A blue sand bucket with two spades in it. Foreground alpha with rembg ISNet (isnet-general-use) (largest region kept, enclosed holes filled); alpha hardened (threshold 140, 1 px erode, 0.6 px blur), original RGB retained; alpha-bound crop, aspect-preserving Lanczos resize to a 912 px maximum subject extent, centered 1024x1024 RGBA export and 4 px white outer outline (tools/adapt_cutout_photo.py), WebP export. No generative editing.",
+        "licenseVerified": true,
+        "licenseVerifiedOn": "2026-12-04",
+        "processing": "rembg + tools/adapt_cutout_photo.py",
+        "whiteOutlinePixels": 4,
+        "sha256": "3cb5dbcdb02955b1b87225cc804b6d6e18934beb63f7d6f7c6aa3d1d81017d76"
+      }
     }
   },
   {
@@ -587,7 +1049,9 @@
       "tr": "Oyun hamuru",
       "en": "Play dough"
     },
-    "images": [],
+    "images": [
+      "assets/images/school/play_dough_real.webp"
+    ],
     "audio": {
       "tr": "assets/audio/tr/school/play_dough_selected.mp3",
       "en": "assets/audio/en/school/play_dough_selected.mp3"
@@ -596,6 +1060,25 @@
     "whichAudio": {
       "tr": "assets/audio/tr/school/play_dough_which.mp3",
       "en": "assets/audio/en/school/play_dough_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/school/play_dough_real.webp": {
+        "id": "school.play_dough",
+        "path": "assets/images/school/play_dough_real.webp",
+        "author": "ds_30 (Pixabay)",
+        "source": "https://pixabay.com/photos/plasticine-colour-creativity-4847715/",
+        "original": "artifacts/school-photos-attempt-09/originals/play_dough_original.jpg",
+        "originalSha256": "ac55dbb75d178063e2562a9c93797849881427d9f18cb371901e9b60a68535b9",
+        "license": "Pixabay Content License",
+        "licenseUrl": "https://pixabay.com/service/license-summary/",
+        "adaptationLicense": "Pixabay Content License",
+        "changes": "Coloured modelling clay bars with a modelling tool. Foreground alpha with rembg ISNet (isnet-general-use) (small stray regions removed, enclosed holes filled); alpha hardened (threshold 140, 1 px erode, 0.6 px blur), original RGB retained; alpha-bound crop, aspect-preserving Lanczos resize to a 912 px maximum subject extent, centered 1024x1024 RGBA export and 4 px white outer outline (tools/adapt_cutout_photo.py), WebP export. No generative editing.",
+        "licenseVerified": true,
+        "licenseVerifiedOn": "2026-12-04",
+        "processing": "rembg + tools/adapt_cutout_photo.py",
+        "whiteOutlinePixels": 4,
+        "sha256": "113e249067741335f9e09e61772cec15dd922b31b833d35ed6a89b6c0e8fb656"
+      }
     }
   },
   {
@@ -610,7 +1093,9 @@
       "tr": "Fırça",
       "en": "Paintbrush"
     },
-    "images": [],
+    "images": [
+      "assets/images/school/paintbrush_real.webp"
+    ],
     "audio": {
       "tr": "assets/audio/tr/school/paintbrush_selected.mp3",
       "en": "assets/audio/en/school/paintbrush_selected.mp3"
@@ -619,6 +1104,25 @@
     "whichAudio": {
       "tr": "assets/audio/tr/school/paintbrush_which.mp3",
       "en": "assets/audio/en/school/paintbrush_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/school/paintbrush_real.webp": {
+        "id": "school.paintbrush",
+        "path": "assets/images/school/paintbrush_real.webp",
+        "author": "mistytableau (Pixabay)",
+        "source": "https://pixabay.com/photos/brush-paintbrush-painter-paint-4144493/",
+        "original": "artifacts/school-photos-attempt-03/originals/paintbrush_original.png",
+        "originalSha256": "003b69c8c8275e45bbd271404f88612317311a7a315035d0bac3912cca801030",
+        "license": "Pixabay Content License",
+        "licenseUrl": "https://pixabay.com/service/license-summary/",
+        "adaptationLicense": "Pixabay Content License",
+        "changes": "A flat paintbrush. Cropped to the one object; Existing transparent cutout of the source upload retained (largest region kept); alpha hardened (threshold 140, 1 px erode, 0.6 px blur), original RGB retained; alpha-bound crop, aspect-preserving Lanczos resize to a 912 px maximum subject extent, centered 1024x1024 RGBA export and 4 px white outer outline (tools/adapt_cutout_photo.py), WebP export. No generative editing.",
+        "licenseVerified": true,
+        "licenseVerifiedOn": "2026-12-04",
+        "processing": "tools/adapt_cutout_photo.py",
+        "whiteOutlinePixels": 4,
+        "sha256": "0fd6b5aa39dfc2627bcb892f522301db2be83bb89d589b163a7ce8dffe14111a"
+      }
     }
   },
   {
@@ -633,7 +1137,9 @@
       "tr": "Düdük",
       "en": "Whistle"
     },
-    "images": [],
+    "images": [
+      "assets/images/school/whistle_real.webp"
+    ],
     "audio": {
       "tr": "assets/audio/tr/school/whistle_selected.mp3",
       "en": "assets/audio/en/school/whistle_selected.mp3"
@@ -642,6 +1148,25 @@
     "whichAudio": {
       "tr": "assets/audio/tr/school/whistle_which.mp3",
       "en": "assets/audio/en/school/whistle_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/school/whistle_real.webp": {
+        "id": "school.whistle",
+        "path": "assets/images/school/whistle_real.webp",
+        "author": "makamuki0 (Pixabay)",
+        "source": "https://pixabay.com/photos/whistle-toy-1115360/",
+        "original": "artifacts/school-photos-attempt-06/originals/whistle_original.jpg",
+        "originalSha256": "3552708dcd76298be10b87066c01d77a3f45068e77f1dc861412add8c5e0987f",
+        "license": "Pixabay Content License",
+        "licenseUrl": "https://pixabay.com/service/license-summary/",
+        "adaptationLicense": "Pixabay Content License",
+        "changes": "A pink plastic whistle. Foreground alpha with rembg ISNet (isnet-general-use) (largest region kept, pale cast-shadow pixels removed, enclosed holes filled); alpha hardened (threshold 140, 1 px erode, 0.6 px blur), original RGB retained; alpha-bound crop, aspect-preserving Lanczos resize to a 912 px maximum subject extent, centered 1024x1024 RGBA export and 4 px white outer outline (tools/adapt_cutout_photo.py), WebP export. No generative editing.",
+        "licenseVerified": true,
+        "licenseVerifiedOn": "2026-12-04",
+        "processing": "rembg + tools/adapt_cutout_photo.py",
+        "whiteOutlinePixels": 4,
+        "sha256": "c6d3c74cbae6162c8712768aa073b19e291d14d850c181629734bd1d421304c0"
+      }
     }
   },
   {
@@ -656,7 +1181,9 @@
       "tr": "Suluboya",
       "en": "Watercolor"
     },
-    "images": [],
+    "images": [
+      "assets/images/school/watercolor_real.webp"
+    ],
     "audio": {
       "tr": "assets/audio/tr/school/watercolor_selected.mp3",
       "en": "assets/audio/en/school/watercolor_selected.mp3"
@@ -665,6 +1192,25 @@
     "whichAudio": {
       "tr": "assets/audio/tr/school/watercolor_which.mp3",
       "en": "assets/audio/en/school/watercolor_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/school/watercolor_real.webp": {
+        "id": "school.watercolor",
+        "path": "assets/images/school/watercolor_real.webp",
+        "author": "Stilfehler",
+        "source": "https://commons.wikimedia.org/wiki/File:Tuschkasten.jpg",
+        "original": "artifacts/school-photos-attempt-13/originals/watercolor_original.jpg",
+        "originalSha256": "41fe09e93dcc58713a4628af0f4a3bd4631f8a3986a21bb1ac8b9e62a68e8366",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "adaptationLicense": "CC BY-SA 3.0",
+        "changes": "A watercolour paint box with three brushes. Foreground alpha with rembg ISNet (isnet-general-use) (small stray regions removed, the open transparent lid, cut off by the photo frame, removed from the mask, enclosed holes filled); alpha hardened (threshold 140, 1 px erode, 0.6 px blur), original RGB retained; alpha-bound crop, aspect-preserving Lanczos resize to a 912 px maximum subject extent, centered 1024x1024 RGBA export and 4 px white outer outline (tools/adapt_cutout_photo.py), WebP export. No generative editing.",
+        "licenseVerified": true,
+        "licenseVerifiedOn": "2026-12-04",
+        "processing": "rembg + tools/adapt_cutout_photo.py",
+        "whiteOutlinePixels": 4,
+        "sha256": "c12c5d95bc2528279fc44b5d16682f0b01f918e1ae5a684b0163a6020120d590"
+      }
     }
   },
   {
@@ -679,7 +1225,9 @@
       "tr": "Tebeşir",
       "en": "Chalk"
     },
-    "images": [],
+    "images": [
+      "assets/images/school/chalk_real.webp"
+    ],
     "audio": {
       "tr": "assets/audio/tr/school/chalk_selected.mp3",
       "en": "assets/audio/en/school/chalk_selected.mp3"
@@ -688,6 +1236,25 @@
     "whichAudio": {
       "tr": "assets/audio/tr/school/chalk_which.mp3",
       "en": "assets/audio/en/school/chalk_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/school/chalk_real.webp": {
+        "id": "school.chalk",
+        "path": "assets/images/school/chalk_real.webp",
+        "author": "Efraimstochter (Pixabay)",
+        "source": "https://pixabay.com/photos/street-chalk-chalk-multicoloured-73583/",
+        "original": "artifacts/school-photos-attempt-17/originals/chalk_original.jpg",
+        "originalSha256": "dc05eb9675297bcbf6997fbf55fe890292b560776afc92cb826220be0fdc13e7",
+        "license": "Pixabay Content License",
+        "licenseUrl": "https://pixabay.com/service/license-summary/",
+        "adaptationLicense": "Pixabay Content License",
+        "changes": "A pile of coloured chalk sticks. Cropped to the one object; Foreground alpha with rembg ISNet (isnet-general-use) (small stray regions removed, a cast shadow next to one stick removed from the mask, enclosed holes filled); alpha hardened (threshold 140, 1 px erode, 0.6 px blur), original RGB retained; alpha-bound crop, aspect-preserving Lanczos resize to a 912 px maximum subject extent, centered 1024x1024 RGBA export and 4 px white outer outline (tools/adapt_cutout_photo.py), WebP export. No generative editing.",
+        "licenseVerified": true,
+        "licenseVerifiedOn": "2026-12-04",
+        "processing": "rembg + tools/adapt_cutout_photo.py",
+        "whiteOutlinePixels": 4,
+        "sha256": "c27386066d0a7fff013d52f266ec1d7a6e051ecadf6acab0183df90dd05c47c7"
+      }
     }
   },
   {
@@ -702,7 +1269,9 @@
       "tr": "Kalemlik",
       "en": "Pencil case"
     },
-    "images": [],
+    "images": [
+      "assets/images/school/pencil_case_real.webp"
+    ],
     "audio": {
       "tr": "assets/audio/tr/school/pencil_case_selected.mp3",
       "en": "assets/audio/en/school/pencil_case_selected.mp3"
@@ -711,6 +1280,25 @@
     "whichAudio": {
       "tr": "assets/audio/tr/school/pencil_case_which.mp3",
       "en": "assets/audio/en/school/pencil_case_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/school/pencil_case_real.webp": {
+        "id": "school.pencil_case",
+        "path": "assets/images/school/pencil_case_real.webp",
+        "author": "National Assembly for Wales from Wales",
+        "source": "https://commons.wikimedia.org/wiki/File:Pencil_case_(9416141198).jpg",
+        "original": "artifacts/school-photos-attempt-07/originals/pencil_case_original.jpg",
+        "originalSha256": "41f425264622790b03c35d4bac46d26c89f835831d871bbd4e83571868797566",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "adaptationLicense": "CC BY 2.0",
+        "changes": "A zipped polka-dot pencil case. Foreground alpha with rembg ISNet (isnet-general-use) (largest region kept, enclosed holes filled); alpha hardened (threshold 140, 1 px erode, 0.6 px blur), original RGB retained; alpha-bound crop, aspect-preserving Lanczos resize to a 912 px maximum subject extent, centered 1024x1024 RGBA export and 4 px white outer outline (tools/adapt_cutout_photo.py), WebP export. No generative editing.",
+        "licenseVerified": true,
+        "licenseVerifiedOn": "2026-12-04",
+        "processing": "rembg + tools/adapt_cutout_photo.py",
+        "whiteOutlinePixels": 4,
+        "sha256": "57f2091d207e5a710408df7bc31ea93daa554a3efd1a6dc3b8a88be4d321582b"
+      }
     }
   },
   {
@@ -725,7 +1313,9 @@
       "tr": "Dünya küresi",
       "en": "Globe"
     },
-    "images": [],
+    "images": [
+      "assets/images/school/globe_real.webp"
+    ],
     "audio": {
       "tr": "assets/audio/tr/school/globe_selected.mp3",
       "en": "assets/audio/en/school/globe_selected.mp3"
@@ -734,6 +1324,25 @@
     "whichAudio": {
       "tr": "assets/audio/tr/school/globe_which.mp3",
       "en": "assets/audio/en/school/globe_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/school/globe_real.webp": {
+        "id": "school.globe",
+        "path": "assets/images/school/globe_real.webp",
+        "author": "MiM326 (Pixabay)",
+        "source": "https://pixabay.com/photos/globus-earth-world-map-geography-2534766/",
+        "original": "artifacts/school-photos-attempt-03/originals/globe_original.png",
+        "originalSha256": "9562f1518684a7282b72d0d49649e8c5398a48d07f183ba1661b2e7ca49ebfb4",
+        "license": "Pixabay Content License",
+        "licenseUrl": "https://pixabay.com/service/license-summary/",
+        "adaptationLicense": "Pixabay Content License",
+        "changes": "A world globe on a stand. Existing transparent cutout of the source upload retained (largest region kept); alpha hardened (threshold 140, 1 px erode, 0.6 px blur), original RGB retained; alpha-bound crop, aspect-preserving Lanczos resize to a 912 px maximum subject extent, centered 1024x1024 RGBA export and 4 px white outer outline (tools/adapt_cutout_photo.py), WebP export. No generative editing.",
+        "licenseVerified": true,
+        "licenseVerifiedOn": "2026-12-04",
+        "processing": "tools/adapt_cutout_photo.py",
+        "whiteOutlinePixels": 4,
+        "sha256": "5805e6e0c2d4aeea698f90ae2a705da5cc2999372f0d7f8f516675941701bc3c"
+      }
     }
   },
   {
@@ -748,7 +1357,9 @@
       "tr": "Okul sırası",
       "en": "School desk"
     },
-    "images": [],
+    "images": [
+      "assets/images/school/school_desk_real.webp"
+    ],
     "audio": {
       "tr": "assets/audio/tr/school/school_desk_selected.mp3",
       "en": "assets/audio/en/school/school_desk_selected.mp3"
@@ -757,6 +1368,25 @@
     "whichAudio": {
       "tr": "assets/audio/tr/school/school_desk_which.mp3",
       "en": "assets/audio/en/school/school_desk_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/school/school_desk_real.webp": {
+        "id": "school.school_desk",
+        "path": "assets/images/school/school_desk_real.webp",
+        "author": "garten-gg (Pixabay)",
+        "source": "https://pixabay.com/photos/school-school-desk-isolated-old-3413038/",
+        "original": "artifacts/school-photos-attempt-03/originals/school_desk_original.png",
+        "originalSha256": "9802b92f825b16a2abdfb552c8691d8594d187d608518f9310437fc8332d02e6",
+        "license": "Pixabay Content License",
+        "licenseUrl": "https://pixabay.com/service/license-summary/",
+        "adaptationLicense": "Pixabay Content License",
+        "changes": "An old wooden school desk with its seat. Existing transparent cutout of the source upload retained (largest region kept); alpha hardened (threshold 140, 1 px erode, 0.6 px blur), original RGB retained; alpha-bound crop, aspect-preserving Lanczos resize to a 912 px maximum subject extent, centered 1024x1024 RGBA export and 4 px white outer outline (tools/adapt_cutout_photo.py), WebP export. No generative editing.",
+        "licenseVerified": true,
+        "licenseVerifiedOn": "2026-12-04",
+        "processing": "tools/adapt_cutout_photo.py",
+        "whiteOutlinePixels": 4,
+        "sha256": "1268d62c6589dfbaf6f0517f2e2b4c133ce7ba8cff0bd378b2f22d754fbc0557"
+      }
     }
   },
   {
@@ -771,7 +1401,9 @@
       "tr": "Zil",
       "en": "School bell"
     },
-    "images": [],
+    "images": [
+      "assets/images/school/school_bell_real.webp"
+    ],
     "audio": {
       "tr": "assets/audio/tr/school/school_bell_selected.mp3",
       "en": "assets/audio/en/school/school_bell_selected.mp3"
@@ -780,6 +1412,25 @@
     "whichAudio": {
       "tr": "assets/audio/tr/school/school_bell_which.mp3",
       "en": "assets/audio/en/school/school_bell_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/school/school_bell_real.webp": {
+        "id": "school.school_bell",
+        "path": "assets/images/school/school_bell_real.webp",
+        "author": "Lari33 (Pixabay)",
+        "source": "https://pixabay.com/photos/bells-ringing-time-call-ring-8300486/",
+        "original": "artifacts/school-photos-attempt-11/originals/school_bell_original.jpg",
+        "originalSha256": "de1667caa5736d80abc703f44b733da3236adbf313964c063b6f720d53fbb507",
+        "license": "Pixabay Content License",
+        "licenseUrl": "https://pixabay.com/service/license-summary/",
+        "adaptationLicense": "Pixabay Content License",
+        "changes": "A brass hand bell with a strap handle. Foreground alpha with rembg ISNet (isnet-general-use) (largest region kept); alpha hardened (threshold 140, 1 px erode, 0.6 px blur), original RGB retained; alpha-bound crop, aspect-preserving Lanczos resize to a 912 px maximum subject extent, centered 1024x1024 RGBA export and 4 px white outer outline (tools/adapt_cutout_photo.py), WebP export. No generative editing.",
+        "licenseVerified": true,
+        "licenseVerifiedOn": "2026-12-04",
+        "processing": "rembg + tools/adapt_cutout_photo.py",
+        "whiteOutlinePixels": 4,
+        "sha256": "f259029a9311c76f65d999e6fa353c280382872211bfcd3eee03a210318f4d2c"
+      }
     }
   },
   {
@@ -794,7 +1445,9 @@
       "tr": "Bilgisayar",
       "en": "Computer"
     },
-    "images": [],
+    "images": [
+      "assets/images/school/computer_real.webp"
+    ],
     "audio": {
       "tr": "assets/audio/tr/school/computer_selected.mp3",
       "en": "assets/audio/en/school/computer_selected.mp3"
@@ -803,6 +1456,25 @@
     "whichAudio": {
       "tr": "assets/audio/tr/school/computer_which.mp3",
       "en": "assets/audio/en/school/computer_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/school/computer_real.webp": {
+        "id": "school.computer",
+        "path": "assets/images/school/computer_real.webp",
+        "author": "kirill_makes_pics (Pixabay)",
+        "source": "https://pixabay.com/photos/computer-laptop-blank-empty-screen-3036166/",
+        "original": "artifacts/school-photos-attempt-03/originals/computer_original.jpg",
+        "originalSha256": "b9083874a9963827921424217a97e45f0352dc64a06c8e4d4ae5836e6f8ac6b5",
+        "license": "Pixabay Content License",
+        "licenseUrl": "https://pixabay.com/service/license-summary/",
+        "adaptationLicense": "Pixabay Content License",
+        "changes": "An open laptop computer. Foreground alpha with rembg ISNet (isnet-general-use) (largest region kept, enclosed holes filled); alpha hardened (threshold 140, 1 px erode, 0.6 px blur), original RGB retained; alpha-bound crop, aspect-preserving Lanczos resize to a 912 px maximum subject extent, centered 1024x1024 RGBA export and 4 px white outer outline (tools/adapt_cutout_photo.py), WebP export. No generative editing.",
+        "licenseVerified": true,
+        "licenseVerifiedOn": "2026-12-04",
+        "processing": "rembg + tools/adapt_cutout_photo.py",
+        "whiteOutlinePixels": 4,
+        "sha256": "8dc8f84e73142cfc502cb96244cfa338f0f1b07c06dda80c612311349a61afb6"
+      }
     }
   },
   {
@@ -817,7 +1489,9 @@
       "tr": "Tırmanma duvarı",
       "en": "Climbing frame"
     },
-    "images": [],
+    "images": [
+      "assets/images/school/climbing_frame_real.webp"
+    ],
     "audio": {
       "tr": "assets/audio/tr/school/climbing_frame_selected.mp3",
       "en": "assets/audio/en/school/climbing_frame_selected.mp3"
@@ -826,6 +1500,25 @@
     "whichAudio": {
       "tr": "assets/audio/tr/school/climbing_frame_which.mp3",
       "en": "assets/audio/en/school/climbing_frame_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/school/climbing_frame_real.webp": {
+        "id": "school.climbing_frame",
+        "path": "assets/images/school/climbing_frame_real.webp",
+        "author": "Irina_kukuts (Pixabay)",
+        "source": "https://pixabay.com/photos/playground-outdoors-travel-3269251/",
+        "original": "artifacts/school-photos-attempt-21/originals/climbing_frame_original.jpg",
+        "originalSha256": "9f5b2786ea4ecd78c6c4f32421c7b7659a798c31e8b00a1f99ff860e05cc7d2e",
+        "license": "Pixabay Content License",
+        "licenseUrl": "https://pixabay.com/service/license-summary/",
+        "adaptationLicense": "Pixabay Content License",
+        "changes": "A free-standing playground climbing wall with climbing holds. Foreground alpha with rembg ISNet (isnet-general-use) (largest region kept, the playground behind the climbing wall (seen between its legs) and the attached swing beam removed from the mask); alpha hardened (threshold 140, 1 px erode, 0.6 px blur), original RGB retained; alpha-bound crop, aspect-preserving Lanczos resize to a 912 px maximum subject extent, centered 1024x1024 RGBA export and 4 px white outer outline (tools/adapt_cutout_photo.py), WebP export. No generative editing.",
+        "licenseVerified": true,
+        "licenseVerifiedOn": "2026-12-04",
+        "processing": "rembg + tools/adapt_cutout_photo.py",
+        "whiteOutlinePixels": 4,
+        "sha256": "85ed83ff43e83eaaca64e9363f85063e578589b84e9ee04908b444175edd43c5"
+      }
     }
   },
   {
@@ -840,7 +1533,9 @@
       "tr": "Topaç",
       "en": "Spinning top"
     },
-    "images": [],
+    "images": [
+      "assets/images/school/spinning_top_real.webp"
+    ],
     "audio": {
       "tr": "assets/audio/tr/school/spinning_top_selected.mp3",
       "en": "assets/audio/en/school/spinning_top_selected.mp3"
@@ -849,6 +1544,25 @@
     "whichAudio": {
       "tr": "assets/audio/tr/school/spinning_top_which.mp3",
       "en": "assets/audio/en/school/spinning_top_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/school/spinning_top_real.webp": {
+        "id": "school.spinning_top",
+        "path": "assets/images/school/spinning_top_real.webp",
+        "author": "avantrend (Pixabay)",
+        "source": "https://pixabay.com/photos/top-move-rotate-multicoloured-429453/",
+        "original": "artifacts/school-photos-attempt-03/originals/spinning_top_original.jpg",
+        "originalSha256": "3fb961e551ea74ae6f05e303a1c685bb54f496f584b9d527902457718b6a6b2f",
+        "license": "Pixabay Content License",
+        "licenseUrl": "https://pixabay.com/service/license-summary/",
+        "adaptationLicense": "Pixabay Content License",
+        "changes": "A striped spinning top. Foreground alpha with rembg ISNet (isnet-general-use) (largest region kept); alpha hardened (threshold 140, 1 px erode, 0.6 px blur), original RGB retained; alpha-bound crop, aspect-preserving Lanczos resize to a 912 px maximum subject extent, centered 1024x1024 RGBA export and 4 px white outer outline (tools/adapt_cutout_photo.py), WebP export. No generative editing.",
+        "licenseVerified": true,
+        "licenseVerifiedOn": "2026-12-04",
+        "processing": "rembg + tools/adapt_cutout_photo.py",
+        "whiteOutlinePixels": 4,
+        "sha256": "9953f9fad1e4d1775eb20891fcf30cf98c688b82acba2d496c95a3d08057dc8d"
+      }
     }
   },
   {
@@ -863,7 +1577,9 @@
       "tr": "Yoyo",
       "en": "Yoyo"
     },
-    "images": [],
+    "images": [
+      "assets/images/school/yoyo_real.webp"
+    ],
     "audio": {
       "tr": "assets/audio/tr/school/yoyo_selected.mp3",
       "en": "assets/audio/en/school/yoyo_selected.mp3"
@@ -872,6 +1588,25 @@
     "whichAudio": {
       "tr": "assets/audio/tr/school/yoyo_which.mp3",
       "en": "assets/audio/en/school/yoyo_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/school/yoyo_real.webp": {
+        "id": "school.yoyo",
+        "path": "assets/images/school/yoyo_real.webp",
+        "author": "luginbuhlta (Pixabay)",
+        "source": "https://pixabay.com/photos/yo-yo-toy-colorful-splash-2179905/",
+        "original": "artifacts/school-photos-attempt-03/originals/yoyo_original.jpg",
+        "originalSha256": "8f6c9115aa00d2fdf8eb66563693047f2d6c7d60cbcef92766fec1be4e567e86",
+        "license": "Pixabay Content License",
+        "licenseUrl": "https://pixabay.com/service/license-summary/",
+        "adaptationLicense": "Pixabay Content License",
+        "changes": "A striped yo-yo with its string. Foreground alpha with rembg ISNet (isnet-general-use) (small stray regions removed); alpha hardened (threshold 140, 1 px erode, 0.6 px blur), original RGB retained; alpha-bound crop, aspect-preserving Lanczos resize to a 912 px maximum subject extent, centered 1024x1024 RGBA export and 4 px white outer outline (tools/adapt_cutout_photo.py), WebP export. No generative editing.",
+        "licenseVerified": true,
+        "licenseVerifiedOn": "2026-12-04",
+        "processing": "rembg + tools/adapt_cutout_photo.py",
+        "whiteOutlinePixels": 4,
+        "sha256": "d67904cd1027af313e6bf7fd49eee94aa6f91b6f8aae0ad8434fe49a51871cee"
+      }
     }
   },
   {
@@ -886,7 +1621,9 @@
       "tr": "Misket",
       "en": "Marbles"
     },
-    "images": [],
+    "images": [
+      "assets/images/school/marbles_real.webp"
+    ],
     "audio": {
       "tr": "assets/audio/tr/school/marbles_selected.mp3",
       "en": "assets/audio/en/school/marbles_selected.mp3"
@@ -895,6 +1632,25 @@
     "whichAudio": {
       "tr": "assets/audio/tr/school/marbles_which.mp3",
       "en": "assets/audio/en/school/marbles_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/school/marbles_real.webp": {
+        "id": "school.marbles",
+        "path": "assets/images/school/marbles_real.webp",
+        "author": "InspiredImages (Pixabay)",
+        "source": "https://pixabay.com/photos/blue-glass-marbles-kids-games-199261/",
+        "original": "artifacts/school-photos-attempt-03/originals/marbles_original.jpg",
+        "originalSha256": "7ef4d31bc47c2727cc1393e8f964a49ce015325e827269e6147fa7b87bbc784b",
+        "license": "Pixabay Content License",
+        "licenseUrl": "https://pixabay.com/service/license-summary/",
+        "adaptationLicense": "Pixabay Content License",
+        "changes": "Five glass marbles. Foreground alpha with rembg ISNet (isnet-general-use) (small stray regions removed, enclosed holes filled); alpha hardened (threshold 140, 1 px erode, 0.6 px blur), original RGB retained; alpha-bound crop, aspect-preserving Lanczos resize to a 912 px maximum subject extent, centered 1024x1024 RGBA export and 4 px white outer outline (tools/adapt_cutout_photo.py), WebP export. No generative editing.",
+        "licenseVerified": true,
+        "licenseVerifiedOn": "2026-12-04",
+        "processing": "rembg + tools/adapt_cutout_photo.py",
+        "whiteOutlinePixels": 4,
+        "sha256": "02aa14fa1870efd9bffdddf320f01f53267f79ca316dadc325fe87fc14fc89a9"
+      }
     }
   },
   {
@@ -909,7 +1665,9 @@
       "tr": "Robot",
       "en": "Toy robot"
     },
-    "images": [],
+    "images": [
+      "assets/images/school/toy_robot_real.webp"
+    ],
     "audio": {
       "tr": "assets/audio/tr/school/toy_robot_selected.mp3",
       "en": "assets/audio/en/school/toy_robot_selected.mp3"
@@ -918,6 +1676,25 @@
     "whichAudio": {
       "tr": "assets/audio/tr/school/toy_robot_which.mp3",
       "en": "assets/audio/en/school/toy_robot_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/school/toy_robot_real.webp": {
+        "id": "school.toy_robot",
+        "path": "assets/images/school/toy_robot_real.webp",
+        "author": "kostkarubika005 (Pixabay)",
+        "source": "https://pixabay.com/photos/robot-toy-electronic-machine-5443208/",
+        "original": "artifacts/school-photos-attempt-11/originals/toy_robot_original.jpg",
+        "originalSha256": "db78782a3b638627bc9c3f377eb61a75cd7745a02202124e1b08b59c873d8aae",
+        "license": "Pixabay Content License",
+        "licenseUrl": "https://pixabay.com/service/license-summary/",
+        "adaptationLicense": "Pixabay Content License",
+        "changes": "A white and blue toy robot. Printed lettering and maker marks removed by OpenCV Telea inpainting (non-generative); Foreground alpha with rembg ISNet (isnet-general-use) (largest region kept, enclosed holes filled); alpha hardened (threshold 140, 1 px erode, 0.6 px blur), original RGB retained; alpha-bound crop, aspect-preserving Lanczos resize to a 912 px maximum subject extent, centered 1024x1024 RGBA export and 4 px white outer outline (tools/adapt_cutout_photo.py), WebP export. No generative editing.",
+        "licenseVerified": true,
+        "licenseVerifiedOn": "2026-12-04",
+        "processing": "rembg + tools/adapt_cutout_photo.py",
+        "whiteOutlinePixels": 4,
+        "sha256": "a1701afd670b10130e7224c0b696e5433cb56ce5b8f4c01294736534df43ad3f"
+      }
     }
   },
   {
@@ -932,7 +1709,9 @@
       "tr": "Domino",
       "en": "Dominoes"
     },
-    "images": [],
+    "images": [
+      "assets/images/school/dominoes_real.webp"
+    ],
     "audio": {
       "tr": "assets/audio/tr/school/dominoes_selected.mp3",
       "en": "assets/audio/en/school/dominoes_selected.mp3"
@@ -941,6 +1720,25 @@
     "whichAudio": {
       "tr": "assets/audio/tr/school/dominoes_which.mp3",
       "en": "assets/audio/en/school/dominoes_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/school/dominoes_real.webp": {
+        "id": "school.dominoes",
+        "path": "assets/images/school/dominoes_real.webp",
+        "author": "WOKANDAPIX (Pixabay)",
+        "source": "https://pixabay.com/photos/dominoes-game-domino-strategy-1615744/",
+        "original": "artifacts/school-photos-attempt-03/originals/dominoes_original.jpg",
+        "originalSha256": "8caa25b6346178bfee011b95189b324848a438dd6f2cb26c4f0226738b7d34f3",
+        "license": "Pixabay Content License",
+        "licenseUrl": "https://pixabay.com/service/license-summary/",
+        "adaptationLicense": "Pixabay Content License",
+        "changes": "Three domino tiles. Foreground alpha with rembg ISNet (isnet-general-use) (small stray regions removed, enclosed holes filled); alpha hardened (threshold 140, 1 px erode, 0.6 px blur), original RGB retained; alpha-bound crop, aspect-preserving Lanczos resize to a 912 px maximum subject extent, centered 1024x1024 RGBA export and 4 px white outer outline (tools/adapt_cutout_photo.py), WebP export. No generative editing.",
+        "licenseVerified": true,
+        "licenseVerifiedOn": "2026-12-04",
+        "processing": "rembg + tools/adapt_cutout_photo.py",
+        "whiteOutlinePixels": 4,
+        "sha256": "d9036b0e0d0d2b721cbb9aeb09148548cf32164b00806840e391cf6ccef82da8"
+      }
     }
   },
   {

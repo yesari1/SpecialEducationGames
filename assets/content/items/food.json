@@ -55,12 +55,33 @@
       "tr": "Süt",
       "en": "Milk"
     },
-    "images": [],
+    "images": [
+      "assets/images/food/milk_real.webp"
+    ],
     "audio": {
       "tr": "assets/audio/tr/food/milk_selected.mp3",
       "en": "assets/audio/en/food/milk_selected.mp3"
     },
-    "sfx": null
+    "sfx": null,
+    "imageProvenance": {
+      "assets/images/food/milk_real.webp": {
+        "id": "food.milk",
+        "path": "assets/images/food/milk_real.webp",
+        "author": "Bambo (Pixabay)",
+        "source": "https://pixabay.com/photos/milk-glass-drink-fresh-beverage-435295/",
+        "original": "artifacts/drink-photos-attempt-09/originals/milk_original.png",
+        "originalSha256": "b9f797a5484478c52ef3c6ca418e2c60051a09467d30bf2ca9558731995187f9",
+        "license": "Pixabay Content License",
+        "licenseUrl": "https://pixabay.com/service/license-summary/",
+        "adaptationLicense": "Pixabay Content License",
+        "changes": "A glass of milk. Existing transparent cutout of the source upload retained (largest region kept, enclosed holes filled); alpha hardened (threshold 140, 1 px erode, 0.6 px blur), original RGB retained; alpha-bound crop, aspect-preserving Lanczos resize to a 912 px maximum subject extent, centered 1024x1024 RGBA export and 4 px white outer outline (tools/adapt_cutout_photo.py), WebP export. No generative editing.",
+        "licenseVerified": true,
+        "licenseVerifiedOn": "2026-12-04",
+        "processing": "tools/adapt_cutout_photo.py",
+        "whiteOutlinePixels": 4,
+        "sha256": "36b887376b57ba0b77386ec6092a0c8f1e2c8638c26994bfeccb5e67739b6751"
+      }
+    }
   },
   {
     "id": "food.water",
@@ -74,12 +95,33 @@
       "tr": "Su",
       "en": "Water"
     },
-    "images": [],
+    "images": [
+      "assets/images/food/water_real.webp"
+    ],
     "audio": {
       "tr": "assets/audio/tr/food/water_selected.mp3",
       "en": "assets/audio/en/food/water_selected.mp3"
     },
-    "sfx": null
+    "sfx": null,
+    "imageProvenance": {
+      "assets/images/food/water_real.webp": {
+        "id": "food.water",
+        "path": "assets/images/food/water_real.webp",
+        "author": "boristrost (Pixabay)",
+        "source": "https://pixabay.com/photos/water-glass-drops-drink-clear-1585192/",
+        "original": "artifacts/drink-photos-attempt-10/originals/water_original.jpg",
+        "originalSha256": "38bea5a29af5b9c91184b37d1d40292a71cde6b2c3f283888dc7b9ea766d99fa",
+        "license": "Pixabay Content License",
+        "licenseUrl": "https://pixabay.com/service/license-summary/",
+        "adaptationLicense": "Pixabay Content License",
+        "changes": "A glass of water. Foreground alpha with rembg ISNet (isnet-general-use) (largest region kept, mask closed to its convex outline); alpha hardened (threshold 140, 1 px erode, 0.6 px blur), original RGB retained; alpha-bound crop, aspect-preserving Lanczos resize to a 912 px maximum subject extent, centered 1024x1024 RGBA export and 4 px white outer outline (tools/adapt_cutout_photo.py), WebP export. No generative editing.",
+        "licenseVerified": true,
+        "licenseVerifiedOn": "2026-12-04",
+        "processing": "rembg + tools/adapt_cutout_photo.py",
+        "whiteOutlinePixels": 4,
+        "sha256": "c00553d59232156ab6cc30db218e161ed420cd8765b57e841198f506f7cfd434"
+      }
+    }
   },
   {
     "id": "food.egg",
@@ -200,12 +242,33 @@
       "tr": "Meyve suyu",
       "en": "Juice"
     },
-    "images": [],
+    "images": [
+      "assets/images/food/juice_real.webp"
+    ],
     "audio": {
       "tr": "assets/audio/tr/food/juice_selected.mp3",
       "en": "assets/audio/en/food/juice_selected.mp3"
     },
-    "sfx": null
+    "sfx": null,
+    "imageProvenance": {
+      "assets/images/food/juice_real.webp": {
+        "id": "food.juice",
+        "path": "assets/images/food/juice_real.webp",
+        "author": "18447160 (Pixabay)",
+        "source": "https://pixabay.com/photos/oranges-orange-juice-fruit-5655291/",
+        "original": "artifacts/drink-photos-attempt-05/originals/juice_original.jpg",
+        "originalSha256": "799b0cb5f277859fd54107680304141a172ac477a99a3242f431e4938606fa30",
+        "license": "Pixabay Content License",
+        "licenseUrl": "https://pixabay.com/service/license-summary/",
+        "adaptationLicense": "Pixabay Content License",
+        "changes": "A glass of orange juice with an orange and an orange wedge. Foreground alpha with rembg ISNet (isnet-general-use) (small stray regions removed, enclosed holes filled); alpha hardened (threshold 140, 1 px erode, 0.6 px blur), original RGB retained; alpha-bound crop, aspect-preserving Lanczos resize to a 912 px maximum subject extent, centered 1024x1024 RGBA export and 4 px white outer outline (tools/adapt_cutout_photo.py), WebP export. No generative editing.",
+        "licenseVerified": true,
+        "licenseVerifiedOn": "2026-12-04",
+        "processing": "rembg + tools/adapt_cutout_photo.py",
+        "whiteOutlinePixels": 4,
+        "sha256": "fc60f2feac37730805b2f49d3191653cd6321f85ec17041e12614bf8027237f4"
+      }
+    }
   },
   {
     "id": "food.cake",
@@ -650,12 +713,33 @@
       "tr": "Köfte",
       "en": "Meatball"
     },
-    "images": [],
+    "images": [
+      "assets/images/food/meatball_real.webp"
+    ],
     "audio": {
       "tr": "assets/audio/tr/food/meatball_selected.mp3",
       "en": "assets/audio/en/food/meatball_selected.mp3"
     },
-    "sfx": null
+    "sfx": null,
+    "imageProvenance": {
+      "assets/images/food/meatball_real.webp": {
+        "id": "food.meatball",
+        "path": "assets/images/food/meatball_real.webp",
+        "author": "hansbenn (Pixabay)",
+        "source": "https://pixabay.com/photos/meatballs-boulettes-meat-cake-food-1351068/",
+        "original": "artifacts/drink-photos-attempt-06/originals/meatball_original.jpg",
+        "originalSha256": "5a82f8f508007b501e81ed0d43e8eabdac9d536aaaae5631056dc6021304e005",
+        "license": "Pixabay Content License",
+        "licenseUrl": "https://pixabay.com/service/license-summary/",
+        "adaptationLicense": "Pixabay Content License",
+        "changes": "Grilled meatballs (kofte). Foreground alpha with rembg ISNet (isnet-general-use) (largest region kept, enclosed holes filled); alpha hardened (threshold 140, 1 px erode, 0.6 px blur), original RGB retained; alpha-bound crop, aspect-preserving Lanczos resize to a 912 px maximum subject extent, centered 1024x1024 RGBA export and 4 px white outer outline (tools/adapt_cutout_photo.py), WebP export. No generative editing.",
+        "licenseVerified": true,
+        "licenseVerifiedOn": "2026-12-04",
+        "processing": "rembg + tools/adapt_cutout_photo.py",
+        "whiteOutlinePixels": 4,
+        "sha256": "eae046120adb426492f5df8ef7d1165ab05a67a4275cf5d58e456a95d53eafc9"
+      }
+    }
   },
   {
     "id": "food.salad",
@@ -670,12 +754,33 @@
       "tr": "Salata",
       "en": "Salad"
     },
-    "images": [],
+    "images": [
+      "assets/images/food/salad_real.webp"
+    ],
     "audio": {
       "tr": "assets/audio/tr/food/salad_selected.mp3",
       "en": "assets/audio/en/food/salad_selected.mp3"
     },
-    "sfx": null
+    "sfx": null,
+    "imageProvenance": {
+      "assets/images/food/salad_real.webp": {
+        "id": "food.salad",
+        "path": "assets/images/food/salad_real.webp",
+        "author": "kechn (Pixabay)",
+        "source": "https://pixabay.com/photos/salad-food-lunch-plate-587673/",
+        "original": "artifacts/drink-photos-attempt-06/originals/salad_original.jpg",
+        "originalSha256": "4ee8f623c928e3565e894938dafa4b380585d317813bced7c9f4d54cd13c2c2b",
+        "license": "Pixabay Content License",
+        "licenseUrl": "https://pixabay.com/service/license-summary/",
+        "adaptationLicense": "Pixabay Content License",
+        "changes": "A green salad with tomatoes and lemon. Foreground alpha with rembg ISNet (isnet-general-use) (largest region kept, enclosed holes filled); alpha hardened (threshold 140, 1 px erode, 0.6 px blur), original RGB retained; alpha-bound crop, aspect-preserving Lanczos resize to a 912 px maximum subject extent, centered 1024x1024 RGBA export and 4 px white outer outline (tools/adapt_cutout_photo.py), WebP export. No generative editing.",
+        "licenseVerified": true,
+        "licenseVerifiedOn": "2026-12-04",
+        "processing": "rembg + tools/adapt_cutout_photo.py",
+        "whiteOutlinePixels": 4,
+        "sha256": "acd84c911ef6b0937a9e1ea280bf0bbdfa12f62e17f0d019c71777496feae7ef"
+      }
+    }
   },
   {
     "id": "food.french_fries",
@@ -709,12 +814,33 @@
       "tr": "Çikolata",
       "en": "Chocolate"
     },
-    "images": [],
+    "images": [
+      "assets/images/food/chocolate_real.webp"
+    ],
     "audio": {
       "tr": "assets/audio/tr/food/chocolate_selected.mp3",
       "en": "assets/audio/en/food/chocolate_selected.mp3"
     },
-    "sfx": null
+    "sfx": null,
+    "imageProvenance": {
+      "assets/images/food/chocolate_real.webp": {
+        "id": "food.chocolate",
+        "path": "assets/images/food/chocolate_real.webp",
+        "author": "webandi (Pixabay)",
+        "source": "https://pixabay.com/photos/chocolate-sweets-sweet-yummy-cocoa-1023317/",
+        "original": "artifacts/drink-photos-attempt-06/originals/chocolate_original.jpg",
+        "originalSha256": "0796f9e2033897e0a428892c2e88d37b5c1a20c0717dad8e02af0d674d3b462a",
+        "license": "Pixabay Content License",
+        "licenseUrl": "https://pixabay.com/service/license-summary/",
+        "adaptationLicense": "Pixabay Content License",
+        "changes": "A milk chocolate bar. Foreground alpha with rembg ISNet (isnet-general-use) (largest region kept, pale cast-shadow pixels removed, enclosed holes filled); alpha hardened (threshold 140, 1 px erode, 0.6 px blur), original RGB retained; alpha-bound crop, aspect-preserving Lanczos resize to a 912 px maximum subject extent, centered 1024x1024 RGBA export and 4 px white outer outline (tools/adapt_cutout_photo.py), WebP export. No generative editing.",
+        "licenseVerified": true,
+        "licenseVerifiedOn": "2026-12-04",
+        "processing": "rembg + tools/adapt_cutout_photo.py",
+        "whiteOutlinePixels": 4,
+        "sha256": "f12ad086a4b1c3e1850b2dcce837831f6b8197cc3b9d6c2f6f521b39adc5d10a"
+      }
+    }
   },
   {
     "id": "food.birthday_cake",
@@ -748,12 +874,33 @@
       "tr": "Ayran",
       "en": "Ayran"
     },
-    "images": [],
+    "images": [
+      "assets/images/food/ayran_real.webp"
+    ],
     "audio": {
       "tr": "assets/audio/tr/food/ayran_selected.mp3",
       "en": "assets/audio/en/food/ayran_selected.mp3"
     },
-    "sfx": null
+    "sfx": null,
+    "imageProvenance": {
+      "assets/images/food/ayran_real.webp": {
+        "id": "food.ayran",
+        "path": "assets/images/food/ayran_real.webp",
+        "author": "Manfred&Barbara Aulbach",
+        "source": "https://commons.wikimedia.org/wiki/File:Selbst_gemachter_Ayran_im_original-t%C3%BCrkischen_Glas.jpg",
+        "original": "artifacts/drink-photos-attempt-02/originals/ayran_original.jpg",
+        "originalSha256": "4238ad2c512c21e0dc5d0c23a2ae35e5dbd03a5be43f851c48ea60c9d7a55cac",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "adaptationLicense": "CC BY-SA 3.0",
+        "changes": "A glass of homemade ayran in a traditional Turkish glass. Foreground alpha with rembg ISNet (isnet-general-use) (largest region kept, enclosed holes filled); alpha hardened (threshold 140, 1 px erode, 0.6 px blur), original RGB retained; alpha-bound crop, aspect-preserving Lanczos resize to a 912 px maximum subject extent, centered 1024x1024 RGBA export and 4 px white outer outline (tools/adapt_cutout_photo.py), WebP export. No generative editing.",
+        "licenseVerified": true,
+        "licenseVerifiedOn": "2026-12-04",
+        "processing": "rembg + tools/adapt_cutout_photo.py",
+        "whiteOutlinePixels": 4,
+        "sha256": "0b40257b3e81660c74308e00efec34d1e59711db13ed8588ef43e41bc6781ac5"
+      }
+    }
   },
   {
     "id": "food.pancake",
@@ -1063,11 +1210,32 @@
       "tr": "Limonata",
       "en": "Lemonade"
     },
-    "images": [],
+    "images": [
+      "assets/images/food/lemonade_real.webp"
+    ],
     "audio": {
       "tr": "assets/audio/tr/food/lemonade_selected.mp3",
       "en": "assets/audio/en/food/lemonade_selected.mp3"
     },
-    "sfx": null
+    "sfx": null,
+    "imageProvenance": {
+      "assets/images/food/lemonade_real.webp": {
+        "id": "food.lemonade",
+        "path": "assets/images/food/lemonade_real.webp",
+        "author": "eommina (Pixabay)",
+        "source": "https://pixabay.com/photos/drinks-lemonade-cool-lemonade-1825702/",
+        "original": "artifacts/drink-photos-attempt-06/originals/lemonade_original.png",
+        "originalSha256": "b2e870cb92627bbf6a906e692bb7c46d94302019691cebb4364bb34e66039546",
+        "license": "Pixabay Content License",
+        "licenseUrl": "https://pixabay.com/service/license-summary/",
+        "adaptationLicense": "Pixabay Content License",
+        "changes": "A glass of lemonade with a lemon slice and a straw. Foreground alpha with rembg ISNet (isnet-general-use) (largest region kept, enclosed holes filled); alpha hardened (threshold 140, 1 px erode, 0.6 px blur), original RGB retained; alpha-bound crop, aspect-preserving Lanczos resize to a 912 px maximum subject extent, centered 1024x1024 RGBA export and 4 px white outer outline (tools/adapt_cutout_photo.py), WebP export. No generative editing.",
+        "licenseVerified": true,
+        "licenseVerifiedOn": "2026-12-04",
+        "processing": "rembg + tools/adapt_cutout_photo.py",
+        "whiteOutlinePixels": 4,
+        "sha256": "56cbdfe2109c156e5e48ce483dec543ad5feb84c16653084482c70a5ec61007e"
+      }
+    }
   }
 ]
