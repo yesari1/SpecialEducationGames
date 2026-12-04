@@ -229,7 +229,9 @@ class GazeTemplate extends _CuedTemplate {
               x.tier == 'easy',
         )
         .toList();
-    final count = ctx.choiceCount.clamp(2, 4);
+    // Always two, one on each side: with two on one side a child could not
+    // tell which one the eyes point at.
+    const count = 2;
     if (objects.length < count) throw StateError('Not enough objects');
     final picked = (List.of(objects)..shuffle(random)).take(count).toList();
     // Different slots; with two objects one on each side, so the head's

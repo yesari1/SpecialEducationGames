@@ -184,6 +184,28 @@ abstract class GameTemplate {
   ];
 }
 
+/// Pictures that look alike (a cloud and rain, a tree and a forest): one is
+/// never a wrong card next to the other as the answer.
+const lookAlike = [
+  {'nature.cloud', 'nature.rain', 'nature.lightning', 'nature.snow'},
+  {
+    'nature.tree', 'nature.forest', 'nature.spring', 'nature.summer',
+    'nature.autumn', 'nature.winter',
+  },
+  {'nature.moon', 'nature.night'},
+  {'nature.sun', 'nature.day', 'nature.summer'},
+  {'nature.river', 'nature.lake', 'nature.sea', 'nature.grass'},
+  {'nature.seed', 'nature.sprout'},
+];
+
+/// [others] with the target's look-alikes moved to the end, so they are
+/// only used when nothing else is left.
+List<ContentItem> apartFrom(ContentItem target, List<ContentItem> others) {
+  bool alike(ContentItem x) =>
+      lookAlike.any((g) => g.contains(target.id) && g.contains(x.id));
+  return [...others.where((x) => !alike(x)), ...others.where(alike)];
+}
+
 class IdentifyTemplate extends GameTemplate {
   const IdentifyTemplate();
   @override
@@ -220,8 +242,11 @@ class IdentifyTemplate extends GameTemplate {
     if (pool.length < 2) throw StateError('Not enough distinct visual choices');
     final targetPool = g14Hard ? g14Targets : pool;
     final target = ctx.scheduler.next(targetPool, ctx.struggle);
-    final distractors = pool.where((x) => x.id != target.id).toList()
-      ..shuffle(ctx.scheduler.random);
+    final distractors = apartFrom(
+      target,
+      pool.where((x) => x.id != target.id).toList()
+        ..shuffle(ctx.scheduler.random),
+    );
     final choices = [target, ...distractors.take(ctx.choiceCount - 1)]
       ..shuffle(ctx.scheduler.random);
     String? promptImagePath;
@@ -246,6 +271,8 @@ class IdentifyTemplate extends GameTemplate {
           ? (ctx.themeId == 'numbers'
                 ? 'Dinle. Hangi sayı?'
                 : 'Dinle. Ses kimden geliyor?')
+          : ctx.themeId == 'letters'
+          ? '${target.name('tr')} harfi hangisi?'
           : '${target.name('tr')} hangisi?',
       promptEn: ctx.gameId == 'G14'
           ? 'Find the match'
@@ -253,6 +280,8 @@ class IdentifyTemplate extends GameTemplate {
           ? (ctx.themeId == 'numbers'
                 ? 'Listen. Which number?'
                 : 'Listen. What makes this sound?')
+          : ctx.themeId == 'letters'
+          ? 'Which one is the letter ${target.name('en')}?'
           : 'Find ${target.name('en').toLowerCase()}',
       promptKey: ctx.gameId == 'G14'
           ? GamePromptKey.findMatch
@@ -667,8 +696,11 @@ class ShadowMatchTemplate extends GameTemplate {
         .toList();
     if (pool.length < 2) throw StateError('Not enough silhouettes');
     final target = ctx.scheduler.next(pool, ctx.struggle);
-    final distractors = pool.where((x) => x.id != target.id).toList()
-      ..shuffle(ctx.scheduler.random);
+    final distractors = apartFrom(
+      target,
+      pool.where((x) => x.id != target.id).toList()
+        ..shuffle(ctx.scheduler.random),
+    );
     return RoundSpec(
       target: target,
       choices: [target, ...distractors.take(ctx.choiceCount - 1)]
@@ -915,6 +947,15 @@ class PairTemplate extends GameTemplate {
         : min(max(wanted, 2), cards.length);
     if (wrong.length < size - 1) throw StateError('Not enough choices');
     final choices = [target, ...wrong.take(size - 1)]..shuffle(random);
+    // A fixed set (yes/no, cube/sphere) keeps its places from round to
+    // round: "Evet" is always where it was.
+    if (game.choicePool.isNotEmpty) {
+      choices.sort(
+        (a, b) => game.choicePool
+            .indexOf(a.id)
+            .compareTo(game.choicePool.indexOf(b.id)),
+      );
+    }
     final shown = round.stimulus == null
         ? null
         : ctx.content.anyItem(round.stimulus!);

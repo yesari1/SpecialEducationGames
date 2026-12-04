@@ -256,7 +256,7 @@ class GazeView extends StatelessWidget {
     final mirror = spec.extras['mirror'] == true;
     return LayoutBuilder(
       builder: (context, box) {
-        final side = math.min(box.maxHeight * .34, box.maxWidth * .2);
+        final side = math.min(box.maxHeight * .46, box.maxWidth * .24);
         return Stack(
           children: [
             Align(
@@ -457,7 +457,9 @@ class _TraceBoardState extends State<TraceBoard> {
   TextPainter _glyphPainter(Size size, Color color) => TextPainter(
     text: TextSpan(
       text: glyph,
+      // A painter does not inherit the app's font: name it.
       style: SegText.display.copyWith(
+        fontFamily: 'Nunito',
         fontSize: size.height * .78,
         height: 1,
         color: color,
@@ -981,6 +983,7 @@ class ClockPainter extends CustomPainter {
         text: TextSpan(
           text: '$h',
           style: SegText.display.copyWith(
+            fontFamily: 'Nunito',
             fontSize: r * .17,
             color: SegColors.ink,
             height: 1,

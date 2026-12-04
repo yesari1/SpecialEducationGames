@@ -219,8 +219,12 @@ class _PuzzleScreenState extends State<PuzzleScreen> {
       File('${(await getApplicationDocumentsDirectory()).path}/my_puzzle.jpg');
 
   Future<void> _loadPhoto() async {
-    final file = await _photoFile();
-    if (mounted && file.existsSync()) setState(() => _photo = file);
+    try {
+      final file = await _photoFile();
+      if (mounted && file.existsSync()) setState(() => _photo = file);
+    } on Exception {
+      // No app folder (tests): start without a photo.
+    }
   }
 
   /// The phone's own photo picker; the photo is copied into the app's

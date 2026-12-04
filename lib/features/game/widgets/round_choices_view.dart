@@ -108,6 +108,8 @@ class _RoundChoicesViewState extends State<RoundChoicesView> {
         // Shadows are small flat shapes: they all fit in one row, and the
         // right one must never wait on a second page (Yunus, 8 Nov 2026).
         widget.spec.look != ChoiceLook.silhouette &&
+        // Halves are half as wide: they fit in one row too.
+        widget.spec.look != ChoiceLook.half &&
         !widget.spec.oneRow &&
         // Colour and shape cards are small drawings that also fit in a row.
         !widget.spec.choices.every(
@@ -215,6 +217,8 @@ class _RoundChoicesViewState extends State<RoundChoicesView> {
       showLabel:
           widget.hint.showLabels &&
           widget.spec.quantities.isEmpty &&
+          // A letter card is its own name.
+          item.theme != 'letters' &&
           look != ChoiceLook.silhouette &&
           look != ChoiceLook.half &&
           look != ChoiceLook.sound,
