@@ -184,6 +184,10 @@ abstract class GameTemplate {
   ];
 }
 
+/// Turkish lower case: "I" is "ı", "İ" is "i".
+String _trLower(String s) =>
+    s.replaceAll('I', 'ı').replaceAll('İ', 'i').toLowerCase();
+
 /// Pictures that look alike (a cloud and rain, a tree and a forest): one is
 /// never a wrong card next to the other as the answer.
 const lookAlike = [
@@ -273,6 +277,10 @@ class IdentifyTemplate extends GameTemplate {
                 : 'Dinle. Ses kimden geliyor?')
           : ctx.themeId == 'letters'
           ? '${target.name('tr')} harfi hangisi?'
+          // Actions and concepts are asked the Turkish way round, as their
+          // voices say it: "Hangisi koşuyor?", "Hangisi sıcak?".
+          : ctx.themeId == 'actions' || ctx.themeId == 'concepts'
+          ? 'Hangisi ${_trLower(target.name('tr'))}?'
           : '${target.name('tr')} hangisi?',
       promptEn: ctx.gameId == 'G14'
           ? 'Find the match'
@@ -282,6 +290,10 @@ class IdentifyTemplate extends GameTemplate {
                 : 'Listen. What makes this sound?')
           : ctx.themeId == 'letters'
           ? 'Which one is the letter ${target.name('en')}?'
+          : ctx.themeId == 'actions'
+          ? 'Who is ${target.name('en').toLowerCase()}?'
+          : ctx.themeId == 'concepts'
+          ? 'Which one is ${target.name('en').toLowerCase()}?'
           : 'Find ${target.name('en').toLowerCase()}',
       promptKey: ctx.gameId == 'G14'
           ? GamePromptKey.findMatch

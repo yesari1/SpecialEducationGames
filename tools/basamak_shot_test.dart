@@ -115,11 +115,17 @@ void main() {
     for (final who in only == 'family' ? const <String>[] : ['boy', 'girl']) {
       if (who == 'girl') {
         await tester.runAsync(
-          () => state.createProfile('Ayşe', 'cat', {
-            'gender': 'girl',
-            'basamak': 3,
-          }),
+          () async {
+            await state.createProfile('Ayşe', 'cat', {
+              'gender': 'girl',
+              'basamak': 3,
+            });
+            await state.selectProfile(
+              state.profiles.firstWhere((p) => p.nickname == 'Ayşe'),
+            );
+          },
         );
+        expect(state.activeSurvey['gender'], 'girl');
       }
       for (final lang in ['tr', 'en']) {
         for (final MapEntry(key: size, value: (physical, ratio))
@@ -165,6 +171,9 @@ void main() {
     // The family report, upright, with some weeks of answers.
     if (only.isEmpty || only == 'family') {
       await tester.runAsync(() async {
+        await state.selectProfile(
+          state.profiles.firstWhere((p) => p.nickname == 'Ali'),
+        );
         final now = DateTime.now();
         final id = state.active!.id;
         var n = 0;

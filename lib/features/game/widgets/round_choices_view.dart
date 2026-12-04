@@ -223,7 +223,7 @@ class _RoundChoicesViewState extends State<RoundChoicesView> {
           look != ChoiceLook.half &&
           look != ChoiceLook.sound,
       visual: look == ChoiceLook.half && !(correct && widget.hint.celebrating)
-          ? HalfVisual(item, right: true)
+          ? HalfVisual(item, right: true, centered: true)
           : look == ChoiceLook.silhouette
           ? ItemVisual(
               item,

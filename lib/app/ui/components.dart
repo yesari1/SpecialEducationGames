@@ -300,18 +300,27 @@ class HalfVisual extends StatelessWidget {
   final ContentItem item;
   final bool right;
   final Alignment alignment;
+
+  /// On a choice card the half stands in the middle of its box, so the
+  /// first card never looks cut off by the screen's edge.
+  final bool centered;
   const HalfVisual(
     this.item, {
     super.key,
     required this.right,
     this.alignment = Alignment.bottomCenter,
+    this.centered = false,
   });
   @override
   Widget build(BuildContext context) => LayoutBuilder(
     builder: (context, box) => Align(
       // The two halves meet in the middle: the left half stands at the
       // right edge of its box, the right half at the left edge.
-      alignment: right ? Alignment.centerLeft : Alignment.centerRight,
+      alignment: centered
+          ? Alignment.center
+          : right
+          ? Alignment.centerLeft
+          : Alignment.centerRight,
       child: ClipRect(
         child: Align(
           alignment: right ? Alignment.centerRight : Alignment.centerLeft,
