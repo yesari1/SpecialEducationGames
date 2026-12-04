@@ -112,7 +112,7 @@ void main() {
       'small': (Size(1600, 720), 2.0),
       'large': (Size(2424, 1080), 2.625),
     };
-    for (final who in ['boy', 'girl']) {
+    for (final who in only == 'family' ? const <String>[] : ['boy', 'girl']) {
       if (who == 'girl') {
         await tester.runAsync(
           () => state.createProfile('Ayşe', 'cat', {
@@ -163,7 +163,7 @@ void main() {
     }
 
     // The family report, upright, with some weeks of answers.
-    if (only.isEmpty) {
+    if (only.isEmpty || only == 'family') {
       await tester.runAsync(() async {
         final now = DateTime.now();
         final id = state.active!.id;
@@ -217,5 +217,5 @@ void main() {
     state.dispose();
     tester.view.resetPhysicalSize();
     tester.view.resetDevicePixelRatio();
-  }, variant: TargetPlatformVariant.only(TargetPlatform.linux));
+  }, variant: TargetPlatformVariant.only(TargetPlatform.linux), timeout: const Timeout(Duration(hours: 2)));
 }
