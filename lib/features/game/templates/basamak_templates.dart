@@ -86,9 +86,13 @@ class CountAlongTemplate extends GameTemplate {
     final numbers =
         spec.promptCues['numbers_${hint.locale == 'en' ? 'en' : 'tr'}'] ??
         const <String>[];
-    return Center(
+    // The objects are touched one by one, so they fill the stage instead of
+    // staying small in its middle.
+    return FractionallySizedBox(
+      widthFactor: .86,
+      heightFactor: .7,
       child: FittedBox(
-        fit: BoxFit.scaleDown,
+        fit: BoxFit.contain,
         child: CountedObjects(
           key: ValueKey('count-along-${hint.generation}'),
           count: spec.count!,
