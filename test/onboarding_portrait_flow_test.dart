@@ -316,6 +316,8 @@ void main() {
     await tester.enterText(find.byKey(const ValueKey('nickname-field')), 'Ada');
     await tapKey(tester, 'age-4');
     await tapKey(tester, 'onboarding-continue');
+    await tapKey(tester, 'purpose-option-2');
+    await tapKey(tester, 'onboarding-continue');
     await tapKey(tester, 'survey-option-1');
     await tester.tap(find.byKey(const ValueKey('onboarding-continue')));
     await waitForOffer(tester);

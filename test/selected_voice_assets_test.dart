@@ -14,6 +14,10 @@ void main() {
       final content = await ContentRepository.load();
       final problems = <String>[];
       for (final item in content.items) {
+        // Letters of one alphabet only (Ç, Q...) have one recording.
+        if (item.tags.contains('only_tr') || item.tags.contains('only_en')) {
+          continue;
+        }
         final tr = item.audioFor('tr'), en = item.audioFor('en');
         if (tr == null || en == null) {
           problems.add('${item.id}: missing audio');
