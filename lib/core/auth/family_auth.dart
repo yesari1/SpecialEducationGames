@@ -12,6 +12,10 @@ class FamilyAccount {
   /// When the account was created and last signed in (Firebase).
   final DateTime? createdAt;
   final DateTime? lastSignInAt;
+
+  /// How the parent signed in: 'apple.com', 'google.com' or 'password'
+  /// (e-mail); null when unknown.
+  final String? provider;
   const FamilyAccount(
     this.uid, {
     this.email,
@@ -19,6 +23,7 @@ class FamilyAccount {
     this.photoUrl,
     this.createdAt,
     this.lastSignInAt,
+    this.provider,
   });
 }
 

@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../../app/theme/tokens.dart';
 import '../../app/ui/components.dart';
 import '../../app/ui/google_sign_in_button.dart';
 import '../../app/ui/page_navigation.dart';
@@ -62,6 +63,15 @@ class _FamilyAccountCardState extends State<FamilyAccountCard> {
     super.dispose();
   }
 
+  /// Signs in and stays on this page with a notice (no jump to the
+  /// child's home).
+  Future<void> _signIn(Future<void> Function() signIn) async {
+    await signIn();
+    if (!mounted || widget.auth.account == null) return;
+    final l10n = scopedLocalizations(context, widget.turkish ? 'tr' : 'en');
+    showNotice(context, l10n.familyAccountSignInDone);
+  }
+
   Future<void> _delete(AppLocalizations l10n) async {
     final deletion = widget.deletion;
     if (deletion == null || deletion.busy) return;
@@ -112,7 +122,11 @@ class _FamilyAccountCardState extends State<FamilyAccountCard> {
             ),
             if (widget.auth.account != null) ...[
               const SizedBox(height: 8),
-              Text(l10n.familyAccountSignedIn),
+              Text(switch (widget.auth.account!.provider) {
+                'apple.com' => l10n.familyAccountSignedInApple,
+                'password' => l10n.familyAccountSignedInEmail,
+                _ => l10n.familyAccountSignedIn,
+              }),
             ],
           ]),
           _pageContent([
@@ -127,29 +141,51 @@ class _FamilyAccountCardState extends State<FamilyAccountCard> {
           _pageContent([
             if (widget.auth.busy)
               const LinearProgressIndicator()
-            else ...[
-              // iOS: Sign in with Apple next to Google (App Store 4.8).
-              if (widget.auth.account == null &&
-                  widget.auth.appleAvailable) ...[
-                AppleSignInButton(
-                  key: const ValueKey('family-account-apple'),
-                  label: l10n.appleSignIn,
-                  onPressed: widget.auth.signInWithApple,
+            else if (widget.auth.account == null) ...[
+              // Same width and shape as on the sign-in page; iOS: Apple
+              // first (App Store 4.8).
+              if (widget.auth.appleAvailable) ...[
+                SizedBox(
+                  width: double.infinity,
+                  child: AppleSignInButton(
+                    key: const ValueKey('family-account-apple'),
+                    label: l10n.appleSignIn,
+                    onPressed: () => _signIn(widget.auth.signInWithApple),
+                  ),
                 ),
                 const SizedBox(height: 12),
               ],
-              SegButton(
-                label: widget.auth.account == null
-                    ? l10n.familyAccountSignIn
-                    : l10n.familyAccountSignOut,
-                icon: widget.auth.account == null
-                    ? Icons.account_circle_outlined
-                    : Icons.logout,
-                onPressed: widget.auth.account == null
-                    ? widget.auth.signIn
-                    : widget.auth.signOut,
+              SizedBox(
+                width: double.infinity,
+                child: GoogleSignInButton(
+                  key: const ValueKey('family-account-google'),
+                  label: l10n.familyAccountSignIn,
+                  onPressed: () => _signIn(widget.auth.signIn),
+                ),
               ),
-            ],
+            ] else
+              SizedBox(
+                width: double.infinity,
+                height: 56,
+                child: OutlinedButton.icon(
+                  key: const ValueKey('family-account-sign-out'),
+                  onPressed: widget.auth.signOut,
+                  icon: const Icon(Icons.logout_rounded),
+                  label: Text(l10n.familyAccountSignOut),
+                  style: OutlinedButton.styleFrom(
+                    backgroundColor: Colors.white,
+                    foregroundColor: const Color(0xFF1F1F1F),
+                    side: const BorderSide(color: Color(0xFF747775)),
+                    shape: RoundedRectangleBorder(
+                      borderRadius: BorderRadius.circular(SegRadius.pill),
+                    ),
+                    textStyle: const TextStyle(
+                      fontWeight: FontWeight.w700,
+                      fontSize: 17,
+                    ),
+                  ),
+                ),
+              ),
           ]),
           if (widget.auth.account != null && widget.deletion != null)
             _pageContent([

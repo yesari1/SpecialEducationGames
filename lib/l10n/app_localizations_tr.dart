@@ -165,6 +165,15 @@ class AppLocalizationsTr extends AppLocalizations {
   String get familyAccountSignedIn => 'Google hesabına giriş yapıldı.';
 
   @override
+  String get familyAccountSignedInApple => 'Apple hesabına giriş yapıldı.';
+
+  @override
+  String get familyAccountSignedInEmail => 'E-postayla giriş yapıldı.';
+
+  @override
+  String get familyAccountSignInDone => 'Giriş yapıldı.';
+
+  @override
   String get familyAccountLocalProgress =>
       'Ayrıntılı ilerleme bu cihazda saklanır. Günlük özet paylaşımı aşağıda ayrı izin gerektirir.';
 

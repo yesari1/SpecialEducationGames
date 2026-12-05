@@ -165,6 +165,15 @@ class AppLocalizationsEn extends AppLocalizations {
   String get familyAccountSignedIn => 'Signed in with Google.';
 
   @override
+  String get familyAccountSignedInApple => 'Signed in with Apple.';
+
+  @override
+  String get familyAccountSignedInEmail => 'Signed in with e-mail.';
+
+  @override
+  String get familyAccountSignInDone => 'You\'re signed in.';
+
+  @override
   String get familyAccountLocalProgress =>
       'Detailed progress stays on this device. Daily summary sharing requires separate permission below.';
 

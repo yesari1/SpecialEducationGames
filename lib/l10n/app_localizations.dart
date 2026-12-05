@@ -350,6 +350,24 @@ abstract class AppLocalizations {
   /// **'Signed in with Google.'**
   String get familyAccountSignedIn;
 
+  /// No description provided for @familyAccountSignedInApple.
+  ///
+  /// In en, this message translates to:
+  /// **'Signed in with Apple.'**
+  String get familyAccountSignedInApple;
+
+  /// No description provided for @familyAccountSignedInEmail.
+  ///
+  /// In en, this message translates to:
+  /// **'Signed in with e-mail.'**
+  String get familyAccountSignedInEmail;
+
+  /// No description provided for @familyAccountSignInDone.
+  ///
+  /// In en, this message translates to:
+  /// **'You\'re signed in.'**
+  String get familyAccountSignInDone;
+
   /// No description provided for @familyAccountLocalProgress.
   ///
   /// In en, this message translates to:
