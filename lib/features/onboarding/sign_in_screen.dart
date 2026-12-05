@@ -80,11 +80,8 @@ class _SignInScreenState extends State<SignInScreen> {
   /// meanwhile (time out), ask again instead of doing nothing.
   Future<bool> _parentReady() async {
     if (s.familyUnlocked) return true;
-    // Before the start page is passed nothing else is open: no question.
-    if (!s.accountGatePassed) {
-      s.unlockFamily();
-      return true;
-    }
+    // Signing in leaves the app (Apple, Google): the parent check first,
+    // on the start page too (App Store Kids category).
     return showParentGate(context, s);
   }
 

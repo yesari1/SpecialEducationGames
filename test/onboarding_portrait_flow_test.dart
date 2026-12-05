@@ -270,6 +270,32 @@ void main() {
     state.lockFamily(); // Ends the parent area's five-minute timer.
   }, variant: _host);
 
+  testWidgets('the start offer asks the parent check before leaving the app', (
+    tester,
+  ) async {
+    await loadFonts(tester);
+    final state = await buildState(tester);
+    addTearDown(state.dispose);
+    state.locale = 'tr';
+    await pumpOnboarding(tester, state);
+    await tapKey(tester, 'welcome-start');
+    await tester.enterText(find.byKey(const ValueKey('nickname-field')), 'Ada');
+    await tapKey(tester, 'age-4');
+    await tapKey(tester, 'onboarding-continue');
+    await tapKey(tester, 'survey-option-1');
+    await tester.tap(find.byKey(const ValueKey('onboarding-continue')));
+    await waitForOffer(tester);
+    final gate = find.byWidgetPredicate(
+      (w) => w.runtimeType.toString() == '_Gate',
+    );
+    expect(gate, findsNothing);
+    // Restore Purchases (App Store Kids category: behind the parent check).
+    await tapKey(tester, 'paywall-restore');
+    expect(gate, findsOneWidget);
+    expect(tester.takeException(), isNull);
+    state.lockFamily();
+  }, variant: _host);
+
   testWidgets('Premium already on: the offer has "Continue" and moves on', (
     tester,
   ) async {

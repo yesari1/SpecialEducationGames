@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import '../../app/ui/components.dart';
+import '../../app/ui/google_sign_in_button.dart';
 import '../../app/ui/page_navigation.dart';
 import '../../core/auth/family_account_deletion_coordinator.dart';
 import '../../core/auth/family_auth.dart';
@@ -126,7 +127,17 @@ class _FamilyAccountCardState extends State<FamilyAccountCard> {
           _pageContent([
             if (widget.auth.busy)
               const LinearProgressIndicator()
-            else
+            else ...[
+              // iOS: Sign in with Apple next to Google (App Store 4.8).
+              if (widget.auth.account == null &&
+                  widget.auth.appleAvailable) ...[
+                AppleSignInButton(
+                  key: const ValueKey('family-account-apple'),
+                  label: l10n.appleSignIn,
+                  onPressed: widget.auth.signInWithApple,
+                ),
+                const SizedBox(height: 12),
+              ],
               SegButton(
                 label: widget.auth.account == null
                     ? l10n.familyAccountSignIn
@@ -138,6 +149,7 @@ class _FamilyAccountCardState extends State<FamilyAccountCard> {
                     ? widget.auth.signIn
                     : widget.auth.signOut,
               ),
+            ],
           ]),
           if (widget.auth.account != null && widget.deletion != null)
             _pageContent([
