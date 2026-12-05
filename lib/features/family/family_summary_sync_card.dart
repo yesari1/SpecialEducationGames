@@ -3,6 +3,7 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 
 import '../../app/app_state.dart';
+import '../../app/ui/google_sign_in_button.dart';
 import '../../app/ui/components.dart';
 import '../../app/ui/page_navigation.dart';
 import '../../core/auth/family_auth.dart';
@@ -223,7 +224,7 @@ class _FamilySummarySyncCardState extends State<FamilySummarySyncCard> {
       _content(context, [
         Text(l10n.summarySyncManualNotice),
         const SizedBox(height: 12),
-        SegButton(
+        AccountActionButton(
           key: const ValueKey('summary-sync'),
           label: l10n.summarySyncNow,
           icon: Icons.sync,

@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import '../../app/theme/tokens.dart';
 import '../../app/ui/components.dart';
 import '../../app/ui/google_sign_in_button.dart';
 import '../../app/ui/page_navigation.dart';
@@ -164,38 +163,25 @@ class _FamilyAccountCardState extends State<FamilyAccountCard> {
                 ),
               ),
             ] else
-              SizedBox(
-                width: double.infinity,
-                height: 56,
-                child: OutlinedButton.icon(
-                  key: const ValueKey('family-account-sign-out'),
-                  onPressed: widget.auth.signOut,
-                  icon: const Icon(Icons.logout_rounded),
-                  label: Text(l10n.familyAccountSignOut),
-                  style: OutlinedButton.styleFrom(
-                    backgroundColor: Colors.white,
-                    foregroundColor: const Color(0xFF1F1F1F),
-                    side: const BorderSide(color: Color(0xFF747775)),
-                    shape: RoundedRectangleBorder(
-                      borderRadius: BorderRadius.circular(SegRadius.pill),
-                    ),
-                    textStyle: const TextStyle(
-                      fontWeight: FontWeight.w700,
-                      fontSize: 17,
-                    ),
-                  ),
-                ),
+              AccountActionButton(
+                key: const ValueKey('family-account-sign-out'),
+                label: l10n.familyAccountSignOut,
+                icon: Icons.logout_rounded,
+                onPressed: widget.auth.signOut,
               ),
           ]),
           if (widget.auth.account != null && widget.deletion != null)
             _pageContent([
-              TextButton.icon(
-                key: const ValueKey('family-account-delete'),
-                onPressed: widget.auth.busy ? null : () => _delete(l10n),
-                icon: const Icon(Icons.delete_outline_rounded),
-                label: Text(l10n.familyAccountDelete),
-                style: TextButton.styleFrom(
-                  foregroundColor: const Color(0xFFB3261E),
+              SizedBox(
+                width: double.infinity,
+                child: TextButton.icon(
+                  key: const ValueKey('family-account-delete'),
+                  onPressed: widget.auth.busy ? null : () => _delete(l10n),
+                  icon: const Icon(Icons.delete_outline_rounded),
+                  label: Text(l10n.familyAccountDelete),
+                  style: TextButton.styleFrom(
+                    foregroundColor: const Color(0xFFB3261E),
+                  ),
                 ),
               ),
             ]),

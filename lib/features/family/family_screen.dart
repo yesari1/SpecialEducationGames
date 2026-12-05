@@ -1983,7 +1983,7 @@ class _FamilyScreenState extends State<FamilyScreen> {
           const SizedBox(height: SegSpace.s2),
           SegButton(
             key: const ValueKey('family-account-details'),
-            label: l10n.familyAccountDetails,
+            label: l10n.accountTitle,
             icon: Icons.chevron_right_rounded,
             secondary: true,
             onPressed: () => context.go('/family/account'),
