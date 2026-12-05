@@ -122,6 +122,7 @@ void main() {
       if (who == 'girl') {
         await tester.runAsync(
           () async {
+            state.unlockFamily();
             await state.createProfile('Ayşe', 'cat', {
               'gender': 'girl',
               'basamak': 3,
