@@ -163,14 +163,24 @@ class _PaywallViewState extends State<PaywallView> {
   /// Purchases need a parent. If the parent area locked meanwhile (time
   /// out), ask again instead of greying the buttons out.
   Future<bool> _parentReady() async {
-    if (s.familyUnlocked) return true;
-    // The start offers (first run and the start page): whoever opens the app
-    // there is the parent, and nothing works before it; no question.
+    // The start offers (first run and the start page) ask once per page,
+    // even right after the setup: purchases and links out of the app sit
+    // behind the parent check (App Store Kids category).
     if (widget.onContinueFree != null) {
-      s.unlockFamily();
-      return true;
+      if (_parentAsked) return true;
+      final ok = await showParentGate(context, s);
+      if (ok) _parentAsked = true;
+      return ok;
     }
+    if (s.familyUnlocked) return true;
     return showParentGate(context, s);
+  }
+
+  /// The parent check was answered on this start offer.
+  bool _parentAsked = false;
+
+  Future<void> _manageSubscriptions() async {
+    if (await _parentReady()) await BillingProducts.openManageSubscriptions();
   }
 
   Future<void> _restore() async {
@@ -250,7 +260,7 @@ class _PaywallViewState extends State<PaywallView> {
         ),
         actions: [
           TextButton(
-            onPressed: () => BillingProducts.openManageSubscriptions(),
+            onPressed: _manageSubscriptions,
             child: Text(l10n.subscriptionManage),
           ),
           TextButton(
@@ -267,8 +277,10 @@ class _PaywallViewState extends State<PaywallView> {
     return go == true;
   }
 
-  void _open(String url) =>
-      launchUrl(Uri.parse(url), mode: LaunchMode.externalApplication);
+  Future<void> _open(String url) async {
+    if (!await _parentReady()) return;
+    await launchUrl(Uri.parse(url), mode: LaunchMode.externalApplication);
+  }
 
   String _perMonth(BillingPlan plan) => NumberFormat.currency(
     // Same decimal style as the store's own price text ("₺59,99").
@@ -714,7 +726,7 @@ class _PaywallViewState extends State<PaywallView> {
               if (e.source == PremiumSource.subscription)
                 _SmallLink(
                   label: l10n.subscriptionManage,
-                  onTap: () => BillingProducts.openManageSubscriptions(),
+                  onTap: _manageSubscriptions,
                 ),
               if (s.configuration.termsUrl.isNotEmpty)
                 _SmallLink(

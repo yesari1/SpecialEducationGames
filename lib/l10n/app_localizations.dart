@@ -350,6 +350,24 @@ abstract class AppLocalizations {
   /// **'Signed in with Google.'**
   String get familyAccountSignedIn;
 
+  /// No description provided for @familyAccountSignedInApple.
+  ///
+  /// In en, this message translates to:
+  /// **'Signed in with Apple.'**
+  String get familyAccountSignedInApple;
+
+  /// No description provided for @familyAccountSignedInEmail.
+  ///
+  /// In en, this message translates to:
+  /// **'Signed in with e-mail.'**
+  String get familyAccountSignedInEmail;
+
+  /// No description provided for @familyAccountSignInDone.
+  ///
+  /// In en, this message translates to:
+  /// **'You\'re signed in.'**
+  String get familyAccountSignInDone;
+
   /// No description provided for @familyAccountLocalProgress.
   ///
   /// In en, this message translates to:
@@ -544,7 +562,7 @@ abstract class AppLocalizations {
   /// No description provided for @summarySyncRequirements.
   ///
   /// In en, this message translates to:
-  /// **'Parent access, a profile and Google sign-in are required to sync.'**
+  /// **'Parent access, a profile and a signed-in account are required to sync.'**
   String get summarySyncRequirements;
 
   /// No description provided for @summarySyncConsent.
@@ -1642,7 +1660,7 @@ abstract class AppLocalizations {
   /// No description provided for @accountDeleteHelpBody.
   ///
   /// In en, this message translates to:
-  /// **'Tap \"Delete account and cloud data\" above and confirm with your Google account. The family record, child profiles and daily summaries are deleted from the cloud. If you cannot open the app: yesastudio.com/ozel-egitim-oyunlari/delete-account'**
+  /// **'Tap \"Delete account and cloud data\" above and confirm with the account you signed in with (Apple or Google). The family record, child profiles and daily summaries are deleted from the cloud. If you cannot open the app: yesastudio.com/ozel-egitim-oyunlari/delete-account'**
   String get accountDeleteHelpBody;
 
   /// No description provided for @accountPlanMonthly.
@@ -2098,7 +2116,7 @@ abstract class AppLocalizations {
   /// Account deletion copy.
   ///
   /// In en, this message translates to:
-  /// **'The family account linked to your Google account and the learning summaries in the cloud are deleted permanently. You will be asked to confirm with Google first. Profiles and progress on this device are not deleted; uninstall the app to remove them.'**
+  /// **'The family account and the learning summaries in the cloud are deleted permanently. You will be asked to confirm with the account you signed in with first. Profiles and progress on this device are not deleted; uninstall the app to remove them.'**
   String get familyAccountDeleteBody;
 
   /// Account deletion copy.

@@ -57,6 +57,9 @@ class GoogleFamilyAuthBackend
           photoUrl: user.photoURL,
           createdAt: user.metadata.creationTime,
           lastSignInAt: user.metadata.lastSignInTime,
+          provider: [
+            for (final p in user.providerData) p.providerId,
+          ].where((id) => id != 'firebase').firstOrNull,
         );
 
   /// The project's default Firebase Hosting domain: sign-in links come from

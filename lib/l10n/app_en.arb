@@ -108,6 +108,9 @@
   "accountTitle": "Account",
   "familyAccountTitle": "Family account",
   "familyAccountSignedIn": "Signed in with Google.",
+  "familyAccountSignedInApple": "Signed in with Apple.",
+  "familyAccountSignedInEmail": "Signed in with e-mail.",
+  "familyAccountSignInDone": "You're signed in.",
   "familyAccountLocalProgress": "Detailed progress stays on this device. Daily summary sharing requires separate permission below.",
   "familyAccountSignIn": "Sign in with Google",
   "appleSignIn": "Sign in with Apple",
@@ -156,7 +159,7 @@
   "creditsOpenSourceLicenses": "Open source software licenses",
   "summarySyncTitle": "Sync daily summaries",
   "summarySyncDescription": "Only daily time and the number of rounds go to the cloud. Your child's answers are not sent.",
-  "summarySyncRequirements": "Parent access, a profile and Google sign-in are required to sync.",
+  "summarySyncRequirements": "Parent access, a profile and a signed-in account are required to sync.",
   "summarySyncConsent": "I allow daily summary sharing for this account and profile.",
   "summarySyncManualNotice": "Sync starts only with the button below. Turning permission off clears the summary on this phone; it does not delete cloud data.",
   "summarySyncNow": "Sync now",
@@ -839,7 +842,7 @@
   },
   "familyAccountDetails": "Details",
   "accountDeleteHelpTitle": "How to delete the account",
-  "accountDeleteHelpBody": "Tap \"Delete account and cloud data\" above and confirm with your Google account. The family record, child profiles and daily summaries are deleted from the cloud. If you cannot open the app: yesastudio.com/ozel-egitim-oyunlari/delete-account",
+  "accountDeleteHelpBody": "Tap \"Delete account and cloud data\" above and confirm with the account you signed in with (Apple or Google). The family record, child profiles and daily summaries are deleted from the cloud. If you cannot open the app: yesastudio.com/ozel-egitim-oyunlari/delete-account",
   "accountPlanMonthly": "Premium · monthly",
   "accountPlanYearly": "Premium · yearly",
   "accountTrialEnds": "Trial ends",
@@ -1065,7 +1068,7 @@
   "@familyAccountDeleteTitle": {
     "description": "Account deletion copy."
   },
-  "familyAccountDeleteBody": "The family account linked to your Google account and the learning summaries in the cloud are deleted permanently. You will be asked to confirm with Google first. Profiles and progress on this device are not deleted; uninstall the app to remove them.",
+  "familyAccountDeleteBody": "The family account and the learning summaries in the cloud are deleted permanently. You will be asked to confirm with the account you signed in with first. Profiles and progress on this device are not deleted; uninstall the app to remove them.",
   "@familyAccountDeleteBody": {
     "description": "Account deletion copy."
   },

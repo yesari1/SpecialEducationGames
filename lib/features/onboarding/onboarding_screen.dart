@@ -7,6 +7,7 @@ import '../../app/theme/tokens.dart';
 import '../../app/ui/components.dart';
 import '../../core/auth/family_auth.dart';
 import '../family/account_gate_screen.dart';
+import '../family/parent_gate.dart';
 import '../family/paywall_view.dart';
 import '../../app/ui/initial_avatar.dart';
 import '../../core/learning/policies.dart';
@@ -689,8 +690,9 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
     final auth = widget.auth;
     if (auth == null || _signingIn) return;
     UiSound.tap();
-    // Nobody is set up yet, so the adult on this screen is the parent.
-    if (s.profiles.isEmpty) s.unlockFamily();
+    // Signing in leaves the app: the parent check first (Kids category).
+    if (!s.familyUnlocked && !await showParentGate(context, s)) return;
+    if (!mounted) return;
     // Google, or e-mail (password for the review account, otherwise a
     // sign-in link), on its own page.
     if (auth.account == null) {

@@ -225,7 +225,10 @@ class _EducationAppState extends State<EducationApp>
       redirect: (context, s) {
         final path = s.uri.path;
         final gate = widget.accountGate;
-        if (gate && !state.accountReady) {
+        // Signing in from the family area's Account card: stay on the page
+        // (it shows its own progress and a notice), not the child's home.
+        final inFamily = path.startsWith('/family') && state.familyUnlocked;
+        if (gate && !state.accountReady && !inFamily) {
           // The welcome and sign-in pages show their own loading cover.
           return ['/loading', '/welcome', '/gate'].contains(path)
               ? null
@@ -233,7 +236,10 @@ class _EducationAppState extends State<EducationApp>
         }
         if (path == '/loading') return state.active == null ? '/welcome' : '/';
         if (state.active == null && path != '/welcome') return '/welcome';
-        if (gate && path != '/welcome' && !state.accountGatePassed) {
+        if (gate &&
+            path != '/welcome' &&
+            !inFamily &&
+            !state.accountGatePassed) {
           return path == '/gate' ? null : '/gate';
         }
         if (path == '/gate') return '/';

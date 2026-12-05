@@ -92,6 +92,61 @@ class AppleSignInButton extends StatelessWidget {
   );
 }
 
+/// Any other action on the Account page (sign out, sync, manage the
+/// subscription): full width, the same height and pill shape as the Apple
+/// and Google buttons, white with a thin grey border.
+class AccountActionButton extends StatelessWidget {
+  final String label;
+  final IconData icon;
+  final VoidCallback? onPressed;
+  const AccountActionButton({
+    super.key,
+    required this.label,
+    required this.icon,
+    this.onPressed,
+  });
+
+  @override
+  Widget build(BuildContext context) => SizedBox(
+    width: double.infinity,
+    height: 56,
+    child: OutlinedButton(
+      onPressed: onPressed,
+      style: OutlinedButton.styleFrom(
+        backgroundColor: Colors.white,
+        foregroundColor: const Color(0xFF1F1F1F),
+        disabledForegroundColor: SegColors.inkSoft,
+        side: const BorderSide(color: Color(0xFF747775)),
+        shape: RoundedRectangleBorder(
+          borderRadius: BorderRadius.circular(SegRadius.pill),
+        ),
+        padding: const EdgeInsets.symmetric(horizontal: SegSpace.s4),
+      ),
+      child: Row(
+        mainAxisAlignment: MainAxisAlignment.center,
+        children: [
+          Icon(icon, size: 22),
+          const SizedBox(width: SegSpace.s3),
+          Flexible(
+            child: Text(
+              label,
+              maxLines: 1,
+              overflow: TextOverflow.ellipsis,
+              style: SegText.label.copyWith(
+                color: onPressed == null
+                    ? SegColors.inkSoft
+                    : const Color(0xFF1F1F1F),
+                fontWeight: FontWeight.w700,
+                fontSize: 17,
+              ),
+            ),
+          ),
+        ],
+      ),
+    ),
+  );
+}
+
 /// The Google "G": four coloured arcs and the blue bar.
 class _GoogleGPainter extends CustomPainter {
   const _GoogleGPainter();

@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
 import '../../app/app_state.dart';
 import '../../app/theme/tokens.dart';
+import '../../app/ui/google_sign_in_button.dart';
 import '../../app/ui/components.dart';
 import '../../core/auth/family_auth.dart';
 import '../../core/entitlement/billing_repository.dart';
@@ -91,11 +92,10 @@ class AccountInfoCard extends StatelessWidget {
                 style: SegText.caption.copyWith(color: SegColors.inkSoft),
               ),
               const SizedBox(height: SegSpace.s2),
-              SegButton(
+              AccountActionButton(
                 key: const ValueKey('account-manage-subscription'),
                 label: l10n.subscriptionManage,
                 icon: Icons.open_in_new_rounded,
-                secondary: true,
                 onPressed: BillingProducts.openManageSubscriptions,
               ),
             ],

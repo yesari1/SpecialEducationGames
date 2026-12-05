@@ -165,6 +165,15 @@ class AppLocalizationsTr extends AppLocalizations {
   String get familyAccountSignedIn => 'Google hesabına giriş yapıldı.';
 
   @override
+  String get familyAccountSignedInApple => 'Apple hesabına giriş yapıldı.';
+
+  @override
+  String get familyAccountSignedInEmail => 'E-postayla giriş yapıldı.';
+
+  @override
+  String get familyAccountSignInDone => 'Giriş yapıldı.';
+
+  @override
   String get familyAccountLocalProgress =>
       'Ayrıntılı ilerleme bu cihazda saklanır. Günlük özet paylaşımı aşağıda ayrı izin gerektirir.';
 
@@ -273,7 +282,7 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get summarySyncRequirements =>
-      'Eşitlemek için ebeveyn erişimi, bir profil ve Google girişi gerekir.';
+      'Eşitlemek için ebeveyn erişimi, bir profil ve hesap girişi gerekir.';
 
   @override
   String get summarySyncConsent =>
@@ -886,7 +895,7 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get accountDeleteHelpBody =>
-      'Yukarıdaki \"Hesabı ve bulut verilerini sil\"e dokunun ve Google hesabınızla onaylayın. Aile kaydı, çocuk profilleri ve günlük özetler buluttan silinir. Uygulamaya erişemiyorsanız: yesastudio.com/ozel-egitim-oyunlari/delete-account';
+      'Yukarıdaki \"Hesabı ve bulut verilerini sil\"e dokunun ve giriş yaptığınız hesapla (Apple ya da Google) onaylayın. Aile kaydı, çocuk profilleri ve günlük özetler buluttan silinir. Uygulamaya erişemiyorsanız: yesastudio.com/ozel-egitim-oyunlari/delete-account';
 
   @override
   String get accountPlanMonthly => 'Premium · aylık';
@@ -1147,7 +1156,7 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get familyAccountDeleteBody =>
-      'Google hesabınıza bağlı aile hesabı ve buluttaki öğrenme özetleri kalıcı olarak silinir. Önce Google ile yeniden doğrulama istenir. Bu cihazdaki profiller ve ilerleme silinmez; onları uygulamayı kaldırarak silebilirsiniz.';
+      'Aile hesabı ve buluttaki öğrenme özetleri kalıcı olarak silinir. Önce giriş yaptığınız hesapla bir kez daha onaylamanız istenir. Bu cihazdaki profiller ve ilerleme silinmez; onları uygulamayı kaldırarak silebilirsiniz.';
 
   @override
   String get familyAccountDeleteConfirm => 'Kalıcı olarak sil';

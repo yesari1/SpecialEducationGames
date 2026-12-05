@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import '../../app/ui/components.dart';
+import '../../app/ui/google_sign_in_button.dart';
 import '../../app/ui/page_navigation.dart';
 import '../../core/auth/family_account_deletion_coordinator.dart';
 import '../../core/auth/family_auth.dart';
@@ -61,6 +62,15 @@ class _FamilyAccountCardState extends State<FamilyAccountCard> {
     super.dispose();
   }
 
+  /// Signs in and stays on this page with a notice (no jump to the
+  /// child's home).
+  Future<void> _signIn(Future<void> Function() signIn) async {
+    await signIn();
+    if (!mounted || widget.auth.account == null) return;
+    final l10n = scopedLocalizations(context, widget.turkish ? 'tr' : 'en');
+    showNotice(context, l10n.familyAccountSignInDone);
+  }
+
   Future<void> _delete(AppLocalizations l10n) async {
     final deletion = widget.deletion;
     if (deletion == null || deletion.busy) return;
@@ -111,7 +121,11 @@ class _FamilyAccountCardState extends State<FamilyAccountCard> {
             ),
             if (widget.auth.account != null) ...[
               const SizedBox(height: 8),
-              Text(l10n.familyAccountSignedIn),
+              Text(switch (widget.auth.account!.provider) {
+                'apple.com' => l10n.familyAccountSignedInApple,
+                'password' => l10n.familyAccountSignedInEmail,
+                _ => l10n.familyAccountSignedIn,
+              }),
             ],
           ]),
           _pageContent([
@@ -126,28 +140,48 @@ class _FamilyAccountCardState extends State<FamilyAccountCard> {
           _pageContent([
             if (widget.auth.busy)
               const LinearProgressIndicator()
-            else
-              SegButton(
-                label: widget.auth.account == null
-                    ? l10n.familyAccountSignIn
-                    : l10n.familyAccountSignOut,
-                icon: widget.auth.account == null
-                    ? Icons.account_circle_outlined
-                    : Icons.logout,
-                onPressed: widget.auth.account == null
-                    ? widget.auth.signIn
-                    : widget.auth.signOut,
+            else if (widget.auth.account == null) ...[
+              // Same width and shape as on the sign-in page; iOS: Apple
+              // first (App Store 4.8).
+              if (widget.auth.appleAvailable) ...[
+                SizedBox(
+                  width: double.infinity,
+                  child: AppleSignInButton(
+                    key: const ValueKey('family-account-apple'),
+                    label: l10n.appleSignIn,
+                    onPressed: () => _signIn(widget.auth.signInWithApple),
+                  ),
+                ),
+                const SizedBox(height: 12),
+              ],
+              SizedBox(
+                width: double.infinity,
+                child: GoogleSignInButton(
+                  key: const ValueKey('family-account-google'),
+                  label: l10n.familyAccountSignIn,
+                  onPressed: () => _signIn(widget.auth.signIn),
+                ),
+              ),
+            ] else
+              AccountActionButton(
+                key: const ValueKey('family-account-sign-out'),
+                label: l10n.familyAccountSignOut,
+                icon: Icons.logout_rounded,
+                onPressed: widget.auth.signOut,
               ),
           ]),
           if (widget.auth.account != null && widget.deletion != null)
             _pageContent([
-              TextButton.icon(
-                key: const ValueKey('family-account-delete'),
-                onPressed: widget.auth.busy ? null : () => _delete(l10n),
-                icon: const Icon(Icons.delete_outline_rounded),
-                label: Text(l10n.familyAccountDelete),
-                style: TextButton.styleFrom(
-                  foregroundColor: const Color(0xFFB3261E),
+              SizedBox(
+                width: double.infinity,
+                child: TextButton.icon(
+                  key: const ValueKey('family-account-delete'),
+                  onPressed: widget.auth.busy ? null : () => _delete(l10n),
+                  icon: const Icon(Icons.delete_outline_rounded),
+                  label: Text(l10n.familyAccountDelete),
+                  style: TextButton.styleFrom(
+                    foregroundColor: const Color(0xFFB3261E),
+                  ),
                 ),
               ),
             ]),

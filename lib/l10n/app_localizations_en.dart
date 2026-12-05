@@ -165,6 +165,15 @@ class AppLocalizationsEn extends AppLocalizations {
   String get familyAccountSignedIn => 'Signed in with Google.';
 
   @override
+  String get familyAccountSignedInApple => 'Signed in with Apple.';
+
+  @override
+  String get familyAccountSignedInEmail => 'Signed in with e-mail.';
+
+  @override
+  String get familyAccountSignInDone => 'You\'re signed in.';
+
+  @override
   String get familyAccountLocalProgress =>
       'Detailed progress stays on this device. Daily summary sharing requires separate permission below.';
 
@@ -273,7 +282,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get summarySyncRequirements =>
-      'Parent access, a profile and Google sign-in are required to sync.';
+      'Parent access, a profile and a signed-in account are required to sync.';
 
   @override
   String get summarySyncConsent =>
@@ -895,7 +904,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get accountDeleteHelpBody =>
-      'Tap \"Delete account and cloud data\" above and confirm with your Google account. The family record, child profiles and daily summaries are deleted from the cloud. If you cannot open the app: yesastudio.com/ozel-egitim-oyunlari/delete-account';
+      'Tap \"Delete account and cloud data\" above and confirm with the account you signed in with (Apple or Google). The family record, child profiles and daily summaries are deleted from the cloud. If you cannot open the app: yesastudio.com/ozel-egitim-oyunlari/delete-account';
 
   @override
   String get accountPlanMonthly => 'Premium · monthly';
@@ -1170,7 +1179,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get familyAccountDeleteBody =>
-      'The family account linked to your Google account and the learning summaries in the cloud are deleted permanently. You will be asked to confirm with Google first. Profiles and progress on this device are not deleted; uninstall the app to remove them.';
+      'The family account and the learning summaries in the cloud are deleted permanently. You will be asked to confirm with the account you signed in with first. Profiles and progress on this device are not deleted; uninstall the app to remove them.';
 
   @override
   String get familyAccountDeleteConfirm => 'Delete permanently';
