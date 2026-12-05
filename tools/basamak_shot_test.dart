@@ -131,6 +131,7 @@ void main() {
             await state.selectProfile(
               state.profiles.firstWhere((p) => p.nickname == 'Ayşe'),
             );
+            state.lockFamily(); // Ends the real five-minute parent timer.
           },
         );
         expect(state.activeSurvey['gender'], 'girl');
@@ -237,7 +238,9 @@ void main() {
         await shot(FamilyScreen(state: state), lang, 'family/report-$lang');
       }
     }
-    state.dispose();
+    state
+      ..lockFamily()
+      ..dispose();
     tester.view.resetPhysicalSize();
     tester.view.resetDevicePixelRatio();
   }, variant: TargetPlatformVariant.only(TargetPlatform.linux), timeout: const Timeout(Duration(hours: 2)));
