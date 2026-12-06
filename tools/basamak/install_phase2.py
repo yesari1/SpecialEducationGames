@@ -60,6 +60,23 @@ def tall_crate(crate, factor=2.4):
     return out, top.height
 
 
+def front_lip(crate):
+    """The row where the front wall's lip starts: below the dark inside of
+    the open top, along the middle column of the crate."""
+    x = crate.width // 2
+    seen_dark = False
+    for y in range(crate.height):
+        r, g, b, a = crate.getpixel((x, y))
+        if a < 200:
+            continue
+        dark = g < 140
+        if dark:
+            seen_dark = True
+        elif seen_dark:
+            return y
+    raise ValueError('no lip')
+
+
 def box_pictures():
     """The crate with the ball in, on, under and next to it (1024 WebP),
     all at the same scale and place."""
@@ -82,15 +99,25 @@ def box_pictures():
     mid = cx + (cw - bw) // 2
     for name in ('in', 'on', 'under', 'next'):
         im = Image.new('RGBA', (S, S), (0, 0, 0, 0))
-        if name == 'in':  # the top of the ball shows over the front edge
-            im.alpha_composite(ball, (mid, cy - int(ball.height * .45)))
+        if name == 'in':
+            # The ball sits down in the box: it covers the dark inside and the
+            # back rim, and only the front wall (from the lip down) hides its
+            # lower half (Yunus, 6 Dec: drawn behind the inside it looked as
+            # if it were behind the box).
+            lip = cy + front_lip(crate)
+            im.alpha_composite(crate, (cx, cy))
+            top = lip - int(ball.height * .58)
+            part = ball.crop((0, 0, ball.width, lip - top))
+            im.alpha_composite(part, (mid, top))
+        elif name == 'under':
+            # Smaller, on the floor between the legs: the legs stand in front
+            # of it, so it reads as under the box, not in front of it.
+            small = ball.resize((int(bw * .78), int(ball.height * .78)), Image.LANCZOS)
+            im.alpha_composite(small, (cx + (cw - small.width) // 2, floor - small.height))
             im.alpha_composite(crate, (cx, cy))
         elif name == 'on':
             im.alpha_composite(crate, (cx, cy))
             im.alpha_composite(ball, (mid, cy + int(body * .17) - ball.height))
-        elif name == 'under':
-            im.alpha_composite(crate, (cx, cy))
-            im.alpha_composite(ball, (mid, floor - ball.height))
         else:
             im.alpha_composite(crate, (cx, cy))
             im.alpha_composite(ball, (cx + cw + int(S * .06), floor - ball.height))
