@@ -922,6 +922,7 @@ class PairTemplate extends GameTemplate {
                   : poolIds.contains(r.target)) &&
               (r.who == null || r.who == ctx.who) &&
               (r.theme == null || r.theme == ctx.themeId) &&
+              (r.minChoices == null || ctx.choiceCount >= r.minChoices!) &&
               (r.stimulus == null || ctx.content.anyItem(r.stimulus!) != null),
         )
         .toList();
@@ -1459,7 +1460,9 @@ abstract final class TemplateRegistry {
     'G92' ||
     'G93' ||
     'G94' ||
-    'G97' => const PairTemplate(),
+    'G97' ||
+    'G102' ||
+    'G103' => const PairTemplate(),
     'G75' => const EchoTemplate(),
     'G76' => const FreePlayTemplate(),
     'G62' ||

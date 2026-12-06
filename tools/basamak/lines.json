@@ -4608,6 +4608,954 @@
     "kind": "sentence"
   },
   {
+    "path": "assets/audio/tr/money/clock_selected.mp3",
+    "lang": "tr",
+    "text": "Saat. Saatin kaç olduğunu gösterir.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/money/clock_selected.mp3",
+    "lang": "en",
+    "text": "A clock. It shows us the time.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/money/clock_which.mp3",
+    "lang": "tr",
+    "text": "Saat hangisi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/money/clock_which.mp3",
+    "lang": "en",
+    "text": "Which one is the clock?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/money/hour_hand_selected.mp3",
+    "lang": "tr",
+    "text": "Akrep. Kısa kol saati gösterir.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/money/hour_hand_selected.mp3",
+    "lang": "en",
+    "text": "The hour hand. The short hand shows the hour.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/money/hour_hand_which.mp3",
+    "lang": "tr",
+    "text": "Akrep hangisi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/money/hour_hand_which.mp3",
+    "lang": "en",
+    "text": "Which one is the hour hand?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/money/minute_hand_selected.mp3",
+    "lang": "tr",
+    "text": "Yelkovan. Uzun kol dakikayı gösterir.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/money/minute_hand_selected.mp3",
+    "lang": "en",
+    "text": "The minute hand. The long hand shows the minutes.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/money/minute_hand_which.mp3",
+    "lang": "tr",
+    "text": "Yelkovan hangisi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/money/minute_hand_which.mp3",
+    "lang": "en",
+    "text": "Which one is the minute hand?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/money/clock_3_selected.mp3",
+    "lang": "tr",
+    "text": "Saat üç. Akrep üçte, yelkovan on ikide.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/money/clock_3_selected.mp3",
+    "lang": "en",
+    "text": "Three o'clock. The short hand points to three, the long hand to twelve.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/money/clock_3_which.mp3",
+    "lang": "tr",
+    "text": "Saat üç hangisi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/money/clock_3_which.mp3",
+    "lang": "en",
+    "text": "Which one says three o'clock?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/money/clock_6_selected.mp3",
+    "lang": "tr",
+    "text": "Saat altı. Akrep altıda, yelkovan on ikide.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/money/clock_6_selected.mp3",
+    "lang": "en",
+    "text": "Six o'clock. The short hand points to six, the long hand to twelve.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/money/clock_6_which.mp3",
+    "lang": "tr",
+    "text": "Saat altı hangisi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/money/clock_6_which.mp3",
+    "lang": "en",
+    "text": "Which one says six o'clock?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/money/clock_9_selected.mp3",
+    "lang": "tr",
+    "text": "Saat dokuz. Akrep dokuzda, yelkovan on ikide.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/money/clock_9_selected.mp3",
+    "lang": "en",
+    "text": "Nine o'clock. The short hand points to nine, the long hand to twelve.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/money/clock_9_which.mp3",
+    "lang": "tr",
+    "text": "Saat dokuz hangisi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/money/clock_9_which.mp3",
+    "lang": "en",
+    "text": "Which one says nine o'clock?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/money/clock_12_selected.mp3",
+    "lang": "tr",
+    "text": "Saat on iki. Akrep de yelkovan da on ikide.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/money/clock_12_selected.mp3",
+    "lang": "en",
+    "text": "Twelve o'clock. Both hands point to twelve.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/money/clock_12_which.mp3",
+    "lang": "tr",
+    "text": "Saat on iki hangisi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/money/clock_12_which.mp3",
+    "lang": "en",
+    "text": "Which one says twelve o'clock?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/clock/h1.mp3",
+    "lang": "tr",
+    "text": "Saat bir.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/clock/h1.mp3",
+    "lang": "en",
+    "text": "One o'clock.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G102_h1.mp3",
+    "lang": "tr",
+    "text": "Hangisinde saat bir?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G102_h1.mp3",
+    "lang": "en",
+    "text": "Which clock says one o'clock?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/clock/h1_30.mp3",
+    "lang": "tr",
+    "text": "Saat bir buçuk.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/clock/h1_30.mp3",
+    "lang": "en",
+    "text": "Half past one.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G102_h1_30.mp3",
+    "lang": "tr",
+    "text": "Hangisinde saat bir buçuk?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G102_h1_30.mp3",
+    "lang": "en",
+    "text": "Which clock says half past one?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/clock/h2.mp3",
+    "lang": "tr",
+    "text": "Saat iki.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/clock/h2.mp3",
+    "lang": "en",
+    "text": "Two o'clock.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G102_h2.mp3",
+    "lang": "tr",
+    "text": "Hangisinde saat iki?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G102_h2.mp3",
+    "lang": "en",
+    "text": "Which clock says two o'clock?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/clock/h2_30.mp3",
+    "lang": "tr",
+    "text": "Saat iki buçuk.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/clock/h2_30.mp3",
+    "lang": "en",
+    "text": "Half past two.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G102_h2_30.mp3",
+    "lang": "tr",
+    "text": "Hangisinde saat iki buçuk?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G102_h2_30.mp3",
+    "lang": "en",
+    "text": "Which clock says half past two?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/clock/h3.mp3",
+    "lang": "tr",
+    "text": "Saat üç.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/clock/h3.mp3",
+    "lang": "en",
+    "text": "Three o'clock.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G102_h3.mp3",
+    "lang": "tr",
+    "text": "Hangisinde saat üç?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G102_h3.mp3",
+    "lang": "en",
+    "text": "Which clock says three o'clock?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/clock/h3_30.mp3",
+    "lang": "tr",
+    "text": "Saat üç buçuk.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/clock/h3_30.mp3",
+    "lang": "en",
+    "text": "Half past three.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G102_h3_30.mp3",
+    "lang": "tr",
+    "text": "Hangisinde saat üç buçuk?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G102_h3_30.mp3",
+    "lang": "en",
+    "text": "Which clock says half past three?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/clock/h4.mp3",
+    "lang": "tr",
+    "text": "Saat dört.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/clock/h4.mp3",
+    "lang": "en",
+    "text": "Four o'clock.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G102_h4.mp3",
+    "lang": "tr",
+    "text": "Hangisinde saat dört?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G102_h4.mp3",
+    "lang": "en",
+    "text": "Which clock says four o'clock?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/clock/h4_30.mp3",
+    "lang": "tr",
+    "text": "Saat dört buçuk.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/clock/h4_30.mp3",
+    "lang": "en",
+    "text": "Half past four.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G102_h4_30.mp3",
+    "lang": "tr",
+    "text": "Hangisinde saat dört buçuk?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G102_h4_30.mp3",
+    "lang": "en",
+    "text": "Which clock says half past four?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/clock/h5.mp3",
+    "lang": "tr",
+    "text": "Saat beş.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/clock/h5.mp3",
+    "lang": "en",
+    "text": "Five o'clock.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G102_h5.mp3",
+    "lang": "tr",
+    "text": "Hangisinde saat beş?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G102_h5.mp3",
+    "lang": "en",
+    "text": "Which clock says five o'clock?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/clock/h5_30.mp3",
+    "lang": "tr",
+    "text": "Saat beş buçuk.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/clock/h5_30.mp3",
+    "lang": "en",
+    "text": "Half past five.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G102_h5_30.mp3",
+    "lang": "tr",
+    "text": "Hangisinde saat beş buçuk?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G102_h5_30.mp3",
+    "lang": "en",
+    "text": "Which clock says half past five?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/clock/h6.mp3",
+    "lang": "tr",
+    "text": "Saat altı.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/clock/h6.mp3",
+    "lang": "en",
+    "text": "Six o'clock.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G102_h6.mp3",
+    "lang": "tr",
+    "text": "Hangisinde saat altı?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G102_h6.mp3",
+    "lang": "en",
+    "text": "Which clock says six o'clock?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/clock/h6_30.mp3",
+    "lang": "tr",
+    "text": "Saat altı buçuk.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/clock/h6_30.mp3",
+    "lang": "en",
+    "text": "Half past six.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G102_h6_30.mp3",
+    "lang": "tr",
+    "text": "Hangisinde saat altı buçuk?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G102_h6_30.mp3",
+    "lang": "en",
+    "text": "Which clock says half past six?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/clock/h7.mp3",
+    "lang": "tr",
+    "text": "Saat yedi.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/clock/h7.mp3",
+    "lang": "en",
+    "text": "Seven o'clock.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G102_h7.mp3",
+    "lang": "tr",
+    "text": "Hangisinde saat yedi?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G102_h7.mp3",
+    "lang": "en",
+    "text": "Which clock says seven o'clock?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/clock/h7_30.mp3",
+    "lang": "tr",
+    "text": "Saat yedi buçuk.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/clock/h7_30.mp3",
+    "lang": "en",
+    "text": "Half past seven.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G102_h7_30.mp3",
+    "lang": "tr",
+    "text": "Hangisinde saat yedi buçuk?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G102_h7_30.mp3",
+    "lang": "en",
+    "text": "Which clock says half past seven?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/clock/h8.mp3",
+    "lang": "tr",
+    "text": "Saat sekiz.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/clock/h8.mp3",
+    "lang": "en",
+    "text": "Eight o'clock.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G102_h8.mp3",
+    "lang": "tr",
+    "text": "Hangisinde saat sekiz?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G102_h8.mp3",
+    "lang": "en",
+    "text": "Which clock says eight o'clock?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/clock/h8_30.mp3",
+    "lang": "tr",
+    "text": "Saat sekiz buçuk.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/clock/h8_30.mp3",
+    "lang": "en",
+    "text": "Half past eight.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G102_h8_30.mp3",
+    "lang": "tr",
+    "text": "Hangisinde saat sekiz buçuk?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G102_h8_30.mp3",
+    "lang": "en",
+    "text": "Which clock says half past eight?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/clock/h9.mp3",
+    "lang": "tr",
+    "text": "Saat dokuz.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/clock/h9.mp3",
+    "lang": "en",
+    "text": "Nine o'clock.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G102_h9.mp3",
+    "lang": "tr",
+    "text": "Hangisinde saat dokuz?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G102_h9.mp3",
+    "lang": "en",
+    "text": "Which clock says nine o'clock?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/clock/h9_30.mp3",
+    "lang": "tr",
+    "text": "Saat dokuz buçuk.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/clock/h9_30.mp3",
+    "lang": "en",
+    "text": "Half past nine.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G102_h9_30.mp3",
+    "lang": "tr",
+    "text": "Hangisinde saat dokuz buçuk?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G102_h9_30.mp3",
+    "lang": "en",
+    "text": "Which clock says half past nine?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/clock/h10.mp3",
+    "lang": "tr",
+    "text": "Saat on.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/clock/h10.mp3",
+    "lang": "en",
+    "text": "Ten o'clock.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G102_h10.mp3",
+    "lang": "tr",
+    "text": "Hangisinde saat on?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G102_h10.mp3",
+    "lang": "en",
+    "text": "Which clock says ten o'clock?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/clock/h10_30.mp3",
+    "lang": "tr",
+    "text": "Saat on buçuk.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/clock/h10_30.mp3",
+    "lang": "en",
+    "text": "Half past ten.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G102_h10_30.mp3",
+    "lang": "tr",
+    "text": "Hangisinde saat on buçuk?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G102_h10_30.mp3",
+    "lang": "en",
+    "text": "Which clock says half past ten?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/clock/h11.mp3",
+    "lang": "tr",
+    "text": "Saat on bir.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/clock/h11.mp3",
+    "lang": "en",
+    "text": "Eleven o'clock.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G102_h11.mp3",
+    "lang": "tr",
+    "text": "Hangisinde saat on bir?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G102_h11.mp3",
+    "lang": "en",
+    "text": "Which clock says eleven o'clock?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/clock/h11_30.mp3",
+    "lang": "tr",
+    "text": "Saat on bir buçuk.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/clock/h11_30.mp3",
+    "lang": "en",
+    "text": "Half past eleven.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G102_h11_30.mp3",
+    "lang": "tr",
+    "text": "Hangisinde saat on bir buçuk?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G102_h11_30.mp3",
+    "lang": "en",
+    "text": "Which clock says half past eleven?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/clock/h12.mp3",
+    "lang": "tr",
+    "text": "Saat on iki.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/clock/h12.mp3",
+    "lang": "en",
+    "text": "Twelve o'clock.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G102_h12.mp3",
+    "lang": "tr",
+    "text": "Hangisinde saat on iki?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G102_h12.mp3",
+    "lang": "en",
+    "text": "Which clock says twelve o'clock?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/clock/h12_30.mp3",
+    "lang": "tr",
+    "text": "Saat on iki buçuk.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/clock/h12_30.mp3",
+    "lang": "en",
+    "text": "Half past twelve.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G102_h12_30.mp3",
+    "lang": "tr",
+    "text": "Hangisinde saat on iki buçuk?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G102_h12_30.mp3",
+    "lang": "en",
+    "text": "Which clock says half past twelve?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/time/morning.mp3",
+    "lang": "tr",
+    "text": "Sabah!",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/en/time/morning.mp3",
+    "lang": "en",
+    "text": "Morning.",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/tr/time/noon.mp3",
+    "lang": "tr",
+    "text": "Öğlen!",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/en/time/noon.mp3",
+    "lang": "en",
+    "text": "Midday.",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/tr/time/evening.mp3",
+    "lang": "tr",
+    "text": "Akşam!",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/en/time/evening.mp3",
+    "lang": "en",
+    "text": "Evening.",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/tr/time/night.mp3",
+    "lang": "tr",
+    "text": "Gece!",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/en/time/night.mp3",
+    "lang": "en",
+    "text": "Night.",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/tr/meal/breakfast.mp3",
+    "lang": "tr",
+    "text": "Kahvaltı!",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/en/meal/breakfast.mp3",
+    "lang": "en",
+    "text": "Breakfast.",
+    "kind": "word"
+  },
+  {
+    "path": "assets/audio/tr/meal/lunch.mp3",
+    "lang": "tr",
+    "text": "Öğle yemeği.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/meal/lunch.mp3",
+    "lang": "en",
+    "text": "Lunch.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/meal/dinner.mp3",
+    "lang": "tr",
+    "text": "Akşam yemeği.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/meal/dinner.mp3",
+    "lang": "en",
+    "text": "Dinner.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G103_breakfast.mp3",
+    "lang": "tr",
+    "text": "Kahvaltıyı ne zaman yaparız?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G103_breakfast.mp3",
+    "lang": "en",
+    "text": "When do we have breakfast?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G103_breakfast_done.mp3",
+    "lang": "tr",
+    "text": "Sabah kahvaltı yaparız.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G103_breakfast_done.mp3",
+    "lang": "en",
+    "text": "We have breakfast in the morning.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G103_lunch.mp3",
+    "lang": "tr",
+    "text": "Öğle yemeğini ne zaman yeriz?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G103_lunch.mp3",
+    "lang": "en",
+    "text": "When do we have lunch?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G103_lunch_done.mp3",
+    "lang": "tr",
+    "text": "Öğlen öğle yemeği yeriz.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G103_lunch_done.mp3",
+    "lang": "en",
+    "text": "We have lunch at midday.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G103_dinner.mp3",
+    "lang": "tr",
+    "text": "Akşam yemeğini ne zaman yeriz?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G103_dinner.mp3",
+    "lang": "en",
+    "text": "When do we have dinner?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G103_dinner_done.mp3",
+    "lang": "tr",
+    "text": "Akşam yemeğini akşam yeriz.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G103_dinner_done.mp3",
+    "lang": "en",
+    "text": "We have dinner in the evening.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G103_sleep.mp3",
+    "lang": "tr",
+    "text": "Ne zaman uyuruz?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G103_sleep.mp3",
+    "lang": "en",
+    "text": "When do we go to sleep?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G103_sleep_done.mp3",
+    "lang": "tr",
+    "text": "Gece uyuruz.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G103_sleep_done.mp3",
+    "lang": "en",
+    "text": "We sleep at night.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G103_moon.mp3",
+    "lang": "tr",
+    "text": "Ay ile yıldızları ne zaman görürüz?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G103_moon.mp3",
+    "lang": "en",
+    "text": "When do we see the moon and the stars?",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/tr/pairs/G103_moon_done.mp3",
+    "lang": "tr",
+    "text": "Ay ile yıldızları gece görürüz.",
+    "kind": "sentence"
+  },
+  {
+    "path": "assets/audio/en/pairs/G103_moon_done.mp3",
+    "lang": "en",
+    "text": "We see the moon and the stars at night.",
+    "kind": "sentence"
+  },
+  {
     "path": "assets/audio/tr/letters/a_selected.mp3",
     "lang": "tr",
     "text": "A harfi.",

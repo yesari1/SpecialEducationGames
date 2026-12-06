@@ -695,19 +695,6 @@ class _ThemeScreenState extends State<ThemeScreen> {
     final tier = s.difficultyOverride == 'auto'
         ? difficulty
         : Difficulty.values.byName(s.difficultyOverride);
-    final hero = s.content.items.firstWhere((x) => x.id == t.hero);
-    // Each game card shows a different object from the theme for variety.
-    final faces = [
-      hero,
-      ...s.content.items.where(
-        (x) =>
-            x.theme == t.id &&
-            x.id != hero.id &&
-            (x.images.isNotEmpty ||
-                const {'numbers', 'colors', 'shapes'}.contains(t.id)) &&
-            x.slug != '0',
-      ),
-    ];
     final listed = s.gamesForTheme(t.id).toList();
     final survey = s.activeSurvey;
     // A chosen step (Basamak) brings its own games forward, after "Öğren".
@@ -843,12 +830,8 @@ class _ThemeScreenState extends State<ThemeScreen> {
                             theme: t,
                             title: g.name(s.locale),
                             subtitle: '',
-                            visual: ItemVisual(
-                              gameFace(s.content, t.id, g.id) ??
-                                  faces[i % faces.length],
-                              alignment: Alignment.bottomCenter,
-                            ),
-                            modeIcon: g.id == 'G01' ? null : gameIcon(g.id),
+                            visual: gameCardPicture(t.id, g.id),
+                            normalizedVisual: true,
                             locked: locked || contentUnavailable,
                             tapSound: false,
                             onTap: () {
@@ -888,137 +871,19 @@ class _ThemeScreenState extends State<ThemeScreen> {
   }
 }
 
-/// The picture on a game's card when the game has a subject of its own (a
-/// toothbrush for brushing teeth, the child for the games about the body);
-/// other games show an object of the theme. Pictures of the child follow the
-/// profile (Ali or Ayşe) like everywhere else.
-ContentItem? gameFace(
-  ContentRepository content,
-  String themeId,
-  String gameId,
-) {
-  const child = 'assets/images/wear/boy.webp';
-  const face = 'assets/images/wear/ali_face.webp';
-  const body = 'assets/images/wear/ali_full.webp';
-  final picture = switch ((themeId, gameId)) {
-    ('body', 'G02') => face,
-    ('body', 'G01') => body,
-    ('body', 'G14') => face,
-    ('body', 'G47') => body,
-    ('body', 'G48') => child,
-    ('emotions', 'G44') => 'assets/images/need/toothache.webp',
-    ('emotions', 'G45') => 'assets/images/faces/elif_happy.webp',
-    ('emotions', 'G84') => 'assets/images/gaze/left.webp',
-    _ => null,
-  };
-  if (picture != null) {
-    return ContentItem.fromJson({
-      'id': 'card.$themeId.$gameId',
-      'theme': 'extra',
-      'tier': 'easy',
-      'name': {'tr': '', 'en': ''},
-      'images': [picture],
-    });
-  }
-  final id = const {
-    'G60': 'cleaning.toothbrush',
-    'G61': 'cleaning.tap',
-    'G62': 'cleaning.towel',
-    'G63': 'wear.boy',
-    'G64': 'weather.sun',
-    'G49': 'wear.socks',
-    'G65': 'fruit.strawberry',
-    'G66': 'kitchen.plate',
-    'G67': 'kitchen.fridge',
-    'G68': 'use.stethoscope',
-    'G69': 'need.cat_tree',
-    'G70': 'place.hospital',
-    'G71': 'grow.can',
-    'G72': 'season.blossom',
-    'G73': 'nature.rainbow',
-    'G77': 'emoji.happy',
-    'G81': 'answer.yes',
-    'G83': 'place_box.in',
-    'G85': 'actions.clap',
-    'G86': 'room.bedroom',
-    'G87': 'answer.yes',
-    'G90': 'shape3d.block',
-    'G92': 'concepts.hot',
-    'G93': 'concepts.big',
-    'G94': 'cleaning.toothbrush',
-  }[gameId];
-  return id == null ? null : content.anyItem(id);
-}
-
-IconData gameIcon(String id) => switch (id) {
-  'G02' => Icons.style_rounded,
-  'G10' => Icons.volume_up_rounded,
-  'G14' => Icons.copy_rounded,
-  'G33' => Icons.numbers_rounded,
-  'G35' => Icons.arrow_forward_rounded,
-  'G36' => Icons.balance_rounded,
-  'G55' => Icons.touch_app_rounded,
-  'G04' => Icons.category_rounded,
-  'G15' => Icons.dark_mode_rounded,
-  'G17' => Icons.highlight_alt_rounded,
-  'G23' => Icons.shopping_basket_rounded,
-  'G37' => Icons.looks_3_rounded,
-  'G38' => Icons.add_shopping_cart_rounded,
-  'G11' => Icons.hearing_rounded,
-  'G40' => Icons.palette_rounded,
-  'G41' => Icons.shopping_basket_rounded,
-  'G42' => Icons.format_paint_rounded,
-  'G43' => Icons.category_rounded,
-  'G44' => Icons.photo_rounded,
-  'G45' => Icons.people_rounded,
-  'G46' => Icons.hearing_rounded,
-  'G47' => Icons.accessibility_new_rounded,
-  'G48' => Icons.lightbulb_rounded,
-  'G49' => Icons.checkroom_rounded,
-  'G60' => Icons.brush_rounded,
-  'G61' => Icons.wash_rounded,
-  'G62' => Icons.help_rounded,
-  'G63' => Icons.checkroom_rounded,
-  'G64' => Icons.wb_sunny_rounded,
-  'G65' => Icons.restaurant_rounded,
-  'G66' => Icons.dinner_dining_rounded,
-  'G67' => Icons.kitchen_rounded,
-  'G68' => Icons.handyman_rounded,
-  'G69' => Icons.volunteer_activism_rounded,
-  'G70' => Icons.location_on_rounded,
-  'G71' => Icons.local_florist_rounded,
-  'G72' => Icons.park_rounded,
-  'G73' => Icons.cloud_rounded,
-  'G74' => Icons.hearing_rounded,
-  'G75' => Icons.touch_app_rounded,
-  'G76' => Icons.music_note_rounded,
-  'G77' => Icons.emoji_emotions_rounded,
-  'G78' => Icons.touch_app_rounded,
-  'G79' => Icons.grid_view_rounded,
-  'G80' => Icons.vertical_split_rounded,
-  'G81' => Icons.thumbs_up_down_rounded,
-  'G82' => Icons.format_list_numbered_rounded,
-  'G83' => Icons.inventory_2_rounded,
-  'G84' => Icons.visibility_rounded,
-  'G85' => Icons.accessibility_new_rounded,
-  'G86' => Icons.bed_rounded,
-  'G87' => Icons.health_and_safety_rounded,
-  'G88' => Icons.gesture_rounded,
-  'G89' => Icons.draw_rounded,
-  'G90' => Icons.view_in_ar_rounded,
-  'G91' => Icons.stacked_bar_chart_rounded,
-  'G92' => Icons.compare_arrows_rounded,
-  'G93' => Icons.help_rounded,
-  'G94' => Icons.back_hand_rounded,
-  'G95' => Icons.monetization_on_rounded,
-  'G96' => Icons.payments_rounded,
-  'G97' => Icons.savings_rounded,
-  'G98' => Icons.schedule_rounded,
-  'G99' => Icons.abc_rounded,
-  'G100' => Icons.draw_rounded,
-  'G101' => Icons.spellcheck_rounded,
-  _ => Icons.search_rounded,
-};
+/// The picture on a game's card: a drawn icon of what the child does in the
+/// game (Yunus, 6 Dec 2026: a random object of the theme, or "A" on every
+/// letter game, told nothing). "Öğren" shows the theme's own cover.
+Widget gameCardPicture(String themeId, String gameId) => Image.asset(
+  gameId == 'G02'
+      ? ChildCast.of('assets/illustrations/themes/cover_$themeId.webp')
+      : 'assets/images/game_icons/$gameId.webp',
+  key: ValueKey('game-card-picture-$gameId'),
+  fit: BoxFit.contain,
+  alignment: Alignment.bottomCenter,
+  cacheWidth: 512,
+  excludeFromSemantics: true,
+);
 
 /// Themes with an illustrated cover (assets/illustrations/themes, one style,
 /// same framing). Others fall back to their hero photo.

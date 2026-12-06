@@ -583,5 +583,23 @@
     },
     "template": "word_build",
     "phase": 1
+  },
+  {
+    "id": "G102",
+    "name": {
+      "tr": "Saat Kaç?",
+      "en": "What Time Is It?"
+    },
+    "template": "pair",
+    "phase": 1
+  },
+  {
+    "id": "G103",
+    "name": {
+      "tr": "Ne Zaman Yaparız?",
+      "en": "When Do We Do It?"
+    },
+    "template": "pair",
+    "phase": 1
   }
 ]

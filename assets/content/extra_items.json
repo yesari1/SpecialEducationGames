@@ -4660,5 +4660,580 @@
     ],
     "audio": {},
     "tags": []
+  },
+  {
+    "id": "clock.h1",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "Saat bir",
+      "en": "One o'clock"
+    },
+    "images": [
+      "assets/images/clock/h1.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/clock/h1.mp3",
+      "en": "assets/audio/en/clock/h1.mp3"
+    },
+    "tags": [
+      "clock"
+    ]
+  },
+  {
+    "id": "clock.h1_30",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "Saat bir buçuk",
+      "en": "Half past one"
+    },
+    "images": [
+      "assets/images/clock/h1_30.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/clock/h1_30.mp3",
+      "en": "assets/audio/en/clock/h1_30.mp3"
+    },
+    "tags": [
+      "clock"
+    ]
+  },
+  {
+    "id": "clock.h2",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "Saat iki",
+      "en": "Two o'clock"
+    },
+    "images": [
+      "assets/images/clock/h2.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/clock/h2.mp3",
+      "en": "assets/audio/en/clock/h2.mp3"
+    },
+    "tags": [
+      "clock"
+    ]
+  },
+  {
+    "id": "clock.h2_30",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "Saat iki buçuk",
+      "en": "Half past two"
+    },
+    "images": [
+      "assets/images/clock/h2_30.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/clock/h2_30.mp3",
+      "en": "assets/audio/en/clock/h2_30.mp3"
+    },
+    "tags": [
+      "clock"
+    ]
+  },
+  {
+    "id": "clock.h3",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "Saat üç",
+      "en": "Three o'clock"
+    },
+    "images": [
+      "assets/images/clock/h3.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/clock/h3.mp3",
+      "en": "assets/audio/en/clock/h3.mp3"
+    },
+    "tags": [
+      "clock"
+    ]
+  },
+  {
+    "id": "clock.h3_30",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "Saat üç buçuk",
+      "en": "Half past three"
+    },
+    "images": [
+      "assets/images/clock/h3_30.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/clock/h3_30.mp3",
+      "en": "assets/audio/en/clock/h3_30.mp3"
+    },
+    "tags": [
+      "clock"
+    ]
+  },
+  {
+    "id": "clock.h4",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "Saat dört",
+      "en": "Four o'clock"
+    },
+    "images": [
+      "assets/images/clock/h4.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/clock/h4.mp3",
+      "en": "assets/audio/en/clock/h4.mp3"
+    },
+    "tags": [
+      "clock"
+    ]
+  },
+  {
+    "id": "clock.h4_30",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "Saat dört buçuk",
+      "en": "Half past four"
+    },
+    "images": [
+      "assets/images/clock/h4_30.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/clock/h4_30.mp3",
+      "en": "assets/audio/en/clock/h4_30.mp3"
+    },
+    "tags": [
+      "clock"
+    ]
+  },
+  {
+    "id": "clock.h5",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "Saat beş",
+      "en": "Five o'clock"
+    },
+    "images": [
+      "assets/images/clock/h5.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/clock/h5.mp3",
+      "en": "assets/audio/en/clock/h5.mp3"
+    },
+    "tags": [
+      "clock"
+    ]
+  },
+  {
+    "id": "clock.h5_30",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "Saat beş buçuk",
+      "en": "Half past five"
+    },
+    "images": [
+      "assets/images/clock/h5_30.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/clock/h5_30.mp3",
+      "en": "assets/audio/en/clock/h5_30.mp3"
+    },
+    "tags": [
+      "clock"
+    ]
+  },
+  {
+    "id": "clock.h6",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "Saat altı",
+      "en": "Six o'clock"
+    },
+    "images": [
+      "assets/images/clock/h6.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/clock/h6.mp3",
+      "en": "assets/audio/en/clock/h6.mp3"
+    },
+    "tags": [
+      "clock"
+    ]
+  },
+  {
+    "id": "clock.h6_30",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "Saat altı buçuk",
+      "en": "Half past six"
+    },
+    "images": [
+      "assets/images/clock/h6_30.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/clock/h6_30.mp3",
+      "en": "assets/audio/en/clock/h6_30.mp3"
+    },
+    "tags": [
+      "clock"
+    ]
+  },
+  {
+    "id": "clock.h7",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "Saat yedi",
+      "en": "Seven o'clock"
+    },
+    "images": [
+      "assets/images/clock/h7.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/clock/h7.mp3",
+      "en": "assets/audio/en/clock/h7.mp3"
+    },
+    "tags": [
+      "clock"
+    ]
+  },
+  {
+    "id": "clock.h7_30",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "Saat yedi buçuk",
+      "en": "Half past seven"
+    },
+    "images": [
+      "assets/images/clock/h7_30.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/clock/h7_30.mp3",
+      "en": "assets/audio/en/clock/h7_30.mp3"
+    },
+    "tags": [
+      "clock"
+    ]
+  },
+  {
+    "id": "clock.h8",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "Saat sekiz",
+      "en": "Eight o'clock"
+    },
+    "images": [
+      "assets/images/clock/h8.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/clock/h8.mp3",
+      "en": "assets/audio/en/clock/h8.mp3"
+    },
+    "tags": [
+      "clock"
+    ]
+  },
+  {
+    "id": "clock.h8_30",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "Saat sekiz buçuk",
+      "en": "Half past eight"
+    },
+    "images": [
+      "assets/images/clock/h8_30.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/clock/h8_30.mp3",
+      "en": "assets/audio/en/clock/h8_30.mp3"
+    },
+    "tags": [
+      "clock"
+    ]
+  },
+  {
+    "id": "clock.h9",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "Saat dokuz",
+      "en": "Nine o'clock"
+    },
+    "images": [
+      "assets/images/clock/h9.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/clock/h9.mp3",
+      "en": "assets/audio/en/clock/h9.mp3"
+    },
+    "tags": [
+      "clock"
+    ]
+  },
+  {
+    "id": "clock.h9_30",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "Saat dokuz buçuk",
+      "en": "Half past nine"
+    },
+    "images": [
+      "assets/images/clock/h9_30.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/clock/h9_30.mp3",
+      "en": "assets/audio/en/clock/h9_30.mp3"
+    },
+    "tags": [
+      "clock"
+    ]
+  },
+  {
+    "id": "clock.h10",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "Saat on",
+      "en": "Ten o'clock"
+    },
+    "images": [
+      "assets/images/clock/h10.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/clock/h10.mp3",
+      "en": "assets/audio/en/clock/h10.mp3"
+    },
+    "tags": [
+      "clock"
+    ]
+  },
+  {
+    "id": "clock.h10_30",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "Saat on buçuk",
+      "en": "Half past ten"
+    },
+    "images": [
+      "assets/images/clock/h10_30.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/clock/h10_30.mp3",
+      "en": "assets/audio/en/clock/h10_30.mp3"
+    },
+    "tags": [
+      "clock"
+    ]
+  },
+  {
+    "id": "clock.h11",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "Saat on bir",
+      "en": "Eleven o'clock"
+    },
+    "images": [
+      "assets/images/clock/h11.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/clock/h11.mp3",
+      "en": "assets/audio/en/clock/h11.mp3"
+    },
+    "tags": [
+      "clock"
+    ]
+  },
+  {
+    "id": "clock.h11_30",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "Saat on bir buçuk",
+      "en": "Half past eleven"
+    },
+    "images": [
+      "assets/images/clock/h11_30.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/clock/h11_30.mp3",
+      "en": "assets/audio/en/clock/h11_30.mp3"
+    },
+    "tags": [
+      "clock"
+    ]
+  },
+  {
+    "id": "clock.h12",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "Saat on iki",
+      "en": "Twelve o'clock"
+    },
+    "images": [
+      "assets/images/clock/h12.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/clock/h12.mp3",
+      "en": "assets/audio/en/clock/h12.mp3"
+    },
+    "tags": [
+      "clock"
+    ]
+  },
+  {
+    "id": "clock.h12_30",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "Saat on iki buçuk",
+      "en": "Half past twelve"
+    },
+    "images": [
+      "assets/images/clock/h12_30.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/clock/h12_30.mp3",
+      "en": "assets/audio/en/clock/h12_30.mp3"
+    },
+    "tags": [
+      "clock"
+    ]
+  },
+  {
+    "id": "time.morning",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "Sabah",
+      "en": "Morning"
+    },
+    "images": [
+      "assets/images/time/morning.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/time/morning.mp3",
+      "en": "assets/audio/en/time/morning.mp3"
+    },
+    "tags": []
+  },
+  {
+    "id": "time.noon",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "Öğlen",
+      "en": "Midday"
+    },
+    "images": [
+      "assets/images/time/noon.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/time/noon.mp3",
+      "en": "assets/audio/en/time/noon.mp3"
+    },
+    "tags": []
+  },
+  {
+    "id": "time.evening",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "Akşam",
+      "en": "Evening"
+    },
+    "images": [
+      "assets/images/time/evening.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/time/evening.mp3",
+      "en": "assets/audio/en/time/evening.mp3"
+    },
+    "tags": []
+  },
+  {
+    "id": "time.night",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "Gece",
+      "en": "Night"
+    },
+    "images": [
+      "assets/images/time/night.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/time/night.mp3",
+      "en": "assets/audio/en/time/night.mp3"
+    },
+    "tags": []
+  },
+  {
+    "id": "meal.breakfast",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "Kahvaltı",
+      "en": "Breakfast"
+    },
+    "images": [
+      "assets/images/meal/breakfast.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/meal/breakfast.mp3",
+      "en": "assets/audio/en/meal/breakfast.mp3"
+    },
+    "tags": []
+  },
+  {
+    "id": "meal.lunch",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "Öğle yemeği",
+      "en": "Lunch"
+    },
+    "images": [
+      "assets/images/meal/lunch.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/meal/lunch.mp3",
+      "en": "assets/audio/en/meal/lunch.mp3"
+    },
+    "tags": []
+  },
+  {
+    "id": "meal.dinner",
+    "theme": "extra",
+    "tier": "easy",
+    "name": {
+      "tr": "Akşam yemeği",
+      "en": "Dinner"
+    },
+    "images": [
+      "assets/images/meal/dinner.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/meal/dinner.mp3",
+      "en": "assets/audio/en/meal/dinner.mp3"
+    },
+    "tags": []
   }
 ]

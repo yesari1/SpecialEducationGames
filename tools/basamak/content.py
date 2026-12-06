@@ -784,6 +784,101 @@ EN_HOUR = ['one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine
 for h in range(1, 13):
     say(f'prompts/clock_{h}', f'Saati {TO_HOUR[h - 1]} kur.', f"Set the clock to {EN_HOUR[h - 1]} o'clock.")
 
+# Saat (Yunus, 6 Dec 2026: one clock game was not enough and Öğren did not
+# teach the clock). Clock pictures are put together by
+# tools/basamak/clock_art.py from a drawn face and two drawn hands, so every
+# time is exact.
+HOUR_TR = ['bir', 'iki', 'üç', 'dört', 'beş', 'altı', 'yedi', 'sekiz', 'dokuz', 'on', 'on bir', 'on iki']
+AT_TR = ['birde', 'ikide', 'üçte', 'dörtte', 'beşte', 'altıda', 'yedide', 'sekizde', 'dokuzda', 'onda', 'on birde',
+         'on ikide']
+
+# Öğren: the clock, its two hands and four full hours, in the money cards.
+CLOCK_CARDS = [
+    # slug, tr name, en name, tr said, en said, which tr, which en
+    ('clock', 'Saat', 'Clock', 'Saat. Saatin kaç olduğunu gösterir.', 'A clock. It shows us the time.',
+     'Saat hangisi?', 'Which one is the clock?'),
+    ('hour_hand', 'Akrep', 'Hour hand', 'Akrep. Kısa kol saati gösterir.', 'The hour hand. The short hand shows the hour.',
+     'Akrep hangisi?', 'Which one is the hour hand?'),
+    ('minute_hand', 'Yelkovan', 'Minute hand', 'Yelkovan. Uzun kol dakikayı gösterir.',
+     'The minute hand. The long hand shows the minutes.', 'Yelkovan hangisi?', 'Which one is the minute hand?'),
+]
+for h in (3, 6, 9):
+    CLOCK_CARDS.append((f'clock_{h}', f'Saat {HOUR_TR[h - 1]}', f"{EN_HOUR[h - 1].capitalize()} o'clock",
+                        f'Saat {HOUR_TR[h - 1]}. Akrep {AT_TR[h - 1]}, yelkovan on ikide.',
+                        f"{EN_HOUR[h - 1].capitalize()} o'clock. The short hand points to {EN_HOUR[h - 1]}, "
+                        f'the long hand to twelve.',
+                        f'Saat {HOUR_TR[h - 1]} hangisi?', f"Which one says {EN_HOUR[h - 1]} o'clock?"))
+CLOCK_CARDS.append(('clock_12', 'Saat on iki', "Twelve o'clock", 'Saat on iki. Akrep de yelkovan da on ikide.',
+                    "Twelve o'clock. Both hands point to twelve.", 'Saat on iki hangisi?',
+                    "Which one says twelve o'clock?"))
+for slug, tr, en, said_tr, said_en, which_tr, which_en in CLOCK_CARDS:
+    image = f'assets/images/money/{slug}.webp'
+    money_items.append({
+        'id': f'money.{slug}', 'theme': 'money', 'tier': 'easy', 'chapter': 1, 'tags': ['clock'],
+        'name': {'tr': tr, 'en': en}, 'images': [image] if exists(image) else [],
+        'audio': say(f'money/{slug}_selected', said_tr, said_en), 'sfx': None,
+        'whichAudio': say(f'money/{slug}_which', which_tr, which_en),
+        'imageProvenance': provenance(f'money.{slug}', image, '2026-12-06')})
+write_items('money', money_items)
+
+# G102 Saat Kaç?: "Hangisinde saat üç?" Full hours; half past only when
+# four clocks are offered (the harder steps).
+game('G102', 'Saat Kaç?', 'What Time Is It?', 'pair')
+rounds = []
+full_pool = []
+for h in range(1, 13):
+    n_tr, n_en = HOUR_TR[h - 1], EN_HOUR[h - 1]
+    for half in (False, True):
+        iid = f'clock.h{h}' + ('_30' if half else '')
+        image = f'assets/images/clock/h{h}' + ('_30' if half else '') + '.webp'
+        tr = f'Saat {n_tr} buçuk' if half else f'Saat {n_tr}'
+        en = f'Half past {n_en}' if half else f"{n_en.capitalize()} o'clock"
+        extra_item(iid, tr, en, image if exists(image) else None,
+                   say(f'clock/h{h}' + ('_30' if half else ''), tr + '.', en + '.'), tags=['clock'])
+        ask = (f'Hangisinde saat {n_tr} buçuk?', f'Which clock says half past {n_en}?') if half else \
+              (f'Hangisinde saat {n_tr}?', f"Which clock says {n_en} o'clock?")
+        audio = say(f'pairs/G102_h{h}' + ('_30' if half else ''), *ask)
+        if half:
+            other = lambda k: (h + k - 1) % 12 + 1  # noqa: E731
+            rounds.append(pair_round(None, iid, *ask, audio, choices=[
+                iid, f'clock.h{h}', f'clock.h{other(6)}_30', f'clock.h{other(3)}'], minChoices=4))
+        else:
+            full_pool.append(iid)
+            rounds.append(pair_round(None, iid, *ask, audio))
+pairs['G102'] = {'theme': 'money', 'choicePool': full_pool, 'rounds': rounds}
+
+# G103 Ne Zaman Yaparız?: a daily thing and the time of day it happens.
+game('G103', 'Ne Zaman Yaparız?', 'When Do We Do It?', 'pair')
+TIMES = [('morning', 'Sabah', 'Morning'), ('noon', 'Öğlen', 'Midday'), ('evening', 'Akşam', 'Evening'),
+         ('night', 'Gece', 'Night')]
+for slug, tr, en in TIMES:
+    image = f'assets/images/time/{slug}.webp'
+    extra_item(f'time.{slug}', tr, en, image if exists(image) else None, say(f'time/{slug}', tr + '!', en + '.', 'word'))
+MEALS = [('breakfast', 'Kahvaltı', 'Breakfast'), ('lunch', 'Öğle yemeği', 'Lunch'), ('dinner', 'Akşam yemeği', 'Dinner')]
+for slug, tr, en in MEALS:
+    image = f'assets/images/meal/{slug}.webp'
+    extra_item(f'meal.{slug}', tr, en, image if exists(image) else None,
+               say(f'meal/{slug}', tr + ('!' if ' ' not in tr else '.'), en + '.', 'word' if ' ' not in tr else 'sentence'))
+WHEN = [
+    # stimulus, time, question tr, en, answer tr, en
+    ('meal.breakfast', 'morning', 'Kahvaltıyı ne zaman yaparız?', 'When do we have breakfast?',
+     'Sabah kahvaltı yaparız.', 'We have breakfast in the morning.'),
+    ('meal.lunch', 'noon', 'Öğle yemeğini ne zaman yeriz?', 'When do we have lunch?',
+     'Öğlen öğle yemeği yeriz.', 'We have lunch at midday.'),
+    ('meal.dinner', 'evening', 'Akşam yemeğini ne zaman yeriz?', 'When do we have dinner?',
+     'Akşam yemeğini akşam yeriz.', 'We have dinner in the evening.'),
+    ('actions.sleep', 'night', 'Ne zaman uyuruz?', 'When do we go to sleep?', 'Gece uyuruz.', 'We sleep at night.'),
+    ('nature.moon', 'night', 'Ay ile yıldızları ne zaman görürüz?', 'When do we see the moon and the stars?',
+     'Ay ile yıldızları gece görürüz.', 'We see the moon and the stars at night.'),
+]
+rounds = []
+for stimulus, slug, q_tr, q_en, a_tr, a_en in WHEN:
+    key = stimulus.split('.', 1)[1]
+    rounds.append(pair_round(stimulus, f'time.{slug}', q_tr, q_en, say(f'pairs/G103_{key}', q_tr, q_en),
+                             say(f'pairs/G103_{key}_done', a_tr, a_en)))
+pairs['G103'] = {'theme': 'money', 'choicePool': [f'time.{s}' for s, _, _ in TIMES], 'rounds': rounds}
+add_cards('money', 'G102', 'G103')
+
 # Harfler: the alphabet of the app's language (Turkish 29, English 26).
 LETTERS = [
     # slug, TR letter, TR said, EN letter (None: Turkish only), tier

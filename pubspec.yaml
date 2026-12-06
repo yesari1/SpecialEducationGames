@@ -107,6 +107,12 @@ flutter:
     - assets/audio/tr/school/
     - assets/audio/tr/letters/
     - assets/audio/tr/money/
+    - assets/audio/tr/clock/
+    - assets/audio/en/clock/
+    - assets/audio/tr/time/
+    - assets/audio/en/time/
+    - assets/audio/tr/meal/
+    - assets/audio/en/meal/
     - assets/images/actions/
     - assets/images/answer/
     - assets/images/concepts/
@@ -114,6 +120,10 @@ flutter:
     - assets/images/emoji/
     - assets/images/gaze/
     - assets/images/money/
+    - assets/images/clock/
+    - assets/images/time/
+    - assets/images/meal/
+    - assets/images/game_icons/
     - assets/images/room/
     - assets/images/school/
     - assets/images/seq/

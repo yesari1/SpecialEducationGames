@@ -37,6 +37,10 @@ class PairRound {
   /// The theme this round belongs to when one game is a card of several
   /// themes ("Evet mi Hayır mı?" in Animals and in Vehicles); null fits all.
   final String? theme;
+
+  /// Asked only when at least this many cards are offered (the harder steps:
+  /// "Saat Kaç?" asks half past only with four clocks).
+  final int? minChoices;
   const PairRound({
     required this.stimulus,
     required this.target,
@@ -50,6 +54,7 @@ class PairRound {
     this.avoid = const [],
     this.choices = const [],
     this.theme,
+    this.minChoices,
   });
 
   factory PairRound.fromJson(Map<String, dynamic> j) => PairRound(
@@ -67,6 +72,7 @@ class PairRound {
     avoid: List<String>.from((j['avoid'] ?? const []) as List),
     choices: List<String>.from((j['choices'] ?? const []) as List),
     theme: j['theme'] as String?,
+    minChoices: j['minChoices'] as int?,
   );
 
   String textFor(String locale) => text[locale] ?? text['tr'] ?? '';

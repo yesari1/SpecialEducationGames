@@ -127,11 +127,11 @@ class LearningReport {
     'G04': 'concepts', 'G23': 'concepts', 'G48': 'concepts',
     'G68': 'concepts', 'G70': 'concepts', 'G73': 'concepts',
     'G83': 'concepts', 'G86': 'concepts', 'G90': 'concepts',
-    'G92': 'concepts', 'G93': 'concepts',
+    'G92': 'concepts', 'G93': 'concepts', 'G103': 'concepts',
     // Sayılar
     'G33': 'numbers', 'G34': 'numbers', 'G35': 'numbers', 'G36': 'numbers',
     'G37': 'numbers', 'G38': 'numbers', 'G78': 'numbers', 'G95': 'numbers',
-    'G96': 'numbers', 'G97': 'numbers', 'G98': 'numbers',
+    'G96': 'numbers', 'G97': 'numbers', 'G98': 'numbers', 'G102': 'numbers',
     // Sıralama ve dikkat
     'G17': 'sequence_attention', 'G79': 'sequence_attention',
     'G82': 'sequence_attention', 'G91': 'sequence_attention',

@@ -7043,5 +7043,487 @@
         ]
       }
     ]
+  },
+  "G102": {
+    "theme": "money",
+    "choicePool": [
+      "clock.h1",
+      "clock.h2",
+      "clock.h3",
+      "clock.h4",
+      "clock.h5",
+      "clock.h6",
+      "clock.h7",
+      "clock.h8",
+      "clock.h9",
+      "clock.h10",
+      "clock.h11",
+      "clock.h12"
+    ],
+    "rounds": [
+      {
+        "stimulus": null,
+        "target": "clock.h1",
+        "text": {
+          "tr": "Hangisinde saat bir?",
+          "en": "Which clock says one o'clock?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G102_h1.mp3",
+          "en": "assets/audio/en/pairs/G102_h1.mp3"
+        }
+      },
+      {
+        "stimulus": null,
+        "target": "clock.h1_30",
+        "text": {
+          "tr": "Hangisinde saat bir buçuk?",
+          "en": "Which clock says half past one?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G102_h1_30.mp3",
+          "en": "assets/audio/en/pairs/G102_h1_30.mp3"
+        },
+        "choices": [
+          "clock.h1_30",
+          "clock.h1",
+          "clock.h7_30",
+          "clock.h4"
+        ],
+        "minChoices": 4
+      },
+      {
+        "stimulus": null,
+        "target": "clock.h2",
+        "text": {
+          "tr": "Hangisinde saat iki?",
+          "en": "Which clock says two o'clock?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G102_h2.mp3",
+          "en": "assets/audio/en/pairs/G102_h2.mp3"
+        }
+      },
+      {
+        "stimulus": null,
+        "target": "clock.h2_30",
+        "text": {
+          "tr": "Hangisinde saat iki buçuk?",
+          "en": "Which clock says half past two?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G102_h2_30.mp3",
+          "en": "assets/audio/en/pairs/G102_h2_30.mp3"
+        },
+        "choices": [
+          "clock.h2_30",
+          "clock.h2",
+          "clock.h8_30",
+          "clock.h5"
+        ],
+        "minChoices": 4
+      },
+      {
+        "stimulus": null,
+        "target": "clock.h3",
+        "text": {
+          "tr": "Hangisinde saat üç?",
+          "en": "Which clock says three o'clock?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G102_h3.mp3",
+          "en": "assets/audio/en/pairs/G102_h3.mp3"
+        }
+      },
+      {
+        "stimulus": null,
+        "target": "clock.h3_30",
+        "text": {
+          "tr": "Hangisinde saat üç buçuk?",
+          "en": "Which clock says half past three?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G102_h3_30.mp3",
+          "en": "assets/audio/en/pairs/G102_h3_30.mp3"
+        },
+        "choices": [
+          "clock.h3_30",
+          "clock.h3",
+          "clock.h9_30",
+          "clock.h6"
+        ],
+        "minChoices": 4
+      },
+      {
+        "stimulus": null,
+        "target": "clock.h4",
+        "text": {
+          "tr": "Hangisinde saat dört?",
+          "en": "Which clock says four o'clock?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G102_h4.mp3",
+          "en": "assets/audio/en/pairs/G102_h4.mp3"
+        }
+      },
+      {
+        "stimulus": null,
+        "target": "clock.h4_30",
+        "text": {
+          "tr": "Hangisinde saat dört buçuk?",
+          "en": "Which clock says half past four?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G102_h4_30.mp3",
+          "en": "assets/audio/en/pairs/G102_h4_30.mp3"
+        },
+        "choices": [
+          "clock.h4_30",
+          "clock.h4",
+          "clock.h10_30",
+          "clock.h7"
+        ],
+        "minChoices": 4
+      },
+      {
+        "stimulus": null,
+        "target": "clock.h5",
+        "text": {
+          "tr": "Hangisinde saat beş?",
+          "en": "Which clock says five o'clock?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G102_h5.mp3",
+          "en": "assets/audio/en/pairs/G102_h5.mp3"
+        }
+      },
+      {
+        "stimulus": null,
+        "target": "clock.h5_30",
+        "text": {
+          "tr": "Hangisinde saat beş buçuk?",
+          "en": "Which clock says half past five?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G102_h5_30.mp3",
+          "en": "assets/audio/en/pairs/G102_h5_30.mp3"
+        },
+        "choices": [
+          "clock.h5_30",
+          "clock.h5",
+          "clock.h11_30",
+          "clock.h8"
+        ],
+        "minChoices": 4
+      },
+      {
+        "stimulus": null,
+        "target": "clock.h6",
+        "text": {
+          "tr": "Hangisinde saat altı?",
+          "en": "Which clock says six o'clock?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G102_h6.mp3",
+          "en": "assets/audio/en/pairs/G102_h6.mp3"
+        }
+      },
+      {
+        "stimulus": null,
+        "target": "clock.h6_30",
+        "text": {
+          "tr": "Hangisinde saat altı buçuk?",
+          "en": "Which clock says half past six?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G102_h6_30.mp3",
+          "en": "assets/audio/en/pairs/G102_h6_30.mp3"
+        },
+        "choices": [
+          "clock.h6_30",
+          "clock.h6",
+          "clock.h12_30",
+          "clock.h9"
+        ],
+        "minChoices": 4
+      },
+      {
+        "stimulus": null,
+        "target": "clock.h7",
+        "text": {
+          "tr": "Hangisinde saat yedi?",
+          "en": "Which clock says seven o'clock?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G102_h7.mp3",
+          "en": "assets/audio/en/pairs/G102_h7.mp3"
+        }
+      },
+      {
+        "stimulus": null,
+        "target": "clock.h7_30",
+        "text": {
+          "tr": "Hangisinde saat yedi buçuk?",
+          "en": "Which clock says half past seven?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G102_h7_30.mp3",
+          "en": "assets/audio/en/pairs/G102_h7_30.mp3"
+        },
+        "choices": [
+          "clock.h7_30",
+          "clock.h7",
+          "clock.h1_30",
+          "clock.h10"
+        ],
+        "minChoices": 4
+      },
+      {
+        "stimulus": null,
+        "target": "clock.h8",
+        "text": {
+          "tr": "Hangisinde saat sekiz?",
+          "en": "Which clock says eight o'clock?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G102_h8.mp3",
+          "en": "assets/audio/en/pairs/G102_h8.mp3"
+        }
+      },
+      {
+        "stimulus": null,
+        "target": "clock.h8_30",
+        "text": {
+          "tr": "Hangisinde saat sekiz buçuk?",
+          "en": "Which clock says half past eight?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G102_h8_30.mp3",
+          "en": "assets/audio/en/pairs/G102_h8_30.mp3"
+        },
+        "choices": [
+          "clock.h8_30",
+          "clock.h8",
+          "clock.h2_30",
+          "clock.h11"
+        ],
+        "minChoices": 4
+      },
+      {
+        "stimulus": null,
+        "target": "clock.h9",
+        "text": {
+          "tr": "Hangisinde saat dokuz?",
+          "en": "Which clock says nine o'clock?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G102_h9.mp3",
+          "en": "assets/audio/en/pairs/G102_h9.mp3"
+        }
+      },
+      {
+        "stimulus": null,
+        "target": "clock.h9_30",
+        "text": {
+          "tr": "Hangisinde saat dokuz buçuk?",
+          "en": "Which clock says half past nine?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G102_h9_30.mp3",
+          "en": "assets/audio/en/pairs/G102_h9_30.mp3"
+        },
+        "choices": [
+          "clock.h9_30",
+          "clock.h9",
+          "clock.h3_30",
+          "clock.h12"
+        ],
+        "minChoices": 4
+      },
+      {
+        "stimulus": null,
+        "target": "clock.h10",
+        "text": {
+          "tr": "Hangisinde saat on?",
+          "en": "Which clock says ten o'clock?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G102_h10.mp3",
+          "en": "assets/audio/en/pairs/G102_h10.mp3"
+        }
+      },
+      {
+        "stimulus": null,
+        "target": "clock.h10_30",
+        "text": {
+          "tr": "Hangisinde saat on buçuk?",
+          "en": "Which clock says half past ten?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G102_h10_30.mp3",
+          "en": "assets/audio/en/pairs/G102_h10_30.mp3"
+        },
+        "choices": [
+          "clock.h10_30",
+          "clock.h10",
+          "clock.h4_30",
+          "clock.h1"
+        ],
+        "minChoices": 4
+      },
+      {
+        "stimulus": null,
+        "target": "clock.h11",
+        "text": {
+          "tr": "Hangisinde saat on bir?",
+          "en": "Which clock says eleven o'clock?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G102_h11.mp3",
+          "en": "assets/audio/en/pairs/G102_h11.mp3"
+        }
+      },
+      {
+        "stimulus": null,
+        "target": "clock.h11_30",
+        "text": {
+          "tr": "Hangisinde saat on bir buçuk?",
+          "en": "Which clock says half past eleven?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G102_h11_30.mp3",
+          "en": "assets/audio/en/pairs/G102_h11_30.mp3"
+        },
+        "choices": [
+          "clock.h11_30",
+          "clock.h11",
+          "clock.h5_30",
+          "clock.h2"
+        ],
+        "minChoices": 4
+      },
+      {
+        "stimulus": null,
+        "target": "clock.h12",
+        "text": {
+          "tr": "Hangisinde saat on iki?",
+          "en": "Which clock says twelve o'clock?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G102_h12.mp3",
+          "en": "assets/audio/en/pairs/G102_h12.mp3"
+        }
+      },
+      {
+        "stimulus": null,
+        "target": "clock.h12_30",
+        "text": {
+          "tr": "Hangisinde saat on iki buçuk?",
+          "en": "Which clock says half past twelve?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G102_h12_30.mp3",
+          "en": "assets/audio/en/pairs/G102_h12_30.mp3"
+        },
+        "choices": [
+          "clock.h12_30",
+          "clock.h12",
+          "clock.h6_30",
+          "clock.h3"
+        ],
+        "minChoices": 4
+      }
+    ]
+  },
+  "G103": {
+    "theme": "money",
+    "choicePool": [
+      "time.morning",
+      "time.noon",
+      "time.evening",
+      "time.night"
+    ],
+    "rounds": [
+      {
+        "stimulus": "meal.breakfast",
+        "target": "time.morning",
+        "text": {
+          "tr": "Kahvaltıyı ne zaman yaparız?",
+          "en": "When do we have breakfast?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G103_breakfast.mp3",
+          "en": "assets/audio/en/pairs/G103_breakfast.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G103_breakfast_done.mp3",
+          "en": "assets/audio/en/pairs/G103_breakfast_done.mp3"
+        }
+      },
+      {
+        "stimulus": "meal.lunch",
+        "target": "time.noon",
+        "text": {
+          "tr": "Öğle yemeğini ne zaman yeriz?",
+          "en": "When do we have lunch?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G103_lunch.mp3",
+          "en": "assets/audio/en/pairs/G103_lunch.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G103_lunch_done.mp3",
+          "en": "assets/audio/en/pairs/G103_lunch_done.mp3"
+        }
+      },
+      {
+        "stimulus": "meal.dinner",
+        "target": "time.evening",
+        "text": {
+          "tr": "Akşam yemeğini ne zaman yeriz?",
+          "en": "When do we have dinner?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G103_dinner.mp3",
+          "en": "assets/audio/en/pairs/G103_dinner.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G103_dinner_done.mp3",
+          "en": "assets/audio/en/pairs/G103_dinner_done.mp3"
+        }
+      },
+      {
+        "stimulus": "actions.sleep",
+        "target": "time.night",
+        "text": {
+          "tr": "Ne zaman uyuruz?",
+          "en": "When do we go to sleep?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G103_sleep.mp3",
+          "en": "assets/audio/en/pairs/G103_sleep.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G103_sleep_done.mp3",
+          "en": "assets/audio/en/pairs/G103_sleep_done.mp3"
+        }
+      },
+      {
+        "stimulus": "nature.moon",
+        "target": "time.night",
+        "text": {
+          "tr": "Ay ile yıldızları ne zaman görürüz?",
+          "en": "When do we see the moon and the stars?"
+        },
+        "audio": {
+          "tr": "assets/audio/tr/pairs/G103_moon.mp3",
+          "en": "assets/audio/en/pairs/G103_moon.mp3"
+        },
+        "resultAudio": {
+          "tr": "assets/audio/tr/pairs/G103_moon_done.mp3",
+          "en": "assets/audio/en/pairs/G103_moon_done.mp3"
+        }
+      }
+    ]
   }
 }
