@@ -119,8 +119,8 @@ def pictures():
     if (ROOT / 'assets/images/wear/girl.webp').exists():
         out['assets/images/wear/boy.webp'] = 'assets/images/wear/girl.webp'
     # The home "Vücudumuz" card (Yunus, 16 Nov 2026).
-    if (ROOT / 'assets/illustrations/themes/cover_body_girl.png').exists():
-        out['assets/illustrations/themes/cover_body.png'] = 'assets/illustrations/themes/cover_body_girl.png'
+    if (ROOT / 'assets/illustrations/themes/cover_body_girl.webp').exists():
+        out['assets/illustrations/themes/cover_body.webp'] = 'assets/illustrations/themes/cover_body_girl.webp'
     return out
 
 

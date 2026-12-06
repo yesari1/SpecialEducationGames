@@ -6,7 +6,7 @@
       "tr": "Dişlerimi fırçalıyorum",
       "en": "I brush my teeth"
     },
-    "cover": "assets/stories/teeth/cover.png",
+    "cover": "assets/stories/teeth/cover.webp",
     "pages": [
       {
         "line": {
@@ -47,7 +47,7 @@
         },
         "choices": [
           {
-            "image": "assets/stories/teeth/choice_brush.png",
+            "image": "assets/stories/teeth/choice_brush.webp",
             "correct": true,
             "result": {
               "text": {
@@ -61,7 +61,7 @@
             }
           },
           {
-            "image": "assets/stories/teeth/choice_bed.png",
+            "image": "assets/stories/teeth/choice_bed.webp",
             "correct": false,
             "result": {
               "text": {
@@ -102,7 +102,7 @@
         },
         "choices": [
           {
-            "image": "assets/stories/teeth/choice_rinse.png",
+            "image": "assets/stories/teeth/choice_rinse.webp",
             "correct": true,
             "result": {
               "text": {
@@ -116,7 +116,7 @@
             }
           },
           {
-            "image": "assets/stories/teeth/choice_shoes.png",
+            "image": "assets/stories/teeth/choice_shoes.webp",
             "correct": false,
             "result": {
               "text": {
@@ -144,7 +144,7 @@
         },
         "choices": [
           {
-            "image": "assets/stories/teeth/choice_happy.png",
+            "image": "assets/stories/teeth/choice_happy.webp",
             "correct": true,
             "result": {
               "text": {
@@ -158,7 +158,7 @@
             }
           },
           {
-            "image": "assets/stories/teeth/choice_sad.png",
+            "image": "assets/stories/teeth/choice_sad.webp",
             "correct": false,
             "result": {
               "text": {
@@ -205,7 +205,7 @@
       "tr": "Kızınca ne yaparım?",
       "en": "What can I do when I'm angry?"
     },
-    "cover": "assets/stories/angry/cover.png",
+    "cover": "assets/stories/angry/cover.webp",
     "pages": [
       {
         "line": {
@@ -246,7 +246,7 @@
         },
         "choices": [
           {
-            "image": "assets/stories/angry/choice_angry.png",
+            "image": "assets/stories/angry/choice_angry.webp",
             "correct": true,
             "result": {
               "text": {
@@ -260,7 +260,7 @@
             }
           },
           {
-            "image": "assets/stories/angry/choice_happy.png",
+            "image": "assets/stories/angry/choice_happy.webp",
             "correct": false,
             "result": {
               "text": {
@@ -274,7 +274,7 @@
             }
           },
           {
-            "image": "assets/stories/angry/choice_sad.png",
+            "image": "assets/stories/angry/choice_sad.webp",
             "correct": false,
             "result": {
               "text": {
@@ -325,7 +325,7 @@
         },
         "choices": [
           {
-            "image": "assets/stories/angry/choice_throw.png",
+            "image": "assets/stories/angry/choice_throw.webp",
             "correct": false,
             "result": {
               "text": {
@@ -340,7 +340,7 @@
             "resultImage": "assets/stories/angry/result_throw.jpg"
           },
           {
-            "image": "assets/stories/angry/choice_tell.png",
+            "image": "assets/stories/angry/choice_tell.webp",
             "correct": true,
             "result": {
               "text": {
@@ -400,7 +400,7 @@
       "tr": "Sıramı bekliyorum",
       "en": "I wait for my turn"
     },
-    "cover": "assets/stories/turn/cover.png",
+    "cover": "assets/stories/turn/cover.webp",
     "pages": [
       {
         "line": {
@@ -451,7 +451,7 @@
         },
         "choices": [
           {
-            "image": "assets/stories/turn/choice_line.png",
+            "image": "assets/stories/turn/choice_line.webp",
             "correct": true,
             "result": {
               "text": {
@@ -465,7 +465,7 @@
             }
           },
           {
-            "image": "assets/stories/turn/choice_pull.png",
+            "image": "assets/stories/turn/choice_pull.webp",
             "correct": false,
             "result": {
               "text": {
@@ -520,7 +520,7 @@
         },
         "choices": [
           {
-            "image": "assets/stories/turn/choice_happy.png",
+            "image": "assets/stories/turn/choice_happy.webp",
             "correct": true,
             "result": {
               "text": {
@@ -534,7 +534,7 @@
             }
           },
           {
-            "image": "assets/stories/turn/choice_angry.png",
+            "image": "assets/stories/turn/choice_angry.webp",
             "correct": false,
             "result": {
               "text": {
@@ -581,7 +581,7 @@
       "tr": "Doktora gidiyorum",
       "en": "I go to the doctor"
     },
-    "cover": "assets/stories/doctor/cover.png",
+    "cover": "assets/stories/doctor/cover.webp",
     "pages": [
       {
         "line": {
@@ -632,7 +632,7 @@
         },
         "choices": [
           {
-            "image": "assets/stories/doctor/choice_hug.png",
+            "image": "assets/stories/doctor/choice_hug.webp",
             "correct": true,
             "result": {
               "text": {
@@ -646,7 +646,7 @@
             }
           },
           {
-            "image": "assets/stories/doctor/choice_tantrum.png",
+            "image": "assets/stories/doctor/choice_tantrum.webp",
             "correct": false,
             "result": {
               "text": {
@@ -698,7 +698,7 @@
         },
         "choices": [
           {
-            "image": "assets/stories/doctor/choice_still.png",
+            "image": "assets/stories/doctor/choice_still.webp",
             "correct": true,
             "result": {
               "text": {
@@ -712,7 +712,7 @@
             }
           },
           {
-            "image": "assets/stories/doctor/choice_push.png",
+            "image": "assets/stories/doctor/choice_push.webp",
             "correct": false,
             "result": {
               "text": {
@@ -740,7 +740,7 @@
         },
         "choices": [
           {
-            "image": "assets/stories/doctor/choice_happy.png",
+            "image": "assets/stories/doctor/choice_happy.webp",
             "correct": true,
             "result": {
               "text": {
@@ -754,7 +754,7 @@
             }
           },
           {
-            "image": "assets/stories/doctor/choice_scared.png",
+            "image": "assets/stories/doctor/choice_scared.webp",
             "correct": false,
             "result": {
               "text": {
@@ -801,7 +801,7 @@
       "tr": "Tuvaleti kullanıyorum",
       "en": "I use the toilet"
     },
-    "cover": "assets/stories/toilet/cover.png",
+    "cover": "assets/stories/toilet/cover.webp",
     "pages": [
       {
         "line": {
@@ -842,7 +842,7 @@
         },
         "choices": [
           {
-            "image": "assets/stories/toilet/choice_flush.png",
+            "image": "assets/stories/toilet/choice_flush.webp",
             "correct": true,
             "result": {
               "text": {
@@ -856,7 +856,7 @@
             }
           },
           {
-            "image": "assets/stories/toilet/choice_paper.png",
+            "image": "assets/stories/toilet/choice_paper.webp",
             "correct": false,
             "result": {
               "text": {
@@ -897,7 +897,7 @@
         },
         "choices": [
           {
-            "image": "assets/stories/toilet/choice_soap.png",
+            "image": "assets/stories/toilet/choice_soap.webp",
             "correct": true,
             "result": {
               "text": {
@@ -911,7 +911,7 @@
             }
           },
           {
-            "image": "assets/stories/toilet/choice_wipe.png",
+            "image": "assets/stories/toilet/choice_wipe.webp",
             "correct": false,
             "result": {
               "text": {
@@ -958,7 +958,7 @@
       "tr": "Oyuncağımı paylaşıyorum",
       "en": "I share my toy"
     },
-    "cover": "assets/stories/share/cover.png",
+    "cover": "assets/stories/share/cover.webp",
     "pages": [
       {
         "line": {
@@ -999,7 +999,7 @@
         },
         "choices": [
           {
-            "image": "assets/stories/share/choice_give.png",
+            "image": "assets/stories/share/choice_give.webp",
             "correct": true,
             "result": {
               "text": {
@@ -1013,7 +1013,7 @@
             }
           },
           {
-            "image": "assets/stories/share/choice_grab.png",
+            "image": "assets/stories/share/choice_grab.webp",
             "correct": false,
             "result": {
               "text": {
@@ -1054,7 +1054,7 @@
         },
         "choices": [
           {
-            "image": "assets/stories/share/choice_build.png",
+            "image": "assets/stories/share/choice_build.webp",
             "correct": true,
             "result": {
               "text": {
@@ -1068,7 +1068,7 @@
             }
           },
           {
-            "image": "assets/stories/share/choice_throw.png",
+            "image": "assets/stories/share/choice_throw.webp",
             "correct": false,
             "result": {
               "text": {
@@ -1115,7 +1115,7 @@
       "tr": "Yeni bir yemek deniyorum",
       "en": "I try a new food"
     },
-    "cover": "assets/stories/newfood/cover.png",
+    "cover": "assets/stories/newfood/cover.webp",
     "pages": [
       {
         "line": {
@@ -1156,7 +1156,7 @@
         },
         "choices": [
           {
-            "image": "assets/stories/newfood/choice_bite.png",
+            "image": "assets/stories/newfood/choice_bite.webp",
             "correct": true,
             "result": {
               "text": {
@@ -1170,7 +1170,7 @@
             }
           },
           {
-            "image": "assets/stories/newfood/choice_throw.png",
+            "image": "assets/stories/newfood/choice_throw.webp",
             "correct": false,
             "result": {
               "text": {
@@ -1211,7 +1211,7 @@
         },
         "choices": [
           {
-            "image": "assets/stories/newfood/choice_polite.png",
+            "image": "assets/stories/newfood/choice_polite.webp",
             "correct": true,
             "result": {
               "text": {
@@ -1225,7 +1225,7 @@
             }
           },
           {
-            "image": "assets/stories/newfood/choice_scream.png",
+            "image": "assets/stories/newfood/choice_scream.webp",
             "correct": false,
             "result": {
               "text": {
@@ -1272,7 +1272,7 @@
       "tr": "Berbere gidiyorum",
       "en": "I get a haircut"
     },
-    "cover": "assets/stories/barber/cover.png",
+    "cover": "assets/stories/barber/cover.webp",
     "pages": [
       {
         "line": {
@@ -1313,7 +1313,7 @@
         },
         "choices": [
           {
-            "image": "assets/stories/barber/choice_still.png",
+            "image": "assets/stories/barber/choice_still.webp",
             "correct": true,
             "result": {
               "text": {
@@ -1327,7 +1327,7 @@
             }
           },
           {
-            "image": "assets/stories/barber/choice_run.png",
+            "image": "assets/stories/barber/choice_run.webp",
             "correct": false,
             "result": {
               "text": {
@@ -1368,7 +1368,7 @@
         },
         "choices": [
           {
-            "image": "assets/stories/barber/choice_happy.png",
+            "image": "assets/stories/barber/choice_happy.webp",
             "correct": true,
             "result": {
               "text": {
@@ -1382,7 +1382,7 @@
             }
           },
           {
-            "image": "assets/stories/barber/choice_sad.png",
+            "image": "assets/stories/barber/choice_sad.webp",
             "correct": false,
             "result": {
               "text": {
@@ -1429,7 +1429,7 @@
       "tr": "Okula gidiyorum",
       "en": "I go to school"
     },
-    "cover": "assets/stories/school/cover.png",
+    "cover": "assets/stories/school/cover.webp",
     "pages": [
       {
         "line": {
@@ -1470,7 +1470,7 @@
         },
         "choices": [
           {
-            "image": "assets/stories/school/choice_wave.png",
+            "image": "assets/stories/school/choice_wave.webp",
             "correct": true,
             "result": {
               "text": {
@@ -1484,7 +1484,7 @@
             }
           },
           {
-            "image": "assets/stories/school/choice_cry.png",
+            "image": "assets/stories/school/choice_cry.webp",
             "correct": false,
             "result": {
               "text": {
@@ -1525,7 +1525,7 @@
         },
         "choices": [
           {
-            "image": "assets/stories/school/choice_join.png",
+            "image": "assets/stories/school/choice_join.webp",
             "correct": true,
             "result": {
               "text": {
@@ -1539,7 +1539,7 @@
             }
           },
           {
-            "image": "assets/stories/school/choice_knock.png",
+            "image": "assets/stories/school/choice_knock.webp",
             "correct": false,
             "result": {
               "text": {
@@ -1586,7 +1586,7 @@
       "tr": "Konuşmak için elimi kaldırırım",
       "en": "I raise my hand to talk"
     },
-    "cover": "assets/stories/hand/cover.png",
+    "cover": "assets/stories/hand/cover.webp",
     "pages": [
       {
         "line": {
@@ -1627,7 +1627,7 @@
         },
         "choices": [
           {
-            "image": "assets/stories/hand/choice_raise.png",
+            "image": "assets/stories/hand/choice_raise.webp",
             "correct": true,
             "result": {
               "text": {
@@ -1641,7 +1641,7 @@
             }
           },
           {
-            "image": "assets/stories/hand/choice_shout.png",
+            "image": "assets/stories/hand/choice_shout.webp",
             "correct": false,
             "result": {
               "text": {
@@ -1682,7 +1682,7 @@
         },
         "choices": [
           {
-            "image": "assets/stories/hand/choice_listen.png",
+            "image": "assets/stories/hand/choice_listen.webp",
             "correct": true,
             "result": {
               "text": {
@@ -1696,7 +1696,7 @@
             }
           },
           {
-            "image": "assets/stories/hand/choice_interrupt.png",
+            "image": "assets/stories/hand/choice_interrupt.webp",
             "correct": false,
             "result": {
               "text": {
@@ -1743,7 +1743,7 @@
       "tr": "Arabada kemerimi takarım",
       "en": "I wear my seat belt in the car"
     },
-    "cover": "assets/stories/seatbelt/cover.png",
+    "cover": "assets/stories/seatbelt/cover.webp",
     "pages": [
       {
         "line": {
@@ -1784,7 +1784,7 @@
         },
         "choices": [
           {
-            "image": "assets/stories/seatbelt/choice_buckle.png",
+            "image": "assets/stories/seatbelt/choice_buckle.webp",
             "correct": true,
             "result": {
               "text": {
@@ -1798,7 +1798,7 @@
             }
           },
           {
-            "image": "assets/stories/seatbelt/choice_stand.png",
+            "image": "assets/stories/seatbelt/choice_stand.webp",
             "correct": false,
             "result": {
               "text": {
@@ -1839,7 +1839,7 @@
         },
         "choices": [
           {
-            "image": "assets/stories/seatbelt/choice_book.png",
+            "image": "assets/stories/seatbelt/choice_book.webp",
             "correct": true,
             "result": {
               "text": {
@@ -1853,7 +1853,7 @@
             }
           },
           {
-            "image": "assets/stories/seatbelt/choice_unbuckle.png",
+            "image": "assets/stories/seatbelt/choice_unbuckle.webp",
             "correct": false,
             "result": {
               "text": {
@@ -1900,7 +1900,7 @@
       "tr": "Markette sakin kalırım",
       "en": "I stay calm at the supermarket"
     },
-    "cover": "assets/stories/market/cover.png",
+    "cover": "assets/stories/market/cover.webp",
     "pages": [
       {
         "line": {
@@ -1941,7 +1941,7 @@
         },
         "choices": [
           {
-            "image": "assets/stories/market/choice_ask.png",
+            "image": "assets/stories/market/choice_ask.webp",
             "correct": true,
             "result": {
               "text": {
@@ -1955,7 +1955,7 @@
             }
           },
           {
-            "image": "assets/stories/market/choice_tantrum.png",
+            "image": "assets/stories/market/choice_tantrum.webp",
             "correct": false,
             "result": {
               "text": {
@@ -1996,7 +1996,7 @@
         },
         "choices": [
           {
-            "image": "assets/stories/market/choice_help.png",
+            "image": "assets/stories/market/choice_help.webp",
             "correct": true,
             "result": {
               "text": {
@@ -2010,7 +2010,7 @@
             }
           },
           {
-            "image": "assets/stories/market/choice_runaway.png",
+            "image": "assets/stories/market/choice_runaway.webp",
             "correct": false,
             "result": {
               "text": {

@@ -13,7 +13,7 @@ void main() {
     for (final theme in playable) {
       expect(themeCovers, contains(theme.id), reason: theme.id);
       final bytes = await rootBundle.load(
-        'assets/illustrations/themes/cover_${theme.id}.png',
+        'assets/illustrations/themes/cover_${theme.id}.webp',
       );
       final codec = await ui.instantiateImageCodec(bytes.buffer.asUint8List());
       final image = (await codec.getNextFrame()).image;

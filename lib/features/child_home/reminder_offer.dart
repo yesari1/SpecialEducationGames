@@ -19,7 +19,7 @@ class ReminderOffer extends StatelessWidget {
   final AppState state;
   const ReminderOffer({super.key, required this.state});
 
-  static const art = 'assets/illustrations/onboarding/opt_focus_medium.png';
+  static const art = 'assets/illustrations/onboarding/opt_focus_medium.webp';
 
   @override
   Widget build(BuildContext context) {

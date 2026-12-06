@@ -108,7 +108,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
     if (!_precached) {
       _precached = true;
       precacheImage(
-        const AssetImage('$_illustrations/hero_welcome.png'),
+        const AssetImage('$_illustrations/hero_welcome.webp'),
         context,
       );
     }
@@ -571,7 +571,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
             child: LivelyPicture(
               animate: !_reduced,
               child: Image.asset(
-                '$_illustrations/hero_welcome.png',
+                '$_illustrations/hero_welcome.webp',
                 fit: BoxFit.contain,
                 excludeFromSemantics: true,
               ),
@@ -908,7 +908,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
             key: ValueKey('purpose-option-$i'),
             label: options[i],
             picture: Image.asset(
-              '$_illustrations/opt_purpose_${pictures[i]}.png',
+              '$_illustrations/opt_purpose_${pictures[i]}.webp',
               fit: BoxFit.contain,
               excludeFromSemantics: true,
             ),
@@ -950,7 +950,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
             question: question,
             compact: compact,
             picture: Image.asset(
-              '$_illustrations/opt_skill_$picture.png',
+              '$_illustrations/opt_skill_$picture.webp',
               fit: BoxFit.contain,
               excludeFromSemantics: true,
             ),
@@ -983,7 +983,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
       _ => const ['focus_short', 'focus_medium', 'focus_long'][index],
     };
     return Image.asset(
-      '$_illustrations/opt_$name.png',
+      '$_illustrations/opt_$name.webp',
       fit: BoxFit.contain,
       excludeFromSemantics: true,
     );

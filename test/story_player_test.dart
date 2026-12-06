@@ -32,7 +32,7 @@ class RecordingAudio implements AudioBackend {
   Future<void> dispose() async {}
 }
 
-const pic = 'assets/illustrations/onboarding/opt_feelings.png';
+const pic = 'assets/illustrations/onboarding/opt_feelings.webp';
 
 StoryLine say(String id) => StoryLine(
   {'tr': 'TR $id', 'en': 'EN $id'},

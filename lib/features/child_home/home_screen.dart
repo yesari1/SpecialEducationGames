@@ -125,7 +125,7 @@ class _HomeScreenState extends State<HomeScreen> {
                   child: Row(
                     children: [
                       Image.asset(
-                        'assets/illustrations/onboarding/mascot_cloud.png',
+                        'assets/illustrations/onboarding/mascot_cloud.webp',
                         key: const ValueKey('home-mascot'),
                         height: 34,
                         excludeFromSemantics: true,
@@ -140,7 +140,7 @@ class _HomeScreenState extends State<HomeScreen> {
                           mainAxisSize: MainAxisSize.min,
                           children: [
                             Image.asset(
-                              'assets/illustrations/home/icon_stickers.png',
+                              'assets/illustrations/home/icon_stickers.webp',
                               height: 30,
                               excludeFromSemantics: true,
                             ),
@@ -170,7 +170,7 @@ class _HomeScreenState extends State<HomeScreen> {
                           mainAxisSize: MainAxisSize.min,
                           children: [
                             Image.asset(
-                              'assets/illustrations/home/icon_family.png',
+                              'assets/illustrations/home/icon_family.webp',
                               height: 30,
                               excludeFromSemantics: true,
                             ),
@@ -654,7 +654,7 @@ class _ParkSection extends StatelessWidget {
           title: title,
           subtitle: '',
           visual: Image.asset(
-            'assets/illustrations/park/tile_$id.png',
+            'assets/illustrations/park/tile_$id.webp',
             fit: BoxFit.contain,
             alignment: Alignment.bottomCenter,
             excludeFromSemantics: true,
@@ -1050,7 +1050,7 @@ Widget themeCover(String themeId, ContentItem hero) =>
     themeCovers.contains(themeId)
     ? Image.asset(
         // The body cover shows the profile's child (Ayşe for a girl).
-        ChildCast.of('assets/illustrations/themes/cover_$themeId.png'),
+        ChildCast.of('assets/illustrations/themes/cover_$themeId.webp'),
         key: ValueKey('theme-cover-$themeId'),
         fit: BoxFit.contain,
         alignment: Alignment.bottomCenter,

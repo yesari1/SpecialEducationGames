@@ -4,7 +4,7 @@ import 'package:flutter/material.dart';
 /// replaces [mascotCloud] later.
 class MascotSlot extends StatelessWidget {
   /// The cloud character of the app icon (transparent launcher foreground).
-  static const mascotCloud = 'assets/illustrations/onboarding/mascot_cloud.png';
+  static const mascotCloud = 'assets/illustrations/onboarding/mascot_cloud.webp';
 
   final String? asset;
   final double height;
