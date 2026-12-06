@@ -131,8 +131,8 @@ void main() {
         // Our Body +3; the Nov 2026 themes: Keeping Clean, Clothes, Kitchen,
         // Jobs, Nature (4 cards each), one card moved from Our Body to Clothes;
         // Music (4 cards); the Basamak update (Dec 2026): 64 new cards in old
-        // and new themes.
-        163,
+        // and new themes; two clock games in Money and Time (6 Dec 2026).
+        165,
       );
       for (var i = 0; i < 30; i++) {
         for (final theme in ['animals', 'produce', 'vehicles', 'numbers']) {
