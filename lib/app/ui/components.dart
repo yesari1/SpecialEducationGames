@@ -553,6 +553,8 @@ class _PhotoVisualState extends State<PhotoVisual> {
         widget.alignment,
         _opaqueBounds[_asset],
         silhouette: widget.silhouette,
+        pixelRatio: MediaQuery.devicePixelRatioOf(context),
+        cacheKey: _asset,
       ),
       size: Size.infinite,
     ),
@@ -564,16 +566,58 @@ class _PhotoContourPainter extends CustomPainter {
   final Alignment alignment;
   final Rect? crop;
   final bool silhouette;
+  final double pixelRatio;
+  final String cacheKey;
   _PhotoContourPainter(
     this.image,
     this.alignment,
     this.crop, {
     this.silhouette = false,
+    this.pixelRatio = 1,
+    this.cacheKey = '',
   });
+
+  /// The photo with its white rim, drawn once per picture and size. The rim
+  /// is the photo drawn 24 times around itself; doing that on every frame
+  /// made scrolling rows of cards stutter (Yunus, 6 Dec 2026), so the result
+  /// is kept as one image and drawn with a single call.
+  static final Map<String, ui.Image> _rimmed = {};
+  static const _keep = 80;
+
   @override
   void paint(Canvas canvas, Size size) {
     final photo = image;
     if (photo == null || size.shortestSide <= 8) return;
+    final key =
+        '$cacheKey|${identityHashCode(photo)}|${size.width.round()}x'
+        '${size.height.round()}|$alignment|$crop|$silhouette|$pixelRatio';
+    var done = _rimmed.remove(key);
+    if (done == null) {
+      final recorder = ui.PictureRecorder();
+      final c = Canvas(recorder);
+      c.scale(pixelRatio);
+      _draw(c, size, photo);
+      final picture = recorder.endRecording();
+      done = picture.toImageSync(
+        (size.width * pixelRatio).ceil(),
+        (size.height * pixelRatio).ceil(),
+      );
+      picture.dispose();
+      while (_rimmed.length >= _keep) {
+        final oldest = _rimmed.keys.first;
+        _rimmed.remove(oldest)!.dispose();
+      }
+    }
+    _rimmed[key] = done; // most recently used last
+    canvas.drawImageRect(
+      done,
+      Rect.fromLTWH(0, 0, done.width.toDouble(), done.height.toDouble()),
+      Offset.zero & Size(done.width / pixelRatio, done.height / pixelRatio),
+      Paint()..filterQuality = FilterQuality.medium,
+    );
+  }
+
+  void _draw(Canvas canvas, Size size, ui.Image photo) {
     // A thin white rim (about half the earlier 4 px) keeps the cutout look.
     const stroke = 2.0;
     final available = Size(size.width - stroke * 2, size.height - stroke * 2);
@@ -625,7 +669,8 @@ class _PhotoContourPainter extends CustomPainter {
       oldDelegate.image != image ||
       oldDelegate.alignment != alignment ||
       oldDelegate.crop != crop ||
-      oldDelegate.silhouette != silhouette;
+      oldDelegate.silhouette != silhouette ||
+      oldDelegate.pixelRatio != pixelRatio;
 }
 
 const _greyscale = <double>[

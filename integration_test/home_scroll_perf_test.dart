@@ -25,9 +25,9 @@ void main() {
     await SystemChrome.setPreferredOrientations([
       DeviceOrientation.landscapeLeft,
     ]);
-    debugPrint('PERF start');
+    print('PERF start');
     final content = (await tester.runAsync(ContentRepository.load))!;
-    debugPrint('PERF content loaded');
+    print('PERF content loaded');
     final state = AppState(
       content,
       AppDatabase.forTesting(NativeDatabase.memory()),
@@ -39,6 +39,7 @@ void main() {
       await state.createProfile('Ali', 'cat', {'gender': 'boy', 'basamak': 3});
       state.lockFamily(); // Ends the real five-minute parent timer.
     });
+    print('PERF profile made');
     state
       ..introduction = false
       ..locale = 'tr'
@@ -59,6 +60,7 @@ void main() {
     await tester.runAsync(() => Future<void>.delayed(const Duration(seconds: 3)));
     await tester.pump();
 
+    print('PERF measuring');
     await binding.watchPerformance(() async {
       final size = tester.view.physicalSize / tester.view.devicePixelRatio;
       final middle = Offset(size.width / 2, size.height * .55);
@@ -82,6 +84,9 @@ void main() {
         }
       }
     }, reportKey: 'home_scroll');
-    debugPrint('PERF RESULT ${jsonEncode(binding.reportData)}');
+    final r = (binding.reportData!['home_scroll'] as Map).entries.where(
+      (e) => e.key.contains('frame') || e.key.contains('missed'),
+    );
+    print('PERF RESULT ${jsonEncode(Map.fromEntries(r))}');
   });
 }
