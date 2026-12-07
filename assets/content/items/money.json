@@ -37,6 +37,157 @@
     }
   },
   {
+    "id": "money.clock",
+    "theme": "money",
+    "tier": "easy",
+    "chapter": 1,
+    "tags": [
+      "clock"
+    ],
+    "name": {
+      "tr": "Saat",
+      "en": "Clock"
+    },
+    "images": [
+      "assets/images/money/clock.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/money/clock_selected.mp3",
+      "en": "assets/audio/en/money/clock_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/money/clock_which.mp3",
+      "en": "assets/audio/en/money/clock_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/money/clock.webp": {
+        "id": "money.clock",
+        "path": "assets/images/money/clock.webp",
+        "kind": "illustration",
+        "author": "Yes Studio",
+        "source": "ChatGPT image generation (Codex), SEG soft clay style",
+        "license": "Created for this app",
+        "licenseVerified": false,
+        "createdOn": "2026-12-06",
+        "sha256": "593e5211a7666bf93aa0f4441c018718aabb3366bd8bd1b17e32c0523d2af2cc"
+      }
+    }
+  },
+  {
+    "id": "money.note_5",
+    "theme": "money",
+    "tier": "easy",
+    "chapter": 1,
+    "tags": [
+      "note"
+    ],
+    "name": {
+      "tr": "5 lira",
+      "en": "5 lira"
+    },
+    "images": [
+      "assets/images/money/note_5.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/money/note_5_selected.mp3",
+      "en": "assets/audio/en/money/note_5_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/money/note_5_which.mp3",
+      "en": "assets/audio/en/money/note_5_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/money/note_5.webp": {
+        "id": "money.note_5",
+        "path": "assets/images/money/note_5.webp",
+        "kind": "illustration",
+        "author": "Yes Studio",
+        "source": "Drawn with code (tools/basamak/money_art.py): a simple example, marked ÖRNEK, no portrait or security marks",
+        "license": "Created for this app",
+        "licenseVerified": true,
+        "createdOn": "2026-12-04"
+      }
+    }
+  },
+  {
+    "id": "money.hour_hand",
+    "theme": "money",
+    "tier": "easy",
+    "chapter": 1,
+    "tags": [
+      "clock"
+    ],
+    "name": {
+      "tr": "Akrep",
+      "en": "Hour hand"
+    },
+    "images": [
+      "assets/images/money/hour_hand.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/money/hour_hand_selected.mp3",
+      "en": "assets/audio/en/money/hour_hand_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/money/hour_hand_which.mp3",
+      "en": "assets/audio/en/money/hour_hand_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/money/hour_hand.webp": {
+        "id": "money.hour_hand",
+        "path": "assets/images/money/hour_hand.webp",
+        "kind": "illustration",
+        "author": "Yes Studio",
+        "source": "ChatGPT image generation (Codex), SEG soft clay style",
+        "license": "Created for this app",
+        "licenseVerified": false,
+        "createdOn": "2026-12-06",
+        "sha256": "4bb202bc8945eb197e45b5d81c8403a9ed61897f52acd992d912633c5ffd5a59"
+      }
+    }
+  },
+  {
+    "id": "money.minute_hand",
+    "theme": "money",
+    "tier": "easy",
+    "chapter": 1,
+    "tags": [
+      "clock"
+    ],
+    "name": {
+      "tr": "Yelkovan",
+      "en": "Minute hand"
+    },
+    "images": [
+      "assets/images/money/minute_hand.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/money/minute_hand_selected.mp3",
+      "en": "assets/audio/en/money/minute_hand_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/money/minute_hand_which.mp3",
+      "en": "assets/audio/en/money/minute_hand_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/money/minute_hand.webp": {
+        "id": "money.minute_hand",
+        "path": "assets/images/money/minute_hand.webp",
+        "kind": "illustration",
+        "author": "Yes Studio",
+        "source": "ChatGPT image generation (Codex), SEG soft clay style",
+        "license": "Created for this app",
+        "licenseVerified": false,
+        "createdOn": "2026-12-06",
+        "sha256": "d98791b6e43e69eed3f959015c2dc6b41d721a85833b5058caa28dd3e220f772"
+      }
+    }
+  },
+  {
     "id": "money.coin_50kr",
     "theme": "money",
     "tier": "easy",
@@ -70,6 +221,232 @@
         "license": "Created for this app",
         "licenseVerified": true,
         "createdOn": "2026-12-04"
+      }
+    }
+  },
+  {
+    "id": "money.clock_3",
+    "theme": "money",
+    "tier": "easy",
+    "chapter": 1,
+    "tags": [
+      "clock"
+    ],
+    "name": {
+      "tr": "Saat üç",
+      "en": "Three o'clock"
+    },
+    "images": [
+      "assets/images/money/clock_3.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/money/clock_3_selected.mp3",
+      "en": "assets/audio/en/money/clock_3_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/money/clock_3_which.mp3",
+      "en": "assets/audio/en/money/clock_3_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/money/clock_3.webp": {
+        "id": "money.clock_3",
+        "path": "assets/images/money/clock_3.webp",
+        "kind": "illustration",
+        "author": "Yes Studio",
+        "source": "ChatGPT image generation (Codex), SEG soft clay style",
+        "license": "Created for this app",
+        "licenseVerified": false,
+        "createdOn": "2026-12-06",
+        "sha256": "14c77e180bea0752281b37d7bfdfd40324ff477acdec5b2c897d708c11f4a83e"
+      }
+    }
+  },
+  {
+    "id": "money.note_10",
+    "theme": "money",
+    "tier": "easy",
+    "chapter": 1,
+    "tags": [
+      "note"
+    ],
+    "name": {
+      "tr": "10 lira",
+      "en": "10 lira"
+    },
+    "images": [
+      "assets/images/money/note_10.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/money/note_10_selected.mp3",
+      "en": "assets/audio/en/money/note_10_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/money/note_10_which.mp3",
+      "en": "assets/audio/en/money/note_10_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/money/note_10.webp": {
+        "id": "money.note_10",
+        "path": "assets/images/money/note_10.webp",
+        "kind": "illustration",
+        "author": "Yes Studio",
+        "source": "Drawn with code (tools/basamak/money_art.py): a simple example, marked ÖRNEK, no portrait or security marks",
+        "license": "Created for this app",
+        "licenseVerified": true,
+        "createdOn": "2026-12-04"
+      }
+    }
+  },
+  {
+    "id": "money.clock_6",
+    "theme": "money",
+    "tier": "easy",
+    "chapter": 1,
+    "tags": [
+      "clock"
+    ],
+    "name": {
+      "tr": "Saat altı",
+      "en": "Six o'clock"
+    },
+    "images": [
+      "assets/images/money/clock_6.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/money/clock_6_selected.mp3",
+      "en": "assets/audio/en/money/clock_6_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/money/clock_6_which.mp3",
+      "en": "assets/audio/en/money/clock_6_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/money/clock_6.webp": {
+        "id": "money.clock_6",
+        "path": "assets/images/money/clock_6.webp",
+        "kind": "illustration",
+        "author": "Yes Studio",
+        "source": "ChatGPT image generation (Codex), SEG soft clay style",
+        "license": "Created for this app",
+        "licenseVerified": false,
+        "createdOn": "2026-12-06",
+        "sha256": "021995f853fbf8bd48290908f998f8e24967b2ae4ddc847467050e0ed9dd6c1d"
+      }
+    }
+  },
+  {
+    "id": "money.note_20",
+    "theme": "money",
+    "tier": "easy",
+    "chapter": 1,
+    "tags": [
+      "note"
+    ],
+    "name": {
+      "tr": "20 lira",
+      "en": "20 lira"
+    },
+    "images": [
+      "assets/images/money/note_20.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/money/note_20_selected.mp3",
+      "en": "assets/audio/en/money/note_20_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/money/note_20_which.mp3",
+      "en": "assets/audio/en/money/note_20_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/money/note_20.webp": {
+        "id": "money.note_20",
+        "path": "assets/images/money/note_20.webp",
+        "kind": "illustration",
+        "author": "Yes Studio",
+        "source": "Drawn with code (tools/basamak/money_art.py): a simple example, marked ÖRNEK, no portrait or security marks",
+        "license": "Created for this app",
+        "licenseVerified": true,
+        "createdOn": "2026-12-04"
+      }
+    }
+  },
+  {
+    "id": "money.clock_9",
+    "theme": "money",
+    "tier": "easy",
+    "chapter": 1,
+    "tags": [
+      "clock"
+    ],
+    "name": {
+      "tr": "Saat dokuz",
+      "en": "Nine o'clock"
+    },
+    "images": [
+      "assets/images/money/clock_9.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/money/clock_9_selected.mp3",
+      "en": "assets/audio/en/money/clock_9_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/money/clock_9_which.mp3",
+      "en": "assets/audio/en/money/clock_9_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/money/clock_9.webp": {
+        "id": "money.clock_9",
+        "path": "assets/images/money/clock_9.webp",
+        "kind": "illustration",
+        "author": "Yes Studio",
+        "source": "ChatGPT image generation (Codex), SEG soft clay style",
+        "license": "Created for this app",
+        "licenseVerified": false,
+        "createdOn": "2026-12-06",
+        "sha256": "7957182b52e649169ec139bd4060556bb24c30c77419fc0a0252c6978f639f0d"
+      }
+    }
+  },
+  {
+    "id": "money.clock_12",
+    "theme": "money",
+    "tier": "easy",
+    "chapter": 1,
+    "tags": [
+      "clock"
+    ],
+    "name": {
+      "tr": "Saat on iki",
+      "en": "Twelve o'clock"
+    },
+    "images": [
+      "assets/images/money/clock_12.webp"
+    ],
+    "audio": {
+      "tr": "assets/audio/tr/money/clock_12_selected.mp3",
+      "en": "assets/audio/en/money/clock_12_selected.mp3"
+    },
+    "sfx": null,
+    "whichAudio": {
+      "tr": "assets/audio/tr/money/clock_12_which.mp3",
+      "en": "assets/audio/en/money/clock_12_which.mp3"
+    },
+    "imageProvenance": {
+      "assets/images/money/clock_12.webp": {
+        "id": "money.clock_12",
+        "path": "assets/images/money/clock_12.webp",
+        "kind": "illustration",
+        "author": "Yes Studio",
+        "source": "ChatGPT image generation (Codex), SEG soft clay style",
+        "license": "Created for this app",
+        "licenseVerified": false,
+        "createdOn": "2026-12-06",
+        "sha256": "19d1000ee584205c7feb281fefae16b285ddb4af684aa74bde0c454b340da370"
       }
     }
   },
@@ -222,117 +599,6 @@
     }
   },
   {
-    "id": "money.note_5",
-    "theme": "money",
-    "tier": "easy",
-    "chapter": 1,
-    "tags": [
-      "note"
-    ],
-    "name": {
-      "tr": "5 lira",
-      "en": "5 lira"
-    },
-    "images": [
-      "assets/images/money/note_5.webp"
-    ],
-    "audio": {
-      "tr": "assets/audio/tr/money/note_5_selected.mp3",
-      "en": "assets/audio/en/money/note_5_selected.mp3"
-    },
-    "sfx": null,
-    "whichAudio": {
-      "tr": "assets/audio/tr/money/note_5_which.mp3",
-      "en": "assets/audio/en/money/note_5_which.mp3"
-    },
-    "imageProvenance": {
-      "assets/images/money/note_5.webp": {
-        "id": "money.note_5",
-        "path": "assets/images/money/note_5.webp",
-        "kind": "illustration",
-        "author": "Yes Studio",
-        "source": "Drawn with code (tools/basamak/money_art.py): a simple example, marked ÖRNEK, no portrait or security marks",
-        "license": "Created for this app",
-        "licenseVerified": true,
-        "createdOn": "2026-12-04"
-      }
-    }
-  },
-  {
-    "id": "money.note_10",
-    "theme": "money",
-    "tier": "easy",
-    "chapter": 1,
-    "tags": [
-      "note"
-    ],
-    "name": {
-      "tr": "10 lira",
-      "en": "10 lira"
-    },
-    "images": [
-      "assets/images/money/note_10.webp"
-    ],
-    "audio": {
-      "tr": "assets/audio/tr/money/note_10_selected.mp3",
-      "en": "assets/audio/en/money/note_10_selected.mp3"
-    },
-    "sfx": null,
-    "whichAudio": {
-      "tr": "assets/audio/tr/money/note_10_which.mp3",
-      "en": "assets/audio/en/money/note_10_which.mp3"
-    },
-    "imageProvenance": {
-      "assets/images/money/note_10.webp": {
-        "id": "money.note_10",
-        "path": "assets/images/money/note_10.webp",
-        "kind": "illustration",
-        "author": "Yes Studio",
-        "source": "Drawn with code (tools/basamak/money_art.py): a simple example, marked ÖRNEK, no portrait or security marks",
-        "license": "Created for this app",
-        "licenseVerified": true,
-        "createdOn": "2026-12-04"
-      }
-    }
-  },
-  {
-    "id": "money.note_20",
-    "theme": "money",
-    "tier": "easy",
-    "chapter": 1,
-    "tags": [
-      "note"
-    ],
-    "name": {
-      "tr": "20 lira",
-      "en": "20 lira"
-    },
-    "images": [
-      "assets/images/money/note_20.webp"
-    ],
-    "audio": {
-      "tr": "assets/audio/tr/money/note_20_selected.mp3",
-      "en": "assets/audio/en/money/note_20_selected.mp3"
-    },
-    "sfx": null,
-    "whichAudio": {
-      "tr": "assets/audio/tr/money/note_20_which.mp3",
-      "en": "assets/audio/en/money/note_20_which.mp3"
-    },
-    "imageProvenance": {
-      "assets/images/money/note_20.webp": {
-        "id": "money.note_20",
-        "path": "assets/images/money/note_20.webp",
-        "kind": "illustration",
-        "author": "Yes Studio",
-        "source": "Drawn with code (tools/basamak/money_art.py): a simple example, marked ÖRNEK, no portrait or security marks",
-        "license": "Created for this app",
-        "licenseVerified": true,
-        "createdOn": "2026-12-04"
-      }
-    }
-  },
-  {
     "id": "money.note_50",
     "theme": "money",
     "tier": "medium",
@@ -440,272 +706,6 @@
         "license": "Created for this app",
         "licenseVerified": true,
         "createdOn": "2026-12-04"
-      }
-    }
-  },
-  {
-    "id": "money.clock",
-    "theme": "money",
-    "tier": "easy",
-    "chapter": 1,
-    "tags": [
-      "clock"
-    ],
-    "name": {
-      "tr": "Saat",
-      "en": "Clock"
-    },
-    "images": [
-      "assets/images/money/clock.webp"
-    ],
-    "audio": {
-      "tr": "assets/audio/tr/money/clock_selected.mp3",
-      "en": "assets/audio/en/money/clock_selected.mp3"
-    },
-    "sfx": null,
-    "whichAudio": {
-      "tr": "assets/audio/tr/money/clock_which.mp3",
-      "en": "assets/audio/en/money/clock_which.mp3"
-    },
-    "imageProvenance": {
-      "assets/images/money/clock.webp": {
-        "id": "money.clock",
-        "path": "assets/images/money/clock.webp",
-        "kind": "illustration",
-        "author": "Yes Studio",
-        "source": "ChatGPT image generation (Codex), SEG soft clay style",
-        "license": "Created for this app",
-        "licenseVerified": false,
-        "createdOn": "2026-12-06",
-        "sha256": "593e5211a7666bf93aa0f4441c018718aabb3366bd8bd1b17e32c0523d2af2cc"
-      }
-    }
-  },
-  {
-    "id": "money.hour_hand",
-    "theme": "money",
-    "tier": "easy",
-    "chapter": 1,
-    "tags": [
-      "clock"
-    ],
-    "name": {
-      "tr": "Akrep",
-      "en": "Hour hand"
-    },
-    "images": [
-      "assets/images/money/hour_hand.webp"
-    ],
-    "audio": {
-      "tr": "assets/audio/tr/money/hour_hand_selected.mp3",
-      "en": "assets/audio/en/money/hour_hand_selected.mp3"
-    },
-    "sfx": null,
-    "whichAudio": {
-      "tr": "assets/audio/tr/money/hour_hand_which.mp3",
-      "en": "assets/audio/en/money/hour_hand_which.mp3"
-    },
-    "imageProvenance": {
-      "assets/images/money/hour_hand.webp": {
-        "id": "money.hour_hand",
-        "path": "assets/images/money/hour_hand.webp",
-        "kind": "illustration",
-        "author": "Yes Studio",
-        "source": "ChatGPT image generation (Codex), SEG soft clay style",
-        "license": "Created for this app",
-        "licenseVerified": false,
-        "createdOn": "2026-12-06",
-        "sha256": "4bb202bc8945eb197e45b5d81c8403a9ed61897f52acd992d912633c5ffd5a59"
-      }
-    }
-  },
-  {
-    "id": "money.minute_hand",
-    "theme": "money",
-    "tier": "easy",
-    "chapter": 1,
-    "tags": [
-      "clock"
-    ],
-    "name": {
-      "tr": "Yelkovan",
-      "en": "Minute hand"
-    },
-    "images": [
-      "assets/images/money/minute_hand.webp"
-    ],
-    "audio": {
-      "tr": "assets/audio/tr/money/minute_hand_selected.mp3",
-      "en": "assets/audio/en/money/minute_hand_selected.mp3"
-    },
-    "sfx": null,
-    "whichAudio": {
-      "tr": "assets/audio/tr/money/minute_hand_which.mp3",
-      "en": "assets/audio/en/money/minute_hand_which.mp3"
-    },
-    "imageProvenance": {
-      "assets/images/money/minute_hand.webp": {
-        "id": "money.minute_hand",
-        "path": "assets/images/money/minute_hand.webp",
-        "kind": "illustration",
-        "author": "Yes Studio",
-        "source": "ChatGPT image generation (Codex), SEG soft clay style",
-        "license": "Created for this app",
-        "licenseVerified": false,
-        "createdOn": "2026-12-06",
-        "sha256": "d98791b6e43e69eed3f959015c2dc6b41d721a85833b5058caa28dd3e220f772"
-      }
-    }
-  },
-  {
-    "id": "money.clock_3",
-    "theme": "money",
-    "tier": "easy",
-    "chapter": 1,
-    "tags": [
-      "clock"
-    ],
-    "name": {
-      "tr": "Saat üç",
-      "en": "Three o'clock"
-    },
-    "images": [
-      "assets/images/money/clock_3.webp"
-    ],
-    "audio": {
-      "tr": "assets/audio/tr/money/clock_3_selected.mp3",
-      "en": "assets/audio/en/money/clock_3_selected.mp3"
-    },
-    "sfx": null,
-    "whichAudio": {
-      "tr": "assets/audio/tr/money/clock_3_which.mp3",
-      "en": "assets/audio/en/money/clock_3_which.mp3"
-    },
-    "imageProvenance": {
-      "assets/images/money/clock_3.webp": {
-        "id": "money.clock_3",
-        "path": "assets/images/money/clock_3.webp",
-        "kind": "illustration",
-        "author": "Yes Studio",
-        "source": "ChatGPT image generation (Codex), SEG soft clay style",
-        "license": "Created for this app",
-        "licenseVerified": false,
-        "createdOn": "2026-12-06",
-        "sha256": "14c77e180bea0752281b37d7bfdfd40324ff477acdec5b2c897d708c11f4a83e"
-      }
-    }
-  },
-  {
-    "id": "money.clock_6",
-    "theme": "money",
-    "tier": "easy",
-    "chapter": 1,
-    "tags": [
-      "clock"
-    ],
-    "name": {
-      "tr": "Saat altı",
-      "en": "Six o'clock"
-    },
-    "images": [
-      "assets/images/money/clock_6.webp"
-    ],
-    "audio": {
-      "tr": "assets/audio/tr/money/clock_6_selected.mp3",
-      "en": "assets/audio/en/money/clock_6_selected.mp3"
-    },
-    "sfx": null,
-    "whichAudio": {
-      "tr": "assets/audio/tr/money/clock_6_which.mp3",
-      "en": "assets/audio/en/money/clock_6_which.mp3"
-    },
-    "imageProvenance": {
-      "assets/images/money/clock_6.webp": {
-        "id": "money.clock_6",
-        "path": "assets/images/money/clock_6.webp",
-        "kind": "illustration",
-        "author": "Yes Studio",
-        "source": "ChatGPT image generation (Codex), SEG soft clay style",
-        "license": "Created for this app",
-        "licenseVerified": false,
-        "createdOn": "2026-12-06",
-        "sha256": "021995f853fbf8bd48290908f998f8e24967b2ae4ddc847467050e0ed9dd6c1d"
-      }
-    }
-  },
-  {
-    "id": "money.clock_9",
-    "theme": "money",
-    "tier": "easy",
-    "chapter": 1,
-    "tags": [
-      "clock"
-    ],
-    "name": {
-      "tr": "Saat dokuz",
-      "en": "Nine o'clock"
-    },
-    "images": [
-      "assets/images/money/clock_9.webp"
-    ],
-    "audio": {
-      "tr": "assets/audio/tr/money/clock_9_selected.mp3",
-      "en": "assets/audio/en/money/clock_9_selected.mp3"
-    },
-    "sfx": null,
-    "whichAudio": {
-      "tr": "assets/audio/tr/money/clock_9_which.mp3",
-      "en": "assets/audio/en/money/clock_9_which.mp3"
-    },
-    "imageProvenance": {
-      "assets/images/money/clock_9.webp": {
-        "id": "money.clock_9",
-        "path": "assets/images/money/clock_9.webp",
-        "kind": "illustration",
-        "author": "Yes Studio",
-        "source": "ChatGPT image generation (Codex), SEG soft clay style",
-        "license": "Created for this app",
-        "licenseVerified": false,
-        "createdOn": "2026-12-06",
-        "sha256": "7957182b52e649169ec139bd4060556bb24c30c77419fc0a0252c6978f639f0d"
-      }
-    }
-  },
-  {
-    "id": "money.clock_12",
-    "theme": "money",
-    "tier": "easy",
-    "chapter": 1,
-    "tags": [
-      "clock"
-    ],
-    "name": {
-      "tr": "Saat on iki",
-      "en": "Twelve o'clock"
-    },
-    "images": [
-      "assets/images/money/clock_12.webp"
-    ],
-    "audio": {
-      "tr": "assets/audio/tr/money/clock_12_selected.mp3",
-      "en": "assets/audio/en/money/clock_12_selected.mp3"
-    },
-    "sfx": null,
-    "whichAudio": {
-      "tr": "assets/audio/tr/money/clock_12_which.mp3",
-      "en": "assets/audio/en/money/clock_12_which.mp3"
-    },
-    "imageProvenance": {
-      "assets/images/money/clock_12.webp": {
-        "id": "money.clock_12",
-        "path": "assets/images/money/clock_12.webp",
-        "kind": "illustration",
-        "author": "Yes Studio",
-        "source": "ChatGPT image generation (Codex), SEG soft clay style",
-        "license": "Created for this app",
-        "licenseVerified": false,
-        "createdOn": "2026-12-06",
-        "sha256": "19d1000ee584205c7feb281fefae16b285ddb4af684aa74bde0c454b340da370"
       }
     }
   }

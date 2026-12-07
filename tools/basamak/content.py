@@ -819,6 +819,12 @@ for slug, tr, en, said_tr, said_en, which_tr, which_en in CLOCK_CARDS:
         'audio': say(f'money/{slug}_selected', said_tr, said_en), 'sfx': None,
         'whichAudio': say(f'money/{slug}_which', which_tr, which_en),
         'imageProvenance': provenance(f'money.{slug}', image, '2026-12-06')})
+# Öğren shows the first 5 / 10 cards of this list: money and clock take turns,
+# so the clock is taught on every level.
+FIRST = ['coin_1tl', 'clock', 'note_5', 'hour_hand', 'minute_hand', 'coin_50kr', 'clock_3', 'note_10', 'clock_6',
+         'note_20', 'clock_9', 'clock_12']
+rank = {f'money.{x}': i for i, x in enumerate(FIRST)}
+money_items.sort(key=lambda x: rank.get(x['id'], len(FIRST)))
 write_items('money', money_items)
 
 # G102 Saat Kaç?: "Hangisinde saat üç?" Full hours; half past only when

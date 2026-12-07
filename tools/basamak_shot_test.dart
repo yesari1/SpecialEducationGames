@@ -44,7 +44,8 @@ const games = [
   ('actions', 'G85'), ('actions', 'G94'),
   // Phase 3
   ('money', 'G02'), ('money', 'G95'), ('money', 'G96'), ('money', 'G97'),
-  ('money', 'G98'), ('letters', 'G02'), ('letters', 'G99'),
+  ('money', 'G98'), ('money', 'G102'), ('money', 'G103'),
+  ('letters', 'G02'), ('letters', 'G99'),
   ('letters', 'G100'), ('letters', 'G101'),
 ];
 

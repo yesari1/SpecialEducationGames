@@ -1298,7 +1298,7 @@ class _GameScreenState extends State<GameScreen> with WidgetsBindingObserver {
         : switch (effectiveDifficulty) {
             Difficulty.easy => 5,
             Difficulty.medium => 10,
-            Difficulty.hard => 15,
+            Difficulty.hard => widget.themeId == 'money' ? 19 : 15,
           };
     // Keep the displayed session honest when a tier has a short content pool.
     final sessionItems = isFlashcards || isTapDiscovery
